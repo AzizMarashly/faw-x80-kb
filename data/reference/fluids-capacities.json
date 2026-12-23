@@ -1,0 +1,1080 @@
+{
+ "id": "fluids-capacities",
+ "title": {
+  "en": "Fluids and capacities",
+  "ar": "السوائل والسعات",
+  "ru": "Жидкости и заправочные объёмы"
+ },
+ "updated": "2026-12-22",
+ "page": "https://fawx80.car.marashly.com/reference/fluids-capacities/",
+ "rows": [
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil, with a new filter",
+    "ar": "زيت المحرك مع تغيير الفلتر",
+    "ru": "Масло двигателя с заменой фильтра"
+   },
+   "value": {
+    "en": "4 L",
+    "ar": "4 لترات",
+    "ru": "4 л"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Engine CA4GD1, manual of 2017.",
+    "ar": "المحرك CA4GD1، دليل 2017.",
+    "ru": "Двигатель CA4GD1, руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil, with a new filter",
+    "ar": "زيت المحرك مع تغيير الفلتر",
+    "ru": "Масло двигателя с заменой фильтра"
+   },
+   "value": {
+    "en": "4.2 L",
+    "ar": "4.2 لتر",
+    "ru": "4,2 л"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Engine CA4GD3, manual of 2017.",
+    "ar": "المحرك CA4GD3، دليل 2017.",
+    "ru": "Двигатель CA4GD3, руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil, with a new filter",
+    "ar": "زيت المحرك مع تغيير الفلتر",
+    "ru": "Масло двигателя с заменой фильтра"
+   },
+   "value": {
+    "en": "4.3 L",
+    "ar": "4.3 لتر",
+    "ru": "4,3 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Engine CA4GD1, manual of 2018.",
+    "ar": "المحرك CA4GD1، دليل 2018.",
+    "ru": "Двигатель CA4GD1, руководство 2018 года."
+   },
+   "people": 2,
+   "first": "2018-06",
+   "last": "2024-09",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10649"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil, with a new filter",
+    "ar": "زيت المحرك مع تغيير الفلتر",
+    "ru": "Масло двигателя с заменой фильтра"
+   },
+   "value": {
+    "en": "4.8 L",
+    "ar": "4.8 لتر",
+    "ru": "4,8 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Turbo engine, printed as CA4GC8T, manual of 2018.",
+    "ar": "محرك التيربو، مكتوب CA4GC8T، دليل 2018.",
+    "ru": "Турбодвигатель, напечатано CA4GC8T, руководство 2018 года."
+   },
+   "people": 1,
+   "first": "2018-06",
+   "last": "2024-05",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil, filter not changed",
+    "ar": "زيت المحرك دون تغيير الفلتر",
+    "ru": "Масло двигателя без замены фильтра"
+   },
+   "value": {
+    "en": "3.9 L",
+    "ar": "3.9 لتر",
+    "ru": "3,9 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 2,
+   "first": "2018-06",
+   "last": "2024-09",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10649"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil, filter not changed",
+    "ar": "زيت المحرك دون تغيير الفلتر",
+    "ru": "Масло двигателя без замены фильтра"
+   },
+   "value": {
+    "en": "4.5 L",
+    "ar": "4.5 لتر",
+    "ru": "4,5 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 1,
+   "first": "2018-06",
+   "last": "2024-05",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil grade",
+    "ar": "درجة زيت المحرك",
+    "ru": "Марка масла двигателя"
+   },
+   "value": {
+    "en": "5W-30, 5W-40; API SM",
+    "ar": "5W-30, 5W-40; API SM",
+    "ru": "5W-30, 5W-40; API SM"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil grade",
+    "ar": "درجة زيت المحرك",
+    "ru": "Марка масла двигателя"
+   },
+   "value": {
+    "en": "5W-40, 0W-20, 5W-30; API SM",
+    "ar": "5W-40, 0W-20, 5W-30; API SM",
+    "ru": "5W-40, 0W-20, 5W-30; API SM"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 2,
+   "first": "2018-06",
+   "last": "2024-09",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10649"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil grade",
+    "ar": "درجة زيت المحرك",
+    "ru": "Марка масла двигателя"
+   },
+   "value": {
+    "en": "5W-40; FAW Q/CAM-352",
+    "ar": "5W-40; FAW Q/CAM-352",
+    "ru": "5W-40; FAW Q/CAM-352"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 1,
+   "first": "2018-06",
+   "last": "2024-05",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Automatic gearbox, capacity",
+    "ar": "ناقل الحركة الأوتوماتيك، السعة",
+    "ru": "АКПП, заправочный объём"
+   },
+   "value": {
+    "en": "6.4 L, JWS-3309",
+    "ar": "6.4 لتر، JWS-3309",
+    "ru": "6,4 л, JWS-3309"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5A, CA6462ATE4B",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Capacity by the manual of 2017; a partial change takes less.",
+    "ar": "السعة في دليل 2017؛ والتبديل الجزئي يأخذ أقل.",
+    "ru": "Объём по руководству 2017 года; на частичную замену уходит меньше."
+   },
+   "people": 1,
+   "first": "2017-11",
+   "last": "2024-10",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    },
+    {
+     "author": "Олег Белоусов",
+     "date": "2024-10-11",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/12655"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Automatic gearbox, capacity",
+    "ar": "ناقل الحركة الأوتوماتيك، السعة",
+    "ru": "АКПП, заправочный объём"
+   },
+   "value": {
+    "en": "6.4 L, JWS-3309",
+    "ar": "6.4 لتر، JWS-3309",
+    "ru": "6,4 л, JWS-3309"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Capacity by the manual of 2018; a partial change takes less.",
+    "ar": "السعة في دليل 2018؛ والتبديل الجزئي يأخذ أقل.",
+    "ru": "Объём по руководству 2018 года; на частичную замену уходит меньше."
+   },
+   "people": 1,
+   "first": "2018-06",
+   "last": "2025-10",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    },
+    {
+     "author": "Андрей Урсул",
+     "date": "2025-10-06",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/32351"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Automatic gearbox, capacity",
+    "ar": "ناقل الحركة الأوتوماتيك، السعة",
+    "ru": "АКПП, заправочный объём"
+   },
+   "value": {
+    "en": "6.5 L, JWS-3309",
+    "ar": "6.5 لتر، JWS-3309",
+    "ru": "6,5 л, JWS-3309"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5TKG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Capacity by the manual of 2018; a partial change takes less.",
+    "ar": "السعة في دليل 2018؛ والتبديل الجزئي يأخذ أقل.",
+    "ru": "Объём по руководству 2018 года; на частичную замену уходит меньше."
+   },
+   "people": 1,
+   "first": "2018-06",
+   "last": "2025-10",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    },
+    {
+     "author": "Сергей Сергей",
+     "date": "2025-10-10",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/32701"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Coolant",
+    "ar": "سائل التبريد",
+    "ru": "Охлаждающая жидкость"
+   },
+   "value": {
+    "en": "7.5 L, G30-91",
+    "ar": "7.5 لتر، G30-91",
+    "ru": "7,5 л, G30-91"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 1,
+   "first": "2017-11",
+   "last": "2024-12",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    },
+    {
+     "author": "Василий Егоров",
+     "date": "2024-12-10",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/16834"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Coolant",
+    "ar": "سائل التبريد",
+    "ru": "Охлаждающая жидкость"
+   },
+   "value": {
+    "en": "7.6 ± 0.5 L, G30-91",
+    "ar": "7.6 ± 0.5 لتر، G30-91",
+    "ru": "7,6 ± 0,5 л, G30-91"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5AG1, CA6462ATE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 1,
+   "first": "2018-06",
+   "last": "2024-05",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Coolant",
+    "ar": "سائل التبريد",
+    "ru": "Охлаждающая жидкость"
+   },
+   "value": {
+    "en": "7.8 ± 0.5 L, G30-91",
+    "ar": "7.8 ± 0.5 لتر، G30-91",
+    "ru": "7,8 ± 0,5 л, G30-91"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5TKG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Refrigerant of the air conditioner",
+    "ar": "غاز التكييف",
+    "ru": "Хладагент кондиционера"
+   },
+   "value": {
+    "en": "500 g",
+    "ar": "500 غرام",
+    "ru": "500 г"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2025-06",
+   "last": "2025-06",
+   "sources": [
+    {
+     "author": "?",
+     "date": "2025-06-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/26734"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Fuel",
+    "ar": "الوقود",
+    "ru": "Топливо"
+   },
+   "item": {
+    "en": "Fuel tank",
+    "ar": "خزان الوقود",
+    "ru": "Топливный бак"
+   },
+   "value": {
+    "en": "64 L",
+    "ar": "64 لترًا",
+    "ru": "64 л"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Reference value in the manual of 2017.",
+    "ar": "قيمة استرشادية في دليل 2017.",
+    "ru": "Справочное значение в руководстве 2017 года."
+   },
+   "people": 1,
+   "first": "2017-11",
+   "last": "2024-10",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=56"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    },
+    {
+     "author": "Шамиль",
+     "date": "2024-10-01",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/11845"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Fuel",
+    "ar": "الوقود",
+    "ru": "Топливо"
+   },
+   "item": {
+    "en": "Fuel tank",
+    "ar": "خزان الوقود",
+    "ru": "Топливный бак"
+   },
+   "value": {
+    "en": "58 L",
+    "ar": "58 لترًا",
+    "ru": "58 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Reference value in the manual of 2018.",
+    "ar": "قيمة استرشادية في دليل 2018.",
+    "ru": "Справочное значение в руководстве 2018 года."
+   },
+   "people": 3,
+   "first": "2018-06",
+   "last": "2024-10",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=96"
+    },
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2024-10-01",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/11832"
+    },
+    {
+     "author": "Dmitriy Smirnov (аккаунт без звонков). Если требуется, звоните на сотовы",
+     "date": "2024-05-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/4063"
+    },
+    {
+     "author": "V",
+     "date": "2024-09-07",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10227"
+    }
+   ]
+  },
+  {
+   "table": "fluids-capacities",
+   "group": {
+    "en": "Fuel",
+    "ar": "الوقود",
+    "ru": "Топливо"
+   },
+   "item": {
+    "en": "Fuel tank",
+    "ar": "خزان الوقود",
+    "ru": "Топливный бак"
+   },
+   "value": {
+    "en": "64 L",
+    "ar": "64 لترًا",
+    "ru": "64 л"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Two of the three cars are of 2017.",
+    "ar": "اثنتان من السيارات الثلاث من موديل 2017.",
+    "ru": "Две из трёх машин 2017 года."
+   },
+   "people": 2,
+   "first": "2017-11",
+   "last": "2024-09",
+   "sources": [
+    {
+     "author": "?",
+     "date": "2024-09-07",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10214"
+    },
+    {
+     "author": "k404k",
+     "date": "2017-11-09",
+     "in": "Wroom.ru: an X80 owner's story and its comments",
+     "url": "https://wroom.ru/story/id/28987"
+    },
+    {
+     "author": "ArtLab",
+     "date": "~2020-12-23",
+     "in": "Drom.ru: FAW Besturn X80 reviews",
+     "url": "https://www.drom.ru/reviews/faw/besturn_x80/5kopeek/#841321"
+    }
+   ]
+  }
+ ]
+}
