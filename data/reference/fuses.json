@@ -1,0 +1,4471 @@
+{
+ "id": "fuses",
+ "title": {
+  "en": "Fuses",
+  "ar": "الفيوزات",
+  "ru": "Предохранители"
+ },
+ "updated": "2026-12-31",
+ "page": "https://fawx80.car.marashly.com/reference/fuses/",
+ "rows": [
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Washer motor",
+    "ar": "محرك مضخة البخاخ (غسيل الزجاج)",
+    "ru": "Мотор омывателя"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "CLEAN MOTOR",
+    "ar": "CLEAN MOTOR",
+    "ru": "CLEAN MOTOR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "A 10 A fuse is also fitted in the photo.",
+    "ar": "وفي الصورة فيوز 10 A مركّب فعلًا.",
+    "ru": "На фото в гнезде и стоит предохранитель на 10 А."
+   },
+   "people": 0,
+   "first": "2022-08",
+   "last": "2022-08",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Washer motor",
+    "ar": "محرك مضخة البخاخ (غسيل الزجاج)",
+    "ru": "Мотор омывателя"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "CLEAN MOTOR",
+    "ar": "CLEAN MOTOR",
+    "ru": "CLEAN MOTOR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The group's diagram calls it the wiper motor, the wiring diagram the washer motor.",
+    "ar": "يسميه مخطط المجموعة محرك المساحات، ومخطط الأسلاك محرك البخاخ.",
+    "ru": "На схеме из группы это мотор стеклоочистителей, на схеме проводки — мотор омывателя."
+   },
+   "people": 2,
+   "first": "2024-03",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Audio system and keyless entry",
+    "ar": "نظام الصوت والدخول بلا مفتاح",
+    "ru": "Аудиосистема и бесключевой доступ"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "AUDIO [PKE]",
+    "ar": "AUDIO [PKE]",
+    "ru": "AUDIO [PKE]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Shift valve and outside mirrors",
+    "ar": "صمام التبديل والمرايا الخارجية",
+    "ru": "Клапан переключения и наружные зеркала"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "VALVE MIRR",
+    "ar": "VALVE MIRR",
+    "ru": "VALVE MIRR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Driver's window",
+    "ar": "زجاج السائق الكهربائي",
+    "ru": "Стеклоподъёмник водителя"
+   },
+   "value": {
+    "en": "25 A",
+    "ar": "25 A",
+    "ru": "25 A"
+   },
+   "label": {
+    "en": "DRIVER WINDOW",
+    "ar": "DRIVER WINDOW",
+    "ru": "DRIVER WINDOW"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Air conditioning",
+    "ar": "التكييف",
+    "ru": "Кондиционер"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "AC",
+    "ar": "AC",
+    "ru": "AC"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 0,
+   "first": "2022-08",
+   "last": "2022-08",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Keyless entry control unit",
+    "ar": "وحدة التحكم بالدخول بلا مفتاح",
+    "ru": "Блок бесключевого доступа"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "BCM PKE",
+    "ar": "BCM PKE",
+    "ru": "BCM PKE"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "On the photographed cover this place is AC.",
+    "ar": "في الغطاء المصوَّر مكتوب AC في هذا الموضع.",
+    "ru": "На сфотографированной крышке на этом месте AC."
+   },
+   "people": 1,
+   "first": "2024-03",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Backup supply",
+    "ar": "التغذية الاحتياطية",
+    "ru": "Резервное питание"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "BACKUP BAT",
+    "ar": "BACKUP BAT",
+    "ru": "BACKUP BAT"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "The fuse site reads it as the supply of the socket.",
+    "ar": "يفسره موقع الفيوزات على أنه تغذية المقبس.",
+    "ru": "Сайт о предохранителях понимает это как питание розетки."
+   },
+   "people": 0,
+   "first": "2022-08",
+   "last": "2022-08",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "12 V socket",
+    "ar": "مقبس 12 فولت",
+    "ru": "Розетка 12 В"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "P-OUTLET",
+    "ar": "P-OUTLET",
+    "ru": "P-OUTLET"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Diagram shared in the group.",
+    "ar": "مخطط متداول في المجموعة.",
+    "ru": "Схема, которой делятся в группе."
+   },
+   "people": 1,
+   "first": "2024-03",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "12 V socket",
+    "ar": "مقبس 12 فولت",
+    "ru": "Розетка 12 В"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Said about the socket in the luggage compartment of a pre-restyle car.",
+    "ar": "قيل عن مقبس الصندوق في سيارة قبل التحديث.",
+    "ru": "Сказано о розетке в багажнике дорестайлинга."
+   },
+   "people": 1,
+   "first": "2024-05",
+   "last": "2024-05",
+   "sources": [
+    {
+     "author": "Сергей Арапкин х80д",
+     "date": "2024-05-09",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/3870"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Cigarette lighter",
+    "ar": "ولاعة السجائر",
+    "ru": "Прикуриватель"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "CIGAR",
+    "ar": "CIGAR",
+    "ru": "CIGAR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2026-05",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "игорь",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/870"
+    },
+    {
+     "author": "Денис",
+     "date": "2026-05-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/46655"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Cigarette lighter",
+    "ar": "ولاعة السجائر",
+    "ru": "Прикуриватель"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "CIGAR",
+    "ar": "CIGAR",
+    "ru": "CIGAR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 3,
+   "first": "2024-03",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    },
+    {
+     "author": "Victor 🇷🇺",
+     "date": "2025-06-01",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/25812"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Seat heating",
+    "ar": "تدفئة المقاعد",
+    "ru": "Подогрев сидений"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "SEAT WARM",
+    "ar": "SEAT WARM",
+    "ru": "SEAT WARM"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "The cover misprints it as SEAT WORM.",
+    "ar": "مطبوع على الغطاء خطأً SEAT WORM.",
+    "ru": "На крышке опечатка: SEAT WORM."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Engine control unit",
+    "ar": "وحدة التحكم بالمحرك",
+    "ru": "Блок управления двигателем"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "BCU",
+    "ar": "BCU",
+    "ru": "BCU"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "The diagram writes ECU.",
+    "ar": "يكتبها المخطط ECU.",
+    "ru": "На схеме подписано ECU."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "ABS/ESP",
+    "ar": "ABS/ESP",
+    "ru": "ABS/ESP"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "ARS",
+    "ar": "ARS",
+    "ru": "ARS"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "The diagram writes ABS / ESP.",
+    "ar": "يكتبها المخطط ABS / ESP.",
+    "ru": "На схеме подписано ABS / ESP."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Audio system",
+    "ar": "نظام الصوت",
+    "ru": "Аудиосистема"
+   },
+   "value": {
+    "en": "25 A",
+    "ar": "25 A",
+    "ru": "25 A"
+   },
+   "label": {
+    "en": "AUDIO",
+    "ar": "AUDIO",
+    "ru": "AUDIO"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "The cover prints 25 A in Chinese and 5 A in English; a 25 A fuse is fitted.",
+    "ar": "يذكر الغطاء 25 A بالصينية و5 A بالإنكليزية؛ والفيوز المركّب 25 A.",
+    "ru": "На крышке 25 А по-китайски и 5 А по-английски; стоит предохранитель на 25 А."
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Body control module (BCM)",
+    "ar": "وحدة التحكم بالجسم (BCM)",
+    "ru": "Блок управления кузовом (BCM)"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "BCM",
+    "ar": "BCM",
+    "ru": "BCM"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Body control module (BCM)",
+    "ar": "وحدة التحكم بالجسم (BCM)",
+    "ru": "Блок управления кузовом (BCM)"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "Si68 BCM",
+    "ar": "Si68 BCM",
+    "ru": "Si68 BCM"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T",
+    "1.8TD"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Wiring diagram, page 1115; it covers the 2.0, 1.8T and 1.8TD.",
+    "ar": "مخطط الأسلاك، الصفحة 1115؛ ويشمل محركات 2.0 و1.8T و1.8TD.",
+    "ru": "Схема проводки, страница 1115; она для 2.0, 1.8T и 1.8TD."
+   },
+   "people": 1,
+   "first": "2025-11",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Airbags",
+    "ar": "الوسائد الهوائية",
+    "ru": "Подушки безопасности"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "AIRBAG",
+    "ar": "AIRBAG",
+    "ru": "AIRBAG"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Keyless entry and electronic parking brake",
+    "ar": "الدخول بلا مفتاح وفرامل الانتظار الكهربائية",
+    "ru": "Бесключевой доступ и электроручник"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "[PKE] EPB",
+    "ar": "[PKE] EPB",
+    "ru": "[PKE] EPB"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Gearbox control unit (TCU)",
+    "ar": "وحدة التحكم بناقل الحركة (TCU)",
+    "ru": "Блок управления коробкой передач (TCU)"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "TCU",
+    "ar": "TCU",
+    "ru": "TCU"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "On the photographed cover this place is ROOM LAMP 10 A.",
+    "ar": "في الغطاء المصوَّر مكتوب ROOM LAMP 10 A في هذا الموضع.",
+    "ru": "На сфотографированной крышке на этом месте ROOM LAMP 10 A."
+   },
+   "people": 2,
+   "first": "2024-03",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Starting",
+    "ar": "التشغيل",
+    "ru": "Запуск"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "[START]",
+    "ar": "[START]",
+    "ru": "[START]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Rear wiper",
+    "ar": "مساحة الزجاج الخلفي",
+    "ru": "Задний стеклоочиститель"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "REAR WIPER",
+    "ar": "REAR WIPER",
+    "ru": "REAR WIPER"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Reversing light",
+    "ar": "ضوء الرجوع",
+    "ru": "Фонари заднего хода"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "REVERSE LAMP",
+    "ar": "REVERSE LAMP",
+    "ru": "REVERSE LAMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "The diagram writes BACKUP LIGHT.",
+    "ar": "يكتبها المخطط BACKUP LIGHT.",
+    "ru": "На схеме подписано BACKUP LIGHT."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Instrument cluster",
+    "ar": "لوحة العدادات",
+    "ru": "Приборная панель"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "METER",
+    "ar": "METER",
+    "ru": "METER"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Cabin box (driver's side, bottom of the pillar)",
+    "ar": "علبة المقصورة (جهة السائق، أسفل العمود)",
+    "ru": "Блок в салоне (сторона водителя, внизу стойки)"
+   },
+   "item": {
+    "en": "Cabin light",
+    "ar": "إضاءة المقصورة",
+    "ru": "Освещение салона"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "ROOM LAMP",
+    "ar": "ROOM LAMP",
+    "ru": "ROOM LAMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Main fuse",
+    "ar": "الفيوز الرئيسي",
+    "ru": "Главный предохранитель"
+   },
+   "value": {
+    "en": "125 A",
+    "ar": "125 A",
+    "ru": "125 A"
+   },
+   "label": {
+    "en": "MAIN FUSE",
+    "ar": "MAIN FUSE",
+    "ru": "MAIN FUSE"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Ignition key circuits 1",
+    "ar": "دارات مفتاح الإشعال 1",
+    "ru": "Цепи ключа зажигания 1"
+   },
+   "value": {
+    "en": "30 A",
+    "ar": "30 A",
+    "ru": "30 A"
+   },
+   "label": {
+    "en": "IG KEY1",
+    "ar": "IG KEY1",
+    "ru": "IG KEY1"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Ignition key circuits 1",
+    "ar": "دارات مفتاح الإشعال 1",
+    "ru": "Цепи ключа зажигания 1"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "IG KEY1",
+    "ar": "IG KEY1",
+    "ru": "IG KEY1"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Diagram shared in the group.",
+    "ar": "مخطط متداول في المجموعة.",
+    "ru": "Схема, которой делятся в группе."
+   },
+   "people": 1,
+   "first": "2024-03",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Ignition key circuits 2",
+    "ar": "دارات مفتاح الإشعال 2",
+    "ru": "Цепи ключа зажигания 2"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "IG KEY2",
+    "ar": "IG KEY2",
+    "ru": "IG KEY2"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Various circuits (BTN)",
+    "ar": "دارات متنوعة (BTN)",
+    "ru": "Разные цепи (BTN)"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "BTN",
+    "ar": "BTN",
+    "ru": "BTN"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Heater blower",
+    "ar": "مروحة المدفأة",
+    "ru": "Вентилятор отопителя"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "BLOWER",
+    "ar": "BLOWER",
+    "ru": "BLOWER"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Power windows",
+    "ar": "الزجاج الكهربائي",
+    "ru": "Стеклоподъёмники"
+   },
+   "value": {
+    "en": "30 A",
+    "ar": "30 A",
+    "ru": "30 A"
+   },
+   "label": {
+    "en": "POWER WINDOW",
+    "ar": "POWER WINDOW",
+    "ru": "POWER WINDOW"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Rear window heating",
+    "ar": "تسخين الزجاج الخلفي",
+    "ru": "Обогрев заднего стекла"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "DEFROST",
+    "ar": "DEFROST",
+    "ru": "DEFROST"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Radiator fan 1",
+    "ar": "مروحة الرادياتير 1",
+    "ru": "Вентилятор радиатора 1"
+   },
+   "value": {
+    "en": "30 A",
+    "ar": "30 A",
+    "ru": "30 A"
+   },
+   "label": {
+    "en": "FAN1",
+    "ar": "FAN1",
+    "ru": "FAN1"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Radiator fan 1",
+    "ar": "مروحة الرادياتير 1",
+    "ru": "Вентилятор радиатора 1"
+   },
+   "value": {
+    "en": "50 A",
+    "ar": "50 A",
+    "ru": "50 A"
+   },
+   "label": {
+    "en": "Si11 PWM Fan",
+    "ar": "Si11 PWM Fan",
+    "ru": "Si11 PWM Fan"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T",
+    "1.8TD"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Wiring diagram, page 1115: one controlled (PWM) fan on the engines other than the 2.0.",
+    "ar": "مخطط الأسلاك، الصفحة 1115: مروحة واحدة بتحكم PWM في المحركات غير 2.0.",
+    "ru": "Схема проводки, страница 1115: один вентилятор с ШИМ-управлением на двигателях, кроме 2.0."
+   },
+   "people": 1,
+   "first": "2025-11",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Radiator fan 2",
+    "ar": "مروحة الرادياتير 2",
+    "ru": "Вентилятор радиатора 2"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "FAN2",
+    "ar": "FAN2",
+    "ru": "FAN2"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "ABS/ESP 1",
+    "ar": "ABS/ESP 1",
+    "ru": "ABS/ESP 1"
+   },
+   "value": {
+    "en": "25 A",
+    "ar": "25 A",
+    "ru": "25 A"
+   },
+   "label": {
+    "en": "ABS\\ESP1",
+    "ar": "ABS\\ESP1",
+    "ru": "ABS\\ESP1"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "ABS/ESP 2",
+    "ar": "ABS/ESP 2",
+    "ru": "ABS/ESP 2"
+   },
+   "value": {
+    "en": "40 A",
+    "ar": "40 A",
+    "ru": "40 A"
+   },
+   "label": {
+    "en": "ABS\\ESP2",
+    "ar": "ABS\\ESP2",
+    "ru": "ABS\\ESP2"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Air conditioning compressor",
+    "ar": "ضاغط التكييف",
+    "ru": "Компрессор кондиционера"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "COMPRESSOR",
+    "ar": "COMPRESSOR",
+    "ru": "COMPRESSOR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Sunroof",
+    "ar": "فتحة السقف",
+    "ru": "Люк"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "[SUNROOF]",
+    "ar": "[SUNROOF]",
+    "ru": "[SUNROOF]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Driver's power seat",
+    "ar": "مقعد السائق الكهربائي",
+    "ru": "Электропривод сиденья водителя"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "[D.POWER SEAT]",
+    "ar": "[D.POWER SEAT]",
+    "ru": "[D.POWER SEAT]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Front passenger's power seat",
+    "ar": "مقعد الراكب الأمامي الكهربائي",
+    "ru": "Электропривод сиденья пассажира"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "[P.POWER SEAT]",
+    "ar": "[P.POWER SEAT]",
+    "ru": "[P.POWER SEAT]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Heating of the right front seat",
+    "ar": "تدفئة المقعد الأمامي الأيمن",
+    "ru": "Подогрев правого переднего сиденья"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "[R.F.SEAT WARM]",
+    "ar": "[R.F.SEAT WARM]",
+    "ru": "[R.F.SEAT WARM]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Heating of the left front seat",
+    "ar": "تدفئة المقعد الأمامي الأيسر",
+    "ru": "Подогрев левого переднего сиденья"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "[L.F.SEAT WARM]",
+    "ar": "[L.F.SEAT WARM]",
+    "ru": "[L.F.SEAT WARM]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Electronic parking brake (EPB)",
+    "ar": "فرامل الانتظار الكهربائية (EPB)",
+    "ru": "Электроручник (EPB)"
+   },
+   "value": {
+    "en": "30 A",
+    "ar": "30 A",
+    "ru": "30 A"
+   },
+   "label": {
+    "en": "EPB",
+    "ar": "EPB",
+    "ru": "EPB"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Central locking",
+    "ar": "القفل المركزي",
+    "ru": "Центральный замок"
+   },
+   "value": {
+    "en": "30 A",
+    "ar": "30 A",
+    "ru": "30 A"
+   },
+   "label": {
+    "en": "DOOR LOCK",
+    "ar": "DOOR LOCK",
+    "ru": "DOOR LOCK"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Fuel pump",
+    "ar": "مضخة الوقود",
+    "ru": "Топливный насос"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "FUEL PUMP",
+    "ar": "FUEL PUMP",
+    "ru": "FUEL PUMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Horn",
+    "ar": "الزمور",
+    "ru": "Звуковой сигнал"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "HORN",
+    "ar": "HORN",
+    "ru": "HORN"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Hazard lights",
+    "ar": "أضواء الطوارئ",
+    "ru": "Аварийная сигнализация"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "HAZARD",
+    "ar": "HAZARD",
+    "ru": "HAZARD"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Body control module (BCM)",
+    "ar": "وحدة التحكم بالجسم (BCM)",
+    "ru": "Блок управления кузовом (BCM)"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "BCM",
+    "ar": "BCM",
+    "ru": "BCM"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Gearbox control unit (TCU)",
+    "ar": "وحدة التحكم بناقل الحركة (TCU)",
+    "ru": "Блок управления коробкой передач (TCU)"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "[TCU]",
+    "ar": "[TCU]",
+    "ru": "[TCU]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Brake lights",
+    "ar": "أضواء الفرامل",
+    "ru": "Стоп-сигналы"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "BRAKE LAMP",
+    "ar": "BRAKE LAMP",
+    "ru": "BRAKE LAMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2026-06",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "Andre",
+     "date": "2026-06-04",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/47013"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Rear fog lights",
+    "ar": "أضواء الضباب الخلفية",
+    "ru": "Задние противотуманки"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "R.FOG LAMP",
+    "ar": "R.FOG LAMP",
+    "ru": "R.FOG LAMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "Arсhi 77",
+     "date": "2026-12-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/54363"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Front fog lights",
+    "ar": "أضواء الضباب الأمامية",
+    "ru": "Передние противотуманки"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "[F.FOG LAMP]",
+    "ar": "[F.FOG LAMP]",
+    "ru": "[F.FOG LAMP]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Front fog lights",
+    "ar": "أضواء الضباب الأمامية",
+    "ru": "Передние противотуманки"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "F.FOG LAMP",
+    "ar": "F.FOG LAMP",
+    "ru": "F.FOG LAMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Diagram shared in the group.",
+    "ar": "مخطط متداول في المجموعة.",
+    "ru": "Схема, которой делятся в группе."
+   },
+   "people": 1,
+   "first": "2024-03",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Engine control unit, B+",
+    "ar": "وحدة التحكم بالمحرك، B+",
+    "ru": "Блок управления двигателем, B+"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "ENGINE B+",
+    "ar": "ENGINE B+",
+    "ru": "ENGINE B+"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Keyless entry 1",
+    "ar": "الدخول بلا مفتاح 1",
+    "ru": "Бесключевой доступ 1"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "[PKE1]",
+    "ar": "[PKE1]",
+    "ru": "[PKE1]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Keyless entry 2",
+    "ar": "الدخول بلا مفتاح 2",
+    "ru": "Бесключевой доступ 2"
+   },
+   "value": {
+    "en": "25 A",
+    "ar": "25 A",
+    "ru": "25 A"
+   },
+   "label": {
+    "en": "[PKE2]",
+    "ar": "[PKE2]",
+    "ru": "[PKE2]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Engine control unit 1",
+    "ar": "وحدة التحكم بالمحرك 1",
+    "ru": "Блок управления двигателем 1"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "ECU1",
+    "ar": "ECU1",
+    "ru": "ECU1"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Engine control unit 2",
+    "ar": "وحدة التحكم بالمحرك 2",
+    "ru": "Блок управления двигателем 2"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "[ECU2]",
+    "ar": "[ECU2]",
+    "ru": "[ECU2]"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Optional equipment.",
+    "ar": "تجهيز اختياري.",
+    "ru": "Опция."
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Valves (VALVE)",
+    "ar": "الصمامات (VALVE)",
+    "ru": "Клапаны (VALVE)"
+   },
+   "value": {
+    "en": "20 A",
+    "ar": "20 A",
+    "ru": "20 A"
+   },
+   "label": {
+    "en": "VALVE",
+    "ar": "VALVE",
+    "ru": "VALVE"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Oxygen sensors and ignition",
+    "ar": "حساسات الأكسجين والإشعال",
+    "ru": "Датчики кислорода и зажигание"
+   },
+   "value": {
+    "en": "30 A",
+    "ar": "30 A",
+    "ru": "30 A"
+   },
+   "label": {
+    "en": "OXYGEN SENSOR IGNITION",
+    "ar": "OXYGEN SENSOR IGNITION",
+    "ru": "OXYGEN SENSOR IGNITION"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Ignition coils",
+    "ar": "كويلات الإشعال (البوبينات)",
+    "ru": "Катушки зажигания"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "IGNITION COIL",
+    "ar": "IGNITION COIL",
+    "ru": "IGNITION COIL"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Oxygen sensors",
+    "ar": "حساسات الأكسجين",
+    "ru": "Датчики кислорода"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "OXYGEN SENSOR",
+    "ar": "OXYGEN SENSOR",
+    "ru": "OXYGEN SENSOR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Outside mirrors",
+    "ar": "المرايا الخارجية",
+    "ru": "Наружные зеркала"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "OUTSIDE MIRR",
+    "ar": "OUTSIDE MIRR",
+    "ru": "OUTSIDE MIRR"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Low beam, left",
+    "ar": "الضوء المنخفض، يسار",
+    "ru": "Ближний свет, левый"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "H\\L LOW L",
+    "ar": "H\\L LOW L",
+    "ru": "H\\L LOW L"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Low beam, left",
+    "ar": "الضوء المنخفض، يسار",
+    "ru": "Ближний свет, левый"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "Si41 Front Low Beam Light LH",
+    "ar": "Si41 Front Low Beam Light LH",
+    "ru": "Si41 Front Low Beam Light LH"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T",
+    "1.8TD"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Wiring diagram, page 1115; it covers the 2.0, 1.8T and 1.8TD.",
+    "ar": "مخطط الأسلاك، الصفحة 1115؛ ويشمل محركات 2.0 و1.8T و1.8TD.",
+    "ru": "Схема проводки, страница 1115; она для 2.0, 1.8T и 1.8TD."
+   },
+   "people": 1,
+   "first": "2025-11",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Low beam, right",
+    "ar": "الضوء المنخفض، يمين",
+    "ru": "Ближний свет, правый"
+   },
+   "value": {
+    "en": "15 A",
+    "ar": "15 A",
+    "ru": "15 A"
+   },
+   "label": {
+    "en": "H\\L LOW R",
+    "ar": "H\\L LOW R",
+    "ru": "H\\L LOW R"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Low beam, right",
+    "ar": "الضوء المنخفض، يمين",
+    "ru": "Ближний свет, правый"
+   },
+   "value": {
+    "en": "10 A",
+    "ar": "10 A",
+    "ru": "10 A"
+   },
+   "label": {
+    "en": "Si40 Front Low Beam Light RH",
+    "ar": "Si40 Front Low Beam Light RH",
+    "ru": "Si40 Front Low Beam Light RH"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T",
+    "1.8TD"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Wiring diagram, page 1115; it covers the 2.0, 1.8T and 1.8TD.",
+    "ar": "مخطط الأسلاك، الصفحة 1115؛ ويشمل محركات 2.0 و1.8T و1.8TD.",
+    "ru": "Схема проводки, страница 1115; она для 2.0, 1.8T и 1.8TD."
+   },
+   "people": 1,
+   "first": "2025-11",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "High beam, left",
+    "ar": "الضوء العالي، يسار",
+    "ru": "Дальний свет, левый"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "H\\L HIGH L",
+    "ar": "H\\L HIGH L",
+    "ru": "H\\L HIGH L"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "High beam, right",
+    "ar": "الضوء العالي، يمين",
+    "ru": "Дальний свет, правый"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "H\\L HIGH R",
+    "ar": "H\\L HIGH R",
+    "ru": "H\\L HIGH R"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2022-08",
+   "last": "2024-03",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Switch and panel backlight (TNS)",
+    "ar": "إضاءة الأزرار واللوحة (TNS)",
+    "ru": "Подсветка кнопок и панели (TNS)"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "TNS",
+    "ar": "TNS",
+    "ru": "TNS"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Read from the Chinese label, 背光照明; the group's diagram names this fuse and NIGHT LAMP the other way round.",
+    "ar": "قراءة من التسمية الصينية 背光照明؛ ومخطط المجموعة يعكس اسمي هذا الفيوز وNIGHT LAMP.",
+    "ru": "Прочитано по китайской подписи 背光照明; на схеме из группы этот предохранитель и NIGHT LAMP названы наоборот."
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  },
+  {
+   "table": "fuses",
+   "group": {
+    "en": "Engine bay box (next to the battery)",
+    "ar": "علبة حجرة المحرك (بجانب البطارية)",
+    "ru": "Блок под капотом (рядом с аккумулятором)"
+   },
+   "item": {
+    "en": "Position, tail and number-plate lights (NIGHT LAMP)",
+    "ar": "أضواء الوقوف الأمامية والخلفية وضوء لوحة الأرقام (NIGHT LAMP)",
+    "ru": "Габариты и подсветка номера (NIGHT LAMP)"
+   },
+   "value": {
+    "en": "5 A",
+    "ar": "5 A",
+    "ru": "5 A"
+   },
+   "label": {
+    "en": "NIGHT LAMP",
+    "ar": "NIGHT LAMP",
+    "ru": "NIGHT LAMP"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Read from the Chinese label, 夜行灯; the group's diagram names this fuse and TNS the other way round.",
+    "ar": "قراءة من التسمية الصينية 夜行灯؛ ومخطط المجموعة يعكس اسمي هذا الفيوز وTNS.",
+    "ru": "Прочитано по китайской подписи 夜行灯; на схеме из группы этот предохранитель и TNS названы наоборот."
+   },
+   "people": 2,
+   "first": "2022-08",
+   "last": "2025-11",
+   "sources": [
+    {
+     "author": "Alex",
+     "date": "2022-08-17",
+     "in": "FuseAndRelay: X80 fuse box",
+     "url": "https://fuseandrelay.com/other/faw-besturn-x80.html"
+    },
+    {
+     "author": "Денис З",
+     "date": "2024-03-26",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/875"
+    },
+    {
+     "author": "🇯‌🇺‌🇱‌🇮‌🇦‌",
+     "date": "2025-11-23",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/35818"
+    }
+   ]
+  }
+ ]
+}

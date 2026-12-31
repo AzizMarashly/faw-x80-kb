@@ -1,0 +1,1808 @@
+{
+ "id": "bulbs",
+ "title": {
+  "en": "Bulbs",
+  "ar": "اللمبات",
+  "ru": "Лампы"
+ },
+ "updated": "2026-12-31",
+ "page": "https://fawx80.car.marashly.com/reference/bulbs/",
+ "rows": [
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Halogen headlight, low and high beam in one",
+    "ar": "المصباح الأمامي الهالوجين، منخفض وعالٍ في لمبة واحدة",
+    "ru": "Галогеновая фара, ближний и дальний в одной лампе"
+   },
+   "value": {
+    "en": "HIR2, 55 W",
+    "ar": "HIR2، 55 واط",
+    "ru": "HIR2, 55 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Halogen headlight, low and high beam in one",
+    "ar": "المصباح الأمامي الهالوجين، منخفض وعالٍ في لمبة واحدة",
+    "ru": "Галогеновая фара, ближний и дальний в одной лампе"
+   },
+   "value": {
+    "en": "HIR2, 55 W",
+    "ar": "HIR2، 55 واط",
+    "ru": "HIR2, 55 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Xenon headlight, low and high beam in one",
+    "ar": "المصباح الأمامي الزينون، منخفض وعالٍ في لمبة واحدة",
+    "ru": "Ксеноновая фара, ближний и дальний в одной лампе"
+   },
+   "value": {
+    "en": "D3S, 35 W",
+    "ar": "D3S، 35 واط",
+    "ru": "D3S, 35 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front turn signal",
+    "ar": "الغماز الأمامي",
+    "ru": "Передний поворотник"
+   },
+   "value": {
+    "en": "PY21W, 21 W",
+    "ar": "PY21W، 21 واط",
+    "ru": "PY21W, 21 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front turn signal",
+    "ar": "الغماز الأمامي",
+    "ru": "Передний поворотник"
+   },
+   "value": {
+    "en": "PY21W, 21 W",
+    "ar": "PY21W، 21 واط",
+    "ru": "PY21W, 21 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front position light",
+    "ar": "ضوء الوقوف الأمامي",
+    "ru": "Передний габарит"
+   },
+   "value": {
+    "en": "LED, 0.2 W",
+    "ar": "LED، 0.2 واط",
+    "ru": "LED, 0,2 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front position light",
+    "ar": "ضوء الوقوف الأمامي",
+    "ru": "Передний габарит"
+   },
+   "value": {
+    "en": "LED, 0.2 W",
+    "ar": "LED، 0.2 واط",
+    "ru": "LED, 0,2 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Daytime running light",
+    "ar": "ضوء النهار",
+    "ru": "Дневной ходовой огонь"
+   },
+   "value": {
+    "en": "LED, 1 W",
+    "ar": "LED، 1 واط",
+    "ru": "LED, 1 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Side turn signal",
+    "ar": "الغماز الجانبي",
+    "ru": "Боковой повторитель поворота"
+   },
+   "value": {
+    "en": "LED, 1 W/0.3 W",
+    "ar": "LED، 1 واط/0.3 واط",
+    "ru": "LED, 1 Вт/0,3 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Side turn signal",
+    "ar": "الغماز الجانبي",
+    "ru": "Боковой повторитель поворота"
+   },
+   "value": {
+    "en": "LED, 0.5 W per LED",
+    "ar": "LED، 0.5 واط لكل LED",
+    "ru": "LED, 0,5 Вт на светодиод"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front fog light",
+    "ar": "ضوء الضباب الأمامي",
+    "ru": "Передняя противотуманка"
+   },
+   "value": {
+    "en": "55 W, no type given",
+    "ar": "55 واط، والنوع غير مذكور",
+    "ru": "55 Вт, тип не указан"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front fog light",
+    "ar": "ضوء الضباب الأمامي",
+    "ru": "Передняя противотуманка"
+   },
+   "value": {
+    "en": "55 W, no type given",
+    "ar": "55 واط، والنوع غير مذكور",
+    "ru": "55 Вт, тип не указан"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Front fog light",
+    "ar": "ضوء الضباب الأمامي",
+    "ru": "Передняя противотуманка"
+   },
+   "value": {
+    "en": "LED",
+    "ar": "LED",
+    "ru": "LED"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018, page on changing bulbs; its table says otherwise.",
+    "ar": "دليل 2018، صفحة تبديل اللمبات؛ وجدوله يذكر غير ذلك.",
+    "ru": "Руководство 2018 года, страница о замене ламп; в его таблице иначе."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=196"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Brake light",
+    "ar": "ضوء الفرامل",
+    "ru": "Стоп-сигнал"
+   },
+   "value": {
+    "en": "P21W, 21 W",
+    "ar": "P21W، 21 واط",
+    "ru": "P21W, 21 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Brake light",
+    "ar": "ضوء الفرامل",
+    "ru": "Стоп-сигнал"
+   },
+   "value": {
+    "en": "P21W, 21 W",
+    "ar": "P21W، 21 واط",
+    "ru": "P21W, 21 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "High brake light on the rear window",
+    "ar": "ضوء الفرامل العلوي على الزجاج الخلفي",
+    "ru": "Дополнительный стоп-сигнал на заднем стекле"
+   },
+   "value": {
+    "en": "LED, 0.1 W",
+    "ar": "LED، 0.1 واط",
+    "ru": "LED, 0,1 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "High brake light on the rear window",
+    "ar": "ضوء الفرامل العلوي على الزجاج الخلفي",
+    "ru": "Дополнительный стоп-сигнал на заднем стекле"
+   },
+   "value": {
+    "en": "LED, 0.1 W per LED",
+    "ar": "LED، 0.1 واط لكل LED",
+    "ru": "LED, 0,1 Вт на светодиод"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear position light",
+    "ar": "ضوء الوقوف الخلفي",
+    "ru": "Задний габарит"
+   },
+   "value": {
+    "en": "LED, 0.2 W",
+    "ar": "LED، 0.2 واط",
+    "ru": "LED, 0,2 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear position light",
+    "ar": "ضوء الوقوف الخلفي",
+    "ru": "Задний габарит"
+   },
+   "value": {
+    "en": "LED, 0.5 W per LED",
+    "ar": "LED، 0.5 واط لكل LED",
+    "ru": "LED, 0,5 Вт на светодиод"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018; in the part of the lamp on the tailgate 0.1 W.",
+    "ar": "دليل 2018؛ وفي جزء المصباح على الباب الخلفي 0.1 واط.",
+    "ru": "Руководство 2018 года; в части фонаря на двери багажника 0,1 Вт."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear turn signal",
+    "ar": "الغماز الخلفي",
+    "ru": "Задний поворотник"
+   },
+   "value": {
+    "en": "PY21W, 21 W",
+    "ar": "PY21W، 21 واط",
+    "ru": "PY21W, 21 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear turn signal",
+    "ar": "الغماز الخلفي",
+    "ru": "Задний поворотник"
+   },
+   "value": {
+    "en": "LED, 0.5 W per LED",
+    "ar": "LED، 0.5 واط لكل LED",
+    "ru": "LED, 0,5 Вт на светодиод"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Reversing light",
+    "ar": "ضوء الرجوع",
+    "ru": "Фонарь заднего хода"
+   },
+   "value": {
+    "en": "P21W, 21 W",
+    "ar": "P21W، 21 واط",
+    "ru": "P21W, 21 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Reversing light",
+    "ar": "ضوء الرجوع",
+    "ru": "Фонарь заднего хода"
+   },
+   "value": {
+    "en": "P21W, 21 W",
+    "ar": "P21W، 21 واط",
+    "ru": "P21W, 21 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Reversing light",
+    "ar": "ضوء الرجوع",
+    "ru": "Фонарь заднего хода"
+   },
+   "value": {
+    "en": "W16W (T15)",
+    "ar": "W16W (T15)",
+    "ru": "W16W (T15)"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "An owner fitted an LED bulb of this type; the question was about a restyled car.",
+    "ar": "ركّب أحد الملاك لمبة LED من هذا النوع؛ والسؤال كان عن سيارة محدّثة.",
+    "ru": "Владелец ставил светодиодную лампу этого типа; вопрос был о рестайлинге."
+   },
+   "people": 1,
+   "first": "2025-12",
+   "last": "2025-12",
+   "sources": [
+    {
+     "author": "Vadim F",
+     "date": "2025-12-19",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/37078"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Reversing light",
+    "ar": "ضوء الرجوع",
+    "ru": "Фонарь заднего хода"
+   },
+   "value": {
+    "en": "W16W",
+    "ar": "W16W",
+    "ru": "W16W"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "A list of accessories in the group.",
+    "ar": "قائمة إكسسوارات في المجموعة.",
+    "ru": "Список аксессуаров в группе."
+   },
+   "people": 1,
+   "first": "2024-04",
+   "last": "2024-04",
+   "sources": [
+    {
+     "author": "Валера",
+     "date": "2024-04-28",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/3170"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear fog light",
+    "ar": "ضوء الضباب الخلفي",
+    "ru": "Задняя противотуманка"
+   },
+   "value": {
+    "en": "P21W, 21 W",
+    "ar": "P21W، 21 واط",
+    "ru": "P21W, 21 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear fog light",
+    "ar": "ضوء الضباب الخلفي",
+    "ru": "Задняя противотуманка"
+   },
+   "value": {
+    "en": "P21W, 21 W",
+    "ar": "P21W، 21 واط",
+    "ru": "P21W, 21 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Rear fog light",
+    "ar": "ضوء الضباب الخلفي",
+    "ru": "Задняя противотуманка"
+   },
+   "value": {
+    "en": "LED",
+    "ar": "LED",
+    "ru": "LED"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018, page on changing bulbs; its table says otherwise.",
+    "ar": "دليل 2018، صفحة تبديل اللمبات؛ وجدوله يذكر غير ذلك.",
+    "ru": "Руководство 2018 года, страница о замене ламп; в его таблице иначе."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=196"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Number plate light",
+    "ar": "ضوء لوحة الأرقام",
+    "ru": "Освещение номерного знака"
+   },
+   "value": {
+    "en": "W5W, 5 W",
+    "ar": "W5W، 5 واط",
+    "ru": "W5W, 5 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=306"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Outside lights",
+    "ar": "الأضواء الخارجية",
+    "ru": "Наружный свет"
+   },
+   "item": {
+    "en": "Number plate light",
+    "ar": "ضوء لوحة الأرقام",
+    "ru": "Освещение номерного знака"
+   },
+   "value": {
+    "en": "LED, 0.2 W per LED",
+    "ar": "LED، 0.2 واط لكل LED",
+    "ru": "LED, 0,2 Вт на светодиод"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Inside lights",
+    "ar": "الأضواء الداخلية",
+    "ru": "Свет в салоне"
+   },
+   "item": {
+    "en": "Luggage compartment light",
+    "ar": "ضوء الصندوق",
+    "ru": "Освещение багажника"
+   },
+   "value": {
+    "en": "C5W, 5 W",
+    "ar": "C5W، 5 واط",
+    "ru": "C5W, 5 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=306"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Inside lights",
+    "ar": "الأضواء الداخلية",
+    "ru": "Свет в салоне"
+   },
+   "item": {
+    "en": "Luggage compartment light",
+    "ar": "ضوء الصندوق",
+    "ru": "Освещение багажника"
+   },
+   "value": {
+    "en": "C5W, 5 W",
+    "ar": "C5W، 5 واط",
+    "ru": "C5W, 5 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Inside lights",
+    "ar": "الأضواء الداخلية",
+    "ru": "Свет в салоне"
+   },
+   "item": {
+    "en": "Luggage compartment light",
+    "ar": "ضوء الصندوق",
+    "ru": "Освещение багажника"
+   },
+   "value": {
+    "en": "W5W",
+    "ar": "W5W",
+    "ru": "W5W"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "A list of accessories in the group.",
+    "ar": "قائمة إكسسوارات في المجموعة.",
+    "ru": "Список аксессуаров в группе."
+   },
+   "people": 1,
+   "first": "2024-04",
+   "last": "2024-04",
+   "sources": [
+    {
+     "author": "Валера",
+     "date": "2024-04-28",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/3170"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Inside lights",
+    "ar": "الأضواء الداخلية",
+    "ru": "Свет в салоне"
+   },
+   "item": {
+    "en": "Front and rear cabin lights",
+    "ar": "ضوءا المقصورة الأمامي والخلفي",
+    "ru": "Передний и задний плафоны салона"
+   },
+   "value": {
+    "en": "C8W, 8 W",
+    "ar": "C8W، 8 واط",
+    "ru": "C8W, 8 Вт"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=306"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Inside lights",
+    "ar": "الأضواء الداخلية",
+    "ru": "Свет в салоне"
+   },
+   "item": {
+    "en": "Front and rear cabin lights",
+    "ar": "ضوءا المقصورة الأمامي والخلفي",
+    "ru": "Передний и задний плафоны салона"
+   },
+   "value": {
+    "en": "C8W, 8 W",
+    "ar": "C8W، 8 واط",
+    "ru": "C8W, 8 Вт"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "bulbs",
+   "group": {
+    "en": "Inside lights",
+    "ar": "الأضواء الداخلية",
+    "ru": "Свет в салоне"
+   },
+   "item": {
+    "en": "Front and rear cabin lights",
+    "ar": "ضوءا المقصورة الأمامي والخلفي",
+    "ru": "Передний и задний плафоны салона"
+   },
+   "value": {
+    "en": "C5W, 31 mm",
+    "ar": "C5W، 31 مم",
+    "ru": "C5W, 31 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "A list of accessories in the group.",
+    "ar": "قائمة إكسسوارات في المجموعة.",
+    "ru": "Список аксессуаров в группе."
+   },
+   "people": 1,
+   "first": "2024-04",
+   "last": "2024-04",
+   "sources": [
+    {
+     "author": "Валера",
+     "date": "2024-04-28",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/3170"
+    }
+   ]
+  }
+ ]
+}

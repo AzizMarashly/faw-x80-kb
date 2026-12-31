@@ -1,0 +1,3179 @@
+{
+ "id": "service-schedule",
+ "title": {
+  "en": "Service schedule",
+  "ar": "جدول الصيانة",
+  "ru": "График обслуживания"
+ },
+ "updated": "2026-12-31",
+ "page": "https://fawx80.car.marashly.com/reference/service-schedule/",
+ "rows": [
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil and oil filter",
+    "ar": "زيت المحرك وفلتر الزيت",
+    "ru": "Моторное масло и масляный фильтр"
+   },
+   "value": {
+    "en": "replace every 5,000 km or 6 months",
+    "ar": "تبديل كل 5,000 كم أو 6 أشهر",
+    "ru": "менять каждые 5 000 км или 6 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; sooner with dust, long idling, long driving in the cold or frequent short trips.",
+    "ar": "دليل 2017؛ وأقرب من ذلك مع الغبار أو دوران الخمول الطويل أو القيادة الطويلة في البرد أو المشاوير القصيرة المتكررة.",
+    "ru": "Руководство 2017 года; чаще при пыли, долгом холостом ходе, долгой езде в холод, частых коротких поездках."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Engine oil and oil filter",
+    "ar": "زيت المحرك وفلتر الزيت",
+    "ru": "Моторное масло и масляный фильтр"
+   },
+   "value": {
+    "en": "replace every 5,000 km or 6 months",
+    "ar": "تبديل كل 5,000 كم أو 6 أشهر",
+    "ru": "менять каждые 5 000 км или 6 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Air filter, cleaning",
+    "ar": "فلتر الهواء، التنظيف",
+    "ru": "Воздушный фильтр, чистка"
+   },
+   "value": {
+    "en": "clean every 10,000 km or 6 months",
+    "ar": "تنظيف كل 10,000 كم أو 6 أشهر",
+    "ru": "чистить каждые 10 000 км или 6 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; more often in sand and dust.",
+    "ar": "دليل 2017؛ وأكثر من ذلك مع الرمل والغبار.",
+    "ru": "Руководство 2017 года; чаще при песке и пыли."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Air filter, replacement",
+    "ar": "فلتر الهواء، التبديل",
+    "ru": "Воздушный фильтр, замена"
+   },
+   "value": {
+    "en": "replace every 40,000 km or 24 months",
+    "ar": "تبديل كل 40,000 كم أو 24 شهرًا",
+    "ru": "менять каждые 40 000 км или 24 месяца"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Air filter, replacement",
+    "ar": "فلتر الهواء، التبديل",
+    "ru": "Воздушный фильтр, замена"
+   },
+   "value": {
+    "en": "replace every 40,000 km or 48 months",
+    "ar": "تبديل كل 40,000 كم أو 48 شهرًا",
+    "ru": "менять каждые 40 000 км или 48 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Throttle body",
+    "ar": "جسم الخانق",
+    "ru": "Корпус дроссельной заслонки"
+   },
+   "value": {
+    "en": "clean every 20,000 km or 12 months",
+    "ar": "تنظيف كل 20,000 كم أو 12 شهرًا",
+    "ru": "чистить каждые 20 000 км или 12 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Drive belts",
+    "ar": "السيور",
+    "ru": "Приводные ремни"
+   },
+   "value": {
+    "en": "check every 10,000 km or 6 months",
+    "ar": "فحص كل 10,000 كم أو 6 أشهر",
+    "ru": "проверять каждые 10 000 км или 6 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Engine",
+    "ar": "المحرك",
+    "ru": "Двигатель"
+   },
+   "item": {
+    "en": "Valve clearance",
+    "ar": "خلوص الصمامات",
+    "ru": "Зазоры клапанов"
+   },
+   "value": {
+    "en": "check every 120,000 km",
+    "ar": "فحص كل 120,000 كم",
+    "ru": "проверять каждые 120 000 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; by ear: adjust if there is noise.",
+    "ar": "دليل 2017؛ بالسمع: يُضبط إذا سُمع صوت.",
+    "ru": "Руководство 2017 года; на слух: регулировать, если слышен шум."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Ignition and fuel",
+    "ar": "الإشعال والوقود",
+    "ru": "Зажигание и топливо"
+   },
+   "item": {
+    "en": "Spark plugs",
+    "ar": "البواجي (شمعات الإشعال)",
+    "ru": "Свечи зажигания"
+   },
+   "value": {
+    "en": "replace every 40,000 km or 24 months",
+    "ar": "تبديل كل 40,000 كم أو 24 شهرًا",
+    "ru": "менять каждые 40 000 км или 24 месяца"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; check them halfway.",
+    "ar": "دليل 2017؛ وتُفحص في منتصف المدة.",
+    "ru": "Руководство 2017 года; посередине проверять."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Ignition and fuel",
+    "ar": "الإشعال والوقود",
+    "ru": "Зажигание и топливо"
+   },
+   "item": {
+    "en": "Spark plugs",
+    "ar": "البواجي (شمعات الإشعال)",
+    "ru": "Свечи зажигания"
+   },
+   "value": {
+    "en": "replace every 40,000 km or 48 months",
+    "ar": "تبديل كل 40,000 كم أو 48 شهرًا",
+    "ru": "менять каждые 40 000 км или 48 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Ignition and fuel",
+    "ar": "الإشعال والوقود",
+    "ru": "Зажигание и топливо"
+   },
+   "item": {
+    "en": "Ignition coils",
+    "ar": "كويلات الإشعال (البوبينات)",
+    "ru": "Катушки зажигания"
+   },
+   "value": {
+    "en": "check every 20,000 km or 12 months",
+    "ar": "فحص كل 20,000 كم أو 12 شهرًا",
+    "ru": "проверять каждые 20 000 км или 12 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Ignition and fuel",
+    "ar": "الإشعال والوقود",
+    "ru": "Зажигание и топливо"
+   },
+   "item": {
+    "en": "Fuel filter",
+    "ar": "فلتر الوقود",
+    "ru": "Топливный фильтр"
+   },
+   "value": {
+    "en": "replace every 15,000 km or 2 years",
+    "ar": "تبديل كل 15,000 كم أو سنتين",
+    "ru": "менять каждые 15 000 км или 2 года"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Ignition and fuel",
+    "ar": "الإشعال والوقود",
+    "ru": "Зажигание и топливо"
+   },
+   "item": {
+    "en": "Fuel filter",
+    "ar": "فلتر الوقود",
+    "ru": "Топливный фильтр"
+   },
+   "value": {
+    "en": "replace every 15,000 km or 18 months",
+    "ar": "تبديل كل 15,000 كم أو 18 شهرًا",
+    "ru": "менять каждые 15 000 км или 18 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Coolant",
+    "ar": "سائل التبريد",
+    "ru": "Охлаждающая жидкость"
+   },
+   "value": {
+    "en": "replace at 100,000 km or 60 months",
+    "ar": "تبديل عند 100,000 كم أو 60 شهرًا",
+    "ru": "менять на 100 000 км или 60 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; every 2 years if the engine was repaired or coolant was topped up.",
+    "ar": "دليل 2017؛ وكل سنتين إذا أُصلح المحرك أو أُضيف سائل.",
+    "ru": "Руководство 2017 года; каждые 2 года, если двигатель ремонтировался или жидкость доливали."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Cabin filter",
+    "ar": "فلتر المقصورة",
+    "ru": "Салонный фильтр"
+   },
+   "value": {
+    "en": "replace every 20,000 km or 12 months",
+    "ar": "تبديل كل 20,000 كم أو 12 شهرًا",
+    "ru": "менять каждые 20 000 км или 12 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Cabin filter",
+    "ar": "فلتر المقصورة",
+    "ru": "Салонный фильтр"
+   },
+   "value": {
+    "en": "replace every 10,000–20,000 km",
+    "ar": "تبديل كل 10,000–20,000 كم",
+    "ru": "менять каждые 10 000–20 000 км"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018; depending on how clean it is.",
+    "ar": "دليل 2018؛ بحسب نظافته.",
+    "ru": "Руководство 2018 года; смотря по загрязнению."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=156"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Cabin filter",
+    "ar": "فلتر المقصورة",
+    "ru": "Салонный фильтр"
+   },
+   "value": {
+    "en": "replace every 20,000 km or 24 months",
+    "ar": "تبديل كل 20,000 كم أو 24 شهرًا",
+    "ru": "менять каждые 20 000 км или 24 месяца"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Cooling and air conditioning",
+    "ar": "التبريد والتكييف",
+    "ru": "Охлаждение и кондиционер"
+   },
+   "item": {
+    "en": "Refrigerant level",
+    "ar": "مستوى غاز التكييف",
+    "ru": "Уровень хладагента"
+   },
+   "value": {
+    "en": "check every 10,000 km",
+    "ar": "فحص كل 10,000 كم",
+    "ru": "проверять каждые 10 000 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=186"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Fluid of the automatic, level",
+    "ar": "زيت الجير الأوتوماتيك، المستوى",
+    "ru": "Жидкость АКПП, уровень"
+   },
+   "value": {
+    "en": "check every 40,000 km or 24 months",
+    "ar": "فحص كل 40,000 كم أو 24 شهرًا",
+    "ru": "проверять каждые 40 000 км или 24 месяца"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Fluid of the automatic, level",
+    "ar": "زيت الجير الأوتوماتيك، المستوى",
+    "ru": "Жидкость АКПП, уровень"
+   },
+   "value": {
+    "en": "check, replace if necessary every 40,000 km or 48 months",
+    "ar": "فحص، وتبديل عند اللزوم كل 40,000 كم أو 48 شهرًا",
+    "ru": "проверять, при необходимости менять каждые 40 000 км или 48 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome; the months are only in its lists for 2013 to 2018.",
+    "ar": "Autohome؛ وترد الأشهر في قوائمه لموديلات 2013 حتى 2018 فقط.",
+    "ru": "Autohome; месяцы есть только в его списках для 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2013-10",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2013-10-01",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://www.autohome.com.cn/3000/6243/43/Section.html"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Fluid of the automatic, replacement",
+    "ar": "زيت الجير الأوتوماتيك، التبديل",
+    "ru": "Жидкость АКПП, замена"
+   },
+   "value": {
+    "en": "only when necessary",
+    "ar": "عند اللزوم فقط",
+    "ru": "только при необходимости"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Fluid of the automatic, replacement",
+    "ar": "زيت الجير الأوتوماتيك، التبديل",
+    "ru": "Жидкость АКПП, замена"
+   },
+   "value": {
+    "en": "only when necessary",
+    "ar": "عند اللزوم فقط",
+    "ru": "только при необходимости"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Fluid of the automatic, replacement",
+    "ar": "زيت الجير الأوتوماتيك، التبديل",
+    "ru": "Жидкость АКПП, замена"
+   },
+   "value": {
+    "en": "every 40,000–45,000 km",
+    "ar": "كل 40,000–45,000 كم",
+    "ru": "каждые 40 000–45 000 км"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The magazine Za Rulem on used cars of 2017 to 2020.",
+    "ar": "مجلة Za Rulem عن السيارات المستعملة من 2017 حتى 2020.",
+    "ru": "«За рулём» о подержанных машинах 2017–2020 годов."
+   },
+   "people": 0,
+   "first": "2024-11",
+   "last": "2024-11",
+   "sources": [
+    {
+     "author": "Зиновьев Сергей",
+     "date": "2024-11-19",
+     "in": "Za Rulem (zr.ru): buying a used X80",
+     "url": "https://www.zr.ru/content/articles/962417-faw-besturn-x80-2017-2020-neispravnosti/"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Oil of the manual gearbox",
+    "ar": "زيت الجير العادي (اليدوي)",
+    "ru": "Масло МКПП"
+   },
+   "value": {
+    "en": "replace every 60,000 km or 2 years",
+    "ar": "تبديل كل 60,000 كم أو سنتين",
+    "ru": "менять каждые 60 000 км или 2 года"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Oil of the manual gearbox",
+    "ar": "زيت الجير العادي (اليدوي)",
+    "ru": "Масло МКПП"
+   },
+   "value": {
+    "en": "replace every 60,000 km or 72 months",
+    "ar": "تبديل كل 60,000 كم أو 72 شهرًا",
+    "ru": "менять каждые 60 000 км или 72 месяца"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/14882"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Gearbox",
+    "ar": "ناقل الحركة",
+    "ru": "Коробка передач"
+   },
+   "item": {
+    "en": "Oil of the manual gearbox",
+    "ar": "زيت الجير العادي (اليدوي)",
+    "ru": "Масло МКПП"
+   },
+   "value": {
+    "en": "replace every 40,000 km",
+    "ar": "تبديل كل 40,000 كم",
+    "ru": "менять каждые 40 000 км"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Owners about the service book; one shows a photo of its page.",
+    "ar": "ملاك عن دفتر الصيانة؛ ونشر أحدهم صورة صفحته.",
+    "ru": "Владельцы о сервисной книжке; один показал фото страницы."
+   },
+   "people": 2,
+   "first": "2024-09",
+   "last": "2025-07",
+   "sources": [
+    {
+     "author": "Victor 🇷🇺",
+     "date": "2025-03-22",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/21096"
+    },
+    {
+     "author": "Victor 🇷🇺",
+     "date": "2025-07-09",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/28378"
+    },
+    {
+     "author": "V",
+     "date": "2024-09-17",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10986"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Brake fluid, check",
+    "ar": "زيت الفرامل، الفحص",
+    "ru": "Тормозная жидкость, проверка"
+   },
+   "value": {
+    "en": "check every 10,000 km or 6 months",
+    "ar": "فحص كل 10,000 كم أو 6 أشهر",
+    "ru": "проверять каждые 10 000 км или 6 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Brake fluid, replacement",
+    "ar": "زيت الفرامل، التبديل",
+    "ru": "Тормозная жидкость, замена"
+   },
+   "value": {
+    "en": "replace every 40,000 km or 24 months",
+    "ar": "تبديل كل 40,000 كم أو 24 شهرًا",
+    "ru": "менять каждые 40 000 км или 24 месяца"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; every year with hard braking, in mountains or in a damp climate.",
+    "ar": "دليل 2017؛ وكل سنة مع الفرملة الكثيرة أو في الجبال أو في مناخ رطب.",
+    "ru": "Руководство 2017 года; каждый год при частом торможении, в горах или в сыром климате."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Brake fluid, replacement",
+    "ar": "زيت الفرامل، التبديل",
+    "ru": "Тормозная жидкость, замена"
+   },
+   "value": {
+    "en": "replace every 40,000 km or 48 months",
+    "ar": "تبديل كل 40,000 كم أو 48 شهرًا",
+    "ru": "менять каждые 40 000 км или 48 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Brake pipes, hoses and joints",
+    "ar": "أنابيب الفرامل وخراطيمها ووصلاتها",
+    "ru": "Тормозные трубки, шланги и соединения"
+   },
+   "value": {
+    "en": "check every 20,000 km or 12 months",
+    "ar": "فحص كل 20,000 كم أو 12 شهرًا",
+    "ru": "проверять каждые 20 000 км или 12 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Brake booster and its hoses",
+    "ar": "سيرفو الفرامل وخراطيمه",
+    "ru": "Усилитель тормозов и его шланги"
+   },
+   "value": {
+    "en": "check at 10,000, 30,000 and 50,000 km (6, 18 and 30 months), then at 80,000, 100,000, 120,000 and 140,000 km (48, 60, 72 and 84 months)",
+    "ar": "فحص عند 10,000 و30,000 و50,000 كم (6 و18 و30 شهرًا)، ثم عند 80,000 و100,000 و120,000 و140,000 كم (48 و60 و72 و84 شهرًا)",
+    "ru": "проверять на 10 000, 30 000 и 50 000 км (6, 18 и 30 месяцев), затем на 80 000, 100 000, 120 000 и 140 000 км (48, 60, 72 и 84 месяца)"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Brake discs and parking brake",
+    "ar": "أقراص الفرامل وفرامل الانتظار",
+    "ru": "Дисковые тормоза и стояночный тормоз"
+   },
+   "value": {
+    "en": "check every 10,000 km or 6 months",
+    "ar": "فحص كل 10,000 كم أو 6 أشهر",
+    "ru": "проверять каждые 10 000 км или 6 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Front pads, lining",
+    "ar": "فحمات الفرامل الأمامية، سماكة البطانة",
+    "ru": "Передние колодки, толщина накладки"
+   },
+   "value": {
+    "en": "minimum 2 mm, new 12 mm",
+    "ar": "الحد الأدنى 2 مم، الجديد 12 مم",
+    "ru": "минимум 2 мм, новая 12 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Front pads, lining",
+    "ar": "فحمات الفرامل الأمامية، سماكة البطانة",
+    "ru": "Передние колодки, толщина накладки"
+   },
+   "value": {
+    "en": "replace at 3 mm",
+    "ar": "تبديل عند 3 مم",
+    "ru": "менять при 3 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018, what it recommends.",
+    "ar": "دليل 2018، ما يوصي به.",
+    "ru": "Руководство 2018 года, рекомендация."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=176"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Front pads, lining",
+    "ar": "فحمات الفرامل الأمامية، سماكة البطانة",
+    "ru": "Передние колодки, толщина накладки"
+   },
+   "value": {
+    "en": "minimum 2 mm, new 11.5 mm",
+    "ar": "الحد الأدنى 2 مم، الجديد 11.5 مم",
+    "ru": "минимум 2 мм, новая 11,5 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Rear pads, lining",
+    "ar": "فحمات الفرامل الخلفية، سماكة البطانة",
+    "ru": "Задние колодки, толщина накладки"
+   },
+   "value": {
+    "en": "minimum 2 mm, new 9 mm",
+    "ar": "الحد الأدنى 2 مم، الجديد 9 مم",
+    "ru": "минимум 2 мм, новая 9 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; the page heads this table \"front\" a second time; \"rear\" is inferred.",
+    "ar": "دليل 2017؛ تضع الصفحة عنوان «الأمامية» مرة ثانية فوق هذا الجدول؛ وكلمة «الخلفية» استنتاج.",
+    "ru": "Руководство 2017 года; страница второй раз озаглавливает таблицу «передние»; «задние» — вывод."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Rear pads, lining",
+    "ar": "فحمات الفرامل الخلفية، سماكة البطانة",
+    "ru": "Задние колодки, толщина накладки"
+   },
+   "value": {
+    "en": "replace at 3 mm",
+    "ar": "تبديل عند 3 مم",
+    "ru": "менять при 3 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018, what it recommends.",
+    "ar": "دليل 2018، ما يوصي به.",
+    "ru": "Руководство 2018 года, рекомендация."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=176"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Rear pads, lining",
+    "ar": "فحمات الفرامل الخلفية، سماكة البطانة",
+    "ru": "Задние колодки, толщина накладки"
+   },
+   "value": {
+    "en": "minimum 2 mm, new 8 mm",
+    "ar": "الحد الأدنى 2 مم، الجديد 8 مم",
+    "ru": "минимум 2 мм, новая 8 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Front brake disc, thickness",
+    "ar": "قرص الفرامل الأمامي، السماكة",
+    "ru": "Передний тормозной диск, толщина"
+   },
+   "value": {
+    "en": "minimum 23 mm, new 25 mm",
+    "ar": "الحد الأدنى 23 مم، الجديد 25 مم",
+    "ru": "минимум 23 мм, новый 25 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Front brake disc, thickness",
+    "ar": "قرص الفرامل الأمامي، السماكة",
+    "ru": "Передний тормозной диск, толщина"
+   },
+   "value": {
+    "en": "minimum 23 mm, new 25 mm",
+    "ar": "الحد الأدنى 23 مم، الجديد 25 مم",
+    "ru": "минимум 23 мм, новый 25 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Front brake disc, thickness",
+    "ar": "قرص الفرامل الأمامي، السماكة",
+    "ru": "Передний тормозной диск, толщина"
+   },
+   "value": {
+    "en": "minimum 23 mm, new 25 mm",
+    "ar": "الحد الأدنى 23 مم، الجديد 25 مم",
+    "ru": "минимум 23 мм, новый 25 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "catalogue",
+   "sources_differ": false,
+   "note": {
+    "en": "Brembo's disc for the X80, 299 mm across.",
+    "ar": "قرص Brembo لسيارة X80، قطره 299 مم.",
+    "ru": "Диск Brembo для X80, диаметр 299 мм."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "Brembo",
+     "date": "~2026-12-22",
+     "in": "Brembo: X80 brake discs and pads",
+     "url": "https://www.bremboparts.com/europe/en/catalogue/besturn-faw-x80-2-0/000100133-1"
+    },
+    {
+     "author": "Brembo",
+     "date": "~2026-12-22",
+     "in": "Brembo: X80 brake discs and pads",
+     "url": "https://www.bremboparts.com/europe/en/catalogue/besturn-faw-x80-2-3/000100134-1"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Rear brake disc, thickness",
+    "ar": "قرص الفرامل الخلفي، السماكة",
+    "ru": "Задний тормозной диск, толщина"
+   },
+   "value": {
+    "en": "minimum 8 mm, new 10 mm",
+    "ar": "الحد الأدنى 8 مم، الجديد 10 مم",
+    "ru": "минимум 8 мм, новый 10 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; the page heads this table \"front\" a second time; \"rear\" is inferred.",
+    "ar": "دليل 2017؛ تضع الصفحة عنوان «الأمامية» مرة ثانية فوق هذا الجدول؛ وكلمة «الخلفية» استنتاج.",
+    "ru": "Руководство 2017 года; страница второй раз озаглавливает таблицу «передние»; «задние» — вывод."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Rear brake disc, thickness",
+    "ar": "قرص الفرامل الخلفي، السماكة",
+    "ru": "Задний тормозной диск, толщина"
+   },
+   "value": {
+    "en": "minimum 8 mm, new 10 mm",
+    "ar": "الحد الأدنى 8 مم، الجديد 10 مم",
+    "ru": "минимум 8 мм, новый 10 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Rear brake disc, thickness",
+    "ar": "قرص الفرامل الخلفي، السماكة",
+    "ru": "Задний тормозной диск, толщина"
+   },
+   "value": {
+    "en": "minimum 8 mm, new 10 mm",
+    "ar": "الحد الأدنى 8 مم، الجديد 10 مم",
+    "ru": "минимум 8 мм, новый 10 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "catalogue",
+   "sources_differ": false,
+   "note": {
+    "en": "Brembo's disc for the X80, 280 mm across.",
+    "ar": "قرص Brembo لسيارة X80، قطره 280 مم.",
+    "ru": "Диск Brembo для X80, диаметр 280 мм."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "Brembo",
+     "date": "~2026-12-22",
+     "in": "Brembo: X80 brake discs and pads",
+     "url": "https://www.bremboparts.com/europe/en/catalogue/besturn-faw-x80-2-0/000100133-1"
+    },
+    {
+     "author": "Brembo",
+     "date": "~2026-12-22",
+     "in": "Brembo: X80 brake discs and pads",
+     "url": "https://www.bremboparts.com/europe/en/catalogue/besturn-faw-x80-2-3/000100134-1"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Power steering: fluid, pipes and joints",
+    "ar": "المقود الهيدروليكي (الباور): الزيت والأنابيب والوصلات",
+    "ru": "ГУР: жидкость, трубы и соединения"
+   },
+   "value": {
+    "en": "check every 10,000 km or 6 months",
+    "ar": "فحص كل 10,000 كم أو 6 أشهر",
+    "ru": "проверять каждые 10 000 км или 6 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Brakes and steering",
+    "ar": "الفرامل والمقود",
+    "ru": "Тормоза и рулевое управление"
+   },
+   "item": {
+    "en": "Power steering: fluid, pipes and joints",
+    "ar": "المقود الهيدروليكي (الباور): الزيت والأنابيب والوصلات",
+    "ru": "ГУР: жидкость, трубы и соединения"
+   },
+   "value": {
+    "en": "check, replace if necessary every 10,000 km or 12 months",
+    "ar": "فحص، وتبديل عند اللزوم كل 10,000 كم أو 12 شهرًا",
+    "ru": "проверять, при необходимости менять каждые 10 000 км или 12 месяцев"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0",
+    "2.3",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autohome's lists for the model years 2013 to 2018.",
+    "ar": "قوائم Autohome لموديلات 2013 حتى 2018.",
+    "ru": "Списки Autohome для машин 2013–2018 годов."
+   },
+   "people": 0,
+   "first": "2026-12",
+   "last": "2026-12",
+   "sources": [
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34769"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/34771"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15831"
+    },
+    {
+     "author": "汽车之家",
+     "date": "~2026-12-22",
+     "in": "Autohome (汽车之家): X80 maintenance costs and schedule",
+     "url": "https://car.autohome.com.cn/mtn/spec/cycle/15889"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Chassis and body",
+    "ar": "الشاسيه والهيكل",
+    "ru": "Шасси и кузов"
+   },
+   "item": {
+    "en": "Suspension, ball joints, drive shaft boots",
+    "ar": "التعليق والمفاصل الكروية وأغطية الغبار لأعمدة الدفع",
+    "ru": "Подвеска, шаровые опоры, пыльники привода"
+   },
+   "value": {
+    "en": "check every 40,000 km or 24 months",
+    "ar": "فحص كل 40,000 كم أو 24 شهرًا",
+    "ru": "проверять каждые 40 000 км или 24 месяца"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Chassis and body",
+    "ar": "الشاسيه والهيكل",
+    "ru": "Шасси и кузов"
+   },
+   "item": {
+    "en": "Bolts and nuts of chassis and body",
+    "ar": "براغي وصواميل الشاسيه والهيكل",
+    "ru": "Болты и гайки шасси и кузова"
+   },
+   "value": {
+    "en": "tighten every 20,000 km or 12 months",
+    "ar": "شد كل 20,000 كم أو 12 شهرًا",
+    "ru": "подтягивать каждые 20 000 км или 12 месяцев"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Chassis and body",
+    "ar": "الشاسيه والهيكل",
+    "ru": "Шасси и кузов"
+   },
+   "item": {
+    "en": "Exhaust system and its heat shield",
+    "ar": "نظام العادم ودرعه الحراري",
+    "ru": "Выхлопная система и теплоизолирующий экран"
+   },
+   "value": {
+    "en": "check every 80,000 km",
+    "ar": "فحص كل 80,000 كم",
+    "ru": "проверять каждые 80 000 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Chassis and body",
+    "ar": "الشاسيه والهيكل",
+    "ru": "Шасси и кузов"
+   },
+   "item": {
+    "en": "Condition of the body",
+    "ar": "حالة الهيكل",
+    "ru": "Состояние кузова"
+   },
+   "value": {
+    "en": "check once a year",
+    "ar": "فحص مرة في السنة",
+    "ru": "проверять раз в год"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Chassis and body",
+    "ar": "الشاسيه والهيكل",
+    "ru": "Шасси и кузов"
+   },
+   "item": {
+    "en": "Distance-to-service counter",
+    "ar": "عدّاد المسافة حتى الصيانة",
+    "ru": "Счётчик пробега до ТО"
+   },
+   "value": {
+    "en": "reset every 5,000 km",
+    "ar": "تصفير كل 5,000 كم",
+    "ru": "сбрасывать каждые 5 000 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=221"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre pressure",
+    "ar": "ضغط الإطارات",
+    "ru": "Давление в шинах"
+   },
+   "value": {
+    "en": "check at least once a month",
+    "ar": "فحص مرة في الشهر على الأقل",
+    "ru": "проверять не реже раза в месяц"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=246"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre pressure",
+    "ar": "ضغط الإطارات",
+    "ru": "Давление в шинах"
+   },
+   "value": {
+    "en": "check at least once a month",
+    "ar": "فحص مرة في الشهر على الأقل",
+    "ru": "проверять не реже раза в месяц"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=186"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre rotation",
+    "ar": "تبديل مواضع الإطارات",
+    "ru": "Перестановка шин"
+   },
+   "value": {
+    "en": "every 8,000–10,000 km",
+    "ar": "كل 8,000–10,000 كم",
+    "ru": "каждые 8 000–10 000 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=241"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre rotation",
+    "ar": "تبديل مواضع الإطارات",
+    "ru": "Перестановка шин"
+   },
+   "value": {
+    "en": "every 8,000–10,000 km",
+    "ar": "كل 8,000–10,000 كم",
+    "ru": "каждые 8 000–10 000 км"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=186"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Age of a tyre",
+    "ar": "عمر الإطار",
+    "ru": "Возраст шины"
+   },
+   "value": {
+    "en": "not older than 6 years",
+    "ar": "لا يزيد على 6 سنوات",
+    "ru": "не старше 6 лет"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=241"
+    }
+   ]
+  },
+  {
+   "table": "service-schedule",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Age of a tyre",
+    "ar": "عمر الإطار",
+    "ru": "Возраст шины"
+   },
+   "value": {
+    "en": "not older than 6 years",
+    "ar": "لا يزيد على 6 سنوات",
+    "ru": "не старше 6 лет"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=186"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2778 @@
+{
+ "id": "tyres-wheels",
+ "title": {
+  "en": "Tyres, wheels and alignment",
+  "ar": "الإطارات والعجلات وضبط الزوايا",
+  "ru": "Шины, диски и сход-развал"
+ },
+ "updated": "2026-12-31",
+ "page": "https://fawx80.car.marashly.com/reference/tyres-wheels/",
+ "rows": [
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre size",
+    "ar": "مقاس الإطار",
+    "ru": "Размер шин"
+   },
+   "value": {
+    "en": "215/60 R17 96V",
+    "ar": "215/60 R17 96V",
+    "ru": "215/60 R17 96V"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre size",
+    "ar": "مقاس الإطار",
+    "ru": "Размер шин"
+   },
+   "value": {
+    "en": "215/60 R17 96V",
+    "ar": "215/60 R17 96V",
+    "ru": "215/60 R17 96V"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Tyre size",
+    "ar": "مقاس الإطار",
+    "ru": "Размер шин"
+   },
+   "value": {
+    "en": "215/60 R17 96V",
+    "ar": "215/60 R17 96V",
+    "ru": "215/60 R17 96V"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Spare wheel",
+    "ar": "العجلة الاحتياطية",
+    "ru": "Запасное колесо"
+   },
+   "value": {
+    "en": "215/60 R17 96V",
+    "ar": "215/60 R17 96V",
+    "ru": "215/60 R17 96V"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Spare wheel",
+    "ar": "العجلة الاحتياطية",
+    "ru": "Запасное колесо"
+   },
+   "value": {
+    "en": "215/60 R17 96V, 17 × 7J",
+    "ar": "215/60 R17 96V، 17 × 7J",
+    "ru": "215/60 R17 96V, 17 × 7J"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018, table of technical data.",
+    "ar": "دليل 2018، جدول المواصفات.",
+    "ru": "Руководство 2018 года, таблица характеристик."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Spare wheel",
+    "ar": "العجلة الاحتياطية",
+    "ru": "Запасное колесо"
+   },
+   "value": {
+    "en": "not full size, at most 80 km/h",
+    "ar": "أصغر من المقاس الكامل، بسرعة لا تتجاوز 80 كم/سا",
+    "ru": "неполноразмерное, не быстрее 80 км/ч"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018, pages on tyre care and on changing a wheel.",
+    "ar": "دليل 2018، صفحات العناية بالإطارات وتبديل العجلة.",
+    "ru": "Руководство 2018 года, страницы об уходе за шинами и замене колеса."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=186"
+    },
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=211"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Spare wheel",
+    "ar": "العجلة الاحتياطية",
+    "ru": "Запасное колесо"
+   },
+   "value": {
+    "en": "T135/90 R17 104M or 215/60 R17 96V",
+    "ar": "T135/90 R17 104M أو 215/60 R17 96V",
+    "ru": "T135/90 R17 104M или 215/60 R17 96V"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyres",
+    "ar": "الإطارات",
+    "ru": "Шины"
+   },
+   "item": {
+    "en": "Spare wheel",
+    "ar": "العجلة الاحتياطية",
+    "ru": "Запасное колесо"
+   },
+   "value": {
+    "en": "full size, same tyre as the others",
+    "ar": "بالمقاس الكامل، بإطار مثل البقية",
+    "ru": "полноразмерное, с такой же шиной"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "An owner's car of 2020.",
+    "ar": "سيارة أحد الملاك من 2020.",
+    "ru": "Машина владельца, 2020 год."
+   },
+   "people": 1,
+   "first": "2023-12",
+   "last": "2023-12",
+   "sources": [
+    {
+     "author": "Алексей",
+     "date": "~2023-12-23",
+     "in": "Drom.ru: FAW Besturn X80 reviews",
+     "url": "https://www.drom.ru/reviews/faw/besturn_x80/5kopeek/#1868502"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Up to 3 people, front and rear",
+    "ar": "حتى 3 أشخاص، أمامًا وخلفًا",
+    "ru": "До 3 человек, перед и зад"
+   },
+   "value": {
+    "en": "220 kPa (2.2 bar)",
+    "ar": "220 كيلوباسكال (2.2 بار)",
+    "ru": "220 кПа (2,2 бар)"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017; headed \"fewer than 4 passengers\".",
+    "ar": "دليل 2017؛ وعنوانها «أقل من 4 ركاب».",
+    "ru": "Руководство 2017 года; столбец «менее 4 пассажиров»."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Up to 3 people, front and rear",
+    "ar": "حتى 3 أشخاص، أمامًا وخلفًا",
+    "ru": "До 3 человек, перед и зад"
+   },
+   "value": {
+    "en": "220 kPa (2.2 bar)",
+    "ar": "220 كيلوباسكال (2.2 بار)",
+    "ru": "220 кПа (2,2 бар)"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018; the column is headed only \"3\"; that it means up to 3 people is inferred.",
+    "ar": "دليل 2018؛ وعنوان العمود «3» فقط؛ وأن المقصود حتى 3 أشخاص استنتاج.",
+    "ru": "Руководство 2018 года; столбец озаглавлен только «3»; что это до 3 человек — вывод."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Up to 3 people, front and rear",
+    "ar": "حتى 3 أشخاص، أمامًا وخلفًا",
+    "ru": "До 3 человек, перед и зад"
+   },
+   "value": {
+    "en": "220 kPa (2.2 bar)",
+    "ar": "220 كيلوباسكال (2.2 بار)",
+    "ru": "220 кПа (2,2 бар)"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Up to 3 people, front and rear",
+    "ar": "حتى 3 أشخاص، أمامًا وخلفًا",
+    "ru": "До 3 человек, перед и зад"
+   },
+   "value": {
+    "en": "2.2 bar, 2.3 also possible",
+    "ar": "2.2 بار، ويمكن 2.3",
+    "ru": "2,2 бар, можно 2,3"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 1,
+   "first": "2024-12",
+   "last": "2024-12",
+   "sources": [
+    {
+     "author": "Дмитрий",
+     "date": "2024-12-21",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/17426"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Full load, front",
+    "ar": "حمولة كاملة، الأمام",
+    "ru": "Полная нагрузка, перед"
+   },
+   "value": {
+    "en": "240 kPa (2.4 bar)",
+    "ar": "240 كيلوباسكال (2.4 بار)",
+    "ru": "240 кПа (2,4 бар)"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Full load, front",
+    "ar": "حمولة كاملة، الأمام",
+    "ru": "Полная нагрузка, перед"
+   },
+   "value": {
+    "en": "240 kPa (2.4 bar)",
+    "ar": "240 كيلوباسكال (2.4 بار)",
+    "ru": "240 кПа (2,4 бар)"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Full load, front",
+    "ar": "حمولة كاملة، الأمام",
+    "ru": "Полная нагрузка, перед"
+   },
+   "value": {
+    "en": "240 kPa (2.4 bar)",
+    "ar": "240 كيلوباسكال (2.4 بار)",
+    "ru": "240 кПа (2,4 бар)"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Full load, rear",
+    "ar": "حمولة كاملة، الخلف",
+    "ru": "Полная нагрузка, зад"
+   },
+   "value": {
+    "en": "270 kPa (2.7 bar)",
+    "ar": "270 كيلوباسكال (2.7 بار)",
+    "ru": "270 кПа (2,7 бар)"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017; the brackets there print 2.8 kgf/cm².",
+    "ar": "دليل 2017؛ والمطبوع بين القوسين 2.8 كغ ق/سم².",
+    "ru": "Руководство 2017 года; в скобках напечатано 2,8 кгс/см²."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Full load, rear",
+    "ar": "حمولة كاملة، الخلف",
+    "ru": "Полная нагрузка, зад"
+   },
+   "value": {
+    "en": "270 kPa (2.7 bar)",
+    "ar": "270 كيلوباسكال (2.7 بار)",
+    "ru": "270 кПа (2,7 бар)"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Full load, rear",
+    "ar": "حمولة كاملة، الخلف",
+    "ru": "Полная нагрузка, зад"
+   },
+   "value": {
+    "en": "270 kPa (2.7 bar)",
+    "ar": "270 كيلوباسكال (2.7 بار)",
+    "ru": "270 кПа (2,7 бар)"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "ECO, front and rear",
+    "ar": "ECO، أمامًا وخلفًا",
+    "ru": "ECO, перед и зад"
+   },
+   "value": {
+    "en": "260 kPa (2.6 bar)",
+    "ar": "260 كيلوباسكال (2.6 بار)",
+    "ru": "260 кПа (2,6 бар)"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "ECO, front and rear",
+    "ar": "ECO، أمامًا وخلفًا",
+    "ru": "ECO, перед и зад"
+   },
+   "value": {
+    "en": "260 kPa (2.6 bar)",
+    "ar": "260 كيلوباسكال (2.6 بار)",
+    "ru": "260 кПа (2,6 бар)"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Spare 215/60 R17",
+    "ar": "الاحتياطية 215/60 R17",
+    "ru": "Запаска 215/60 R17"
+   },
+   "value": {
+    "en": "250 kPa (2.5 bar)",
+    "ar": "250 كيلوباسكال (2.5 بار)",
+    "ru": "250 кПа (2,5 бар)"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Spare 215/60 R17",
+    "ar": "الاحتياطية 215/60 R17",
+    "ru": "Запаска 215/60 R17"
+   },
+   "value": {
+    "en": "250 kPa (2.5 bar)",
+    "ar": "250 كيلوباسكال (2.5 بار)",
+    "ru": "250 кПа (2,5 бар)"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Spare T135/90 R17",
+    "ar": "الاحتياطية T135/90 R17",
+    "ru": "Запаска T135/90 R17"
+   },
+   "value": {
+    "en": "420 kPa (4.2 bar)",
+    "ar": "420 كيلوباسكال (4.2 بار)",
+    "ru": "420 кПа (4,2 бар)"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Sticker on the door.",
+    "ar": "ملصق الباب.",
+    "ru": "Наклейка на двери."
+   },
+   "people": 1,
+   "first": "2025-05",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Konstantin",
+     "date": "2025-05-14",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/24754"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Tyre pressure, cold",
+    "ar": "ضغط الإطارات، على البارد",
+    "ru": "Давление в холодных шинах"
+   },
+   "item": {
+    "en": "Pressure warning lamp lights",
+    "ar": "يضيء ضوء تحذير الضغط",
+    "ru": "Загорается лампа давления"
+   },
+   "value": {
+    "en": "below 75% of the standard cold pressure",
+    "ar": "تحت 75% من الضغط القياسي على البارد",
+    "ru": "ниже 75% от нормы для холодных шин"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=111"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel size",
+    "ar": "مقاس الجنط",
+    "ru": "Размер диска"
+   },
+   "value": {
+    "en": "17 × 7J",
+    "ar": "17 × 7J",
+    "ru": "17 × 7J"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel size",
+    "ar": "مقاس الجنط",
+    "ru": "Размер диска"
+   },
+   "value": {
+    "en": "17 × 7J",
+    "ar": "17 × 7J",
+    "ru": "17 × 7J"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel size",
+    "ar": "مقاس الجنط",
+    "ru": "Размер диска"
+   },
+   "value": {
+    "en": "17 × 7J",
+    "ar": "17 × 7J",
+    "ru": "17 × 7J"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": false,
+   "note": {
+    "en": "Cast into a factory wheel.",
+    "ar": "مسبوك على جنط أصلي.",
+    "ru": "Отлито на штатном диске."
+   },
+   "people": 1,
+   "first": "2025-03",
+   "last": "2025-03",
+   "sources": [
+    {
+     "author": "Сергей Елисеев",
+     "date": "2025-03-20",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/21009"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Offset (ET)",
+    "ar": "إزاحة الجنط (ET)",
+    "ru": "Вылет (ET)"
+   },
+   "value": {
+    "en": "45 mm",
+    "ar": "45 مم",
+    "ru": "45 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "label",
+   "sources_differ": true,
+   "note": {
+    "en": "ET45 is cast into a factory wheel.",
+    "ar": "ET45 مسبوك على جنط أصلي.",
+    "ru": "ET45 отлито на штатном диске."
+   },
+   "people": 4,
+   "first": "2024-09",
+   "last": "2025-05",
+   "sources": [
+    {
+     "author": "Сергей Елисеев",
+     "date": "2025-03-20",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/21009"
+    },
+    {
+     "author": "Игорь",
+     "date": "2024-09-06",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10135"
+    },
+    {
+     "author": "?",
+     "date": "2024-12-30",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/17897"
+    },
+    {
+     "author": "Валерий",
+     "date": "2025-05-22",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/25142"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Offset (ET)",
+    "ar": "إزاحة الجنط (ET)",
+    "ru": "Вылет (ET)"
+   },
+   "value": {
+    "en": "50–52 mm",
+    "ar": "50–52 مم",
+    "ru": "50–52 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 0,
+   "first": "2024-09",
+   "last": "2024-09",
+   "sources": [
+    {
+     "author": "?",
+     "date": "2024-09-06",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/9985"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Bolt pattern",
+    "ar": "توزيع مسامير العجلة",
+    "ru": "Разболтовка"
+   },
+   "value": {
+    "en": "5 × 114.3 mm",
+    "ar": "5 × 114.3 مم",
+    "ru": "5 × 114,3 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2017-12",
+   "last": "2025-03",
+   "sources": [
+    {
+     "author": "Сергей Елисеев",
+     "date": "2025-03-20",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/21009"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-06",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10085"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-01",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/9531"
+    },
+    {
+     "author": "Александр",
+     "date": "2017-12-18",
+     "in": "Wroom.ru: an X80 owner's story and its comments",
+     "url": "https://wroom.ru/story/id/28987#1513602083"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Centre bore",
+    "ar": "قطر الفتحة المركزية",
+    "ru": "Центральное отверстие (ЦО)"
+   },
+   "value": {
+    "en": "67.1 mm",
+    "ar": "67.1 مم",
+    "ru": "67,1 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2024-09",
+   "last": "2025-03",
+   "sources": [
+    {
+     "author": "Сергей Елисеев",
+     "date": "2025-03-20",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/21009"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-06",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10085"
+    },
+    {
+     "author": "Игорь",
+     "date": "2024-09-06",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/10135"
+    },
+    {
+     "author": "?",
+     "date": "2024-09-01",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/9531"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel nuts, torque",
+    "ar": "صواميل العجلات، عزم الشد",
+    "ru": "Колёсные гайки, момент затяжки"
+   },
+   "value": {
+    "en": "120 ± 10 N·m",
+    "ar": "120 ± 10 نيوتن متر",
+    "ru": "120 ± 10 Н·м"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=276"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel nuts, torque",
+    "ar": "صواميل العجلات، عزم الشد",
+    "ru": "Колёсные гайки, момент затяжки"
+   },
+   "value": {
+    "en": "88–127 N·m",
+    "ar": "88–127 نيوتن متر",
+    "ru": "88–127 Н·м"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=176"
+    },
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=211"
+    },
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel nuts, thread",
+    "ar": "صواميل العجلات، السن (القلاووظ)",
+    "ru": "Колёсные гайки, резьба"
+   },
+   "value": {
+    "en": "M12×1.5",
+    "ar": "M12×1.5",
+    "ru": "M12×1.5"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "An owner's car of 2018; the internet gave him M12×1.25.",
+    "ar": "سيارة أحد الملاك من 2018؛ ووجد على الإنترنت M12×1.25.",
+    "ru": "Машина владельца, 2018 год; интернет давал ему M12×1,25."
+   },
+   "people": 1,
+   "first": "2024-10",
+   "last": "2024-10",
+   "sources": [
+    {
+     "author": "Привет",
+     "date": "2024-10-09",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/12575"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel nuts, thread",
+    "ar": "صواميل العجلات، السن (القلاووظ)",
+    "ru": "Колёсные гайки, резьба"
+   },
+   "value": {
+    "en": "M12×1.5",
+    "ar": "M12×1.5",
+    "ru": "M12×1.5"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 2,
+   "first": "2025-04",
+   "last": "2026-04",
+   "sources": [
+    {
+     "author": "Иван",
+     "date": "2025-04-16",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/22900"
+    },
+    {
+     "author": "Андрей Б.",
+     "date": "2026-04-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/43647"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Wheel nuts, thread",
+    "ar": "صواميل العجلات، السن (القلاووظ)",
+    "ru": "Колёсные гайки, резьба"
+   },
+   "value": {
+    "en": "M12×1.25",
+    "ar": "M12×1.25",
+    "ru": "M12×1.25"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "listing",
+   "sources_differ": true,
+   "note": {
+    "en": "A shop's wheel stud for the restyled car.",
+    "ar": "مسمار عجلة للموديل المحدّث لدى متجر.",
+    "ru": "Шпилька для рестайлинга в магазине."
+   },
+   "people": 1,
+   "first": "2026-04",
+   "last": "2026-04",
+   "sources": [
+    {
+     "author": "?",
+     "date": "2026-04-13",
+     "in": "FAW X80 🚘🛠🛞",
+     "url": "https://t.me/FAW_X80/43664"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Remaining imbalance of a wheel",
+    "ar": "عدم الاتزان المتبقي للعجلة",
+    "ru": "Остаточный дисбаланс колеса"
+   },
+   "value": {
+    "en": "at most 184.7 g·cm",
+    "ar": "184.7 غ·سم على الأكثر",
+    "ru": "не более 184,7 г·см"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=301"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheels and nuts",
+    "ar": "العجلات والصواميل",
+    "ru": "Диски и гайки"
+   },
+   "item": {
+    "en": "Remaining imbalance of a wheel",
+    "ar": "عدم الاتزان المتبقي للعجلة",
+    "ru": "Остаточный дисбаланс колеса"
+   },
+   "value": {
+    "en": "at most 184.7 g·cm",
+    "ar": "184.7 غ·سم على الأكثر",
+    "ru": "не более 184,7 г·см"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front camber",
+    "ar": "ميلان العجلة الأمامية (الكامبر)",
+    "ru": "Развал спереди"
+   },
+   "value": {
+    "en": "-20' ± 30'",
+    "ar": "-20' ± 30'",
+    "ru": "-20' ± 30'"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front camber",
+    "ar": "ميلان العجلة الأمامية (الكامبر)",
+    "ru": "Развал спереди"
+   },
+   "value": {
+    "en": "-20' ± 30'",
+    "ar": "-20' ± 30'",
+    "ru": "-20' ± 30'"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front caster",
+    "ar": "الميل الطولي لمحور التوجيه الأمامي (الكاستر)",
+    "ru": "Продольный наклон шкворня (кастер) спереди"
+   },
+   "value": {
+    "en": "5.96° ± 1°",
+    "ar": "5.96° ± 1°",
+    "ru": "5,96° ± 1°"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front caster",
+    "ar": "الميل الطولي لمحور التوجيه الأمامي (الكاستر)",
+    "ru": "Продольный наклон шкворня (кастер) спереди"
+   },
+   "value": {
+    "en": "5.93° ± 1°",
+    "ar": "5.93° ± 1°",
+    "ru": "5,93° ± 1°"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front kingpin inclination",
+    "ar": "الميل العرضي لمحور التوجيه الأمامي",
+    "ru": "Угол установки поворотного шкворня спереди"
+   },
+   "value": {
+    "en": "6.55°",
+    "ar": "6.55°",
+    "ru": "6,55°"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front kingpin inclination",
+    "ar": "الميل العرضي لمحور التوجيه الأمامي",
+    "ru": "Угол установки поворотного шкворня спереди"
+   },
+   "value": {
+    "en": "6.53°",
+    "ar": "6.53°",
+    "ru": "6,53°"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front toe",
+    "ar": "التقارب الأمامي",
+    "ru": "Схождение спереди"
+   },
+   "value": {
+    "en": "0 ± 2 mm, 0' ± 10'",
+    "ar": "0 ± 2 مم، 0' ± 10'",
+    "ru": "0 ± 2 мм, 0' ± 10'"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Front toe",
+    "ar": "التقارب الأمامي",
+    "ru": "Схождение спереди"
+   },
+   "value": {
+    "en": "0 ± 2 mm",
+    "ar": "0 ± 2 مم",
+    "ru": "0 ± 2 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Turning angle, inner / outer wheel",
+    "ar": "زاوية دوران العجلة، الداخلية / الخارجية",
+    "ru": "Угол поворота колеса, внутреннее / внешнее"
+   },
+   "value": {
+    "en": "36.5° ± 3° / 30° ± 3°",
+    "ar": "36.5° ± 3° / 30° ± 3°",
+    "ru": "36,5° ± 3° / 30° ± 3°"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Turning angle, inner / outer wheel",
+    "ar": "زاوية دوران العجلة، الداخلية / الخارجية",
+    "ru": "Угол поворота колеса, внутреннее / внешнее"
+   },
+   "value": {
+    "en": "36.5° ± 3° / 30° ± 3°",
+    "ar": "36.5° ± 3° / 30° ± 3°",
+    "ru": "36,5° ± 3° / 30° ± 3°"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Rear camber",
+    "ar": "ميلان العجلة الخلفية (الكامبر)",
+    "ru": "Развал сзади"
+   },
+   "value": {
+    "en": "-1°20' ± 30'",
+    "ar": "-1°20' ± 30'",
+    "ru": "-1°20' ± 30'"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Rear camber",
+    "ar": "ميلان العجلة الخلفية (الكامبر)",
+    "ru": "Развал сзади"
+   },
+   "value": {
+    "en": "-1°20' ± 30'",
+    "ar": "-1°20' ± 30'",
+    "ru": "-1°20' ± 30'"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Rear toe",
+    "ar": "التقارب الخلفي",
+    "ru": "Схождение сзади"
+   },
+   "value": {
+    "en": "2 ± 2 mm, 10' ± 10'",
+    "ar": "2 ± 2 مم، 10' ± 10'",
+    "ru": "2 ± 2 мм, 10' ± 10'"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Rear toe",
+    "ar": "التقارب الخلفي",
+    "ru": "Схождение сзади"
+   },
+   "value": {
+    "en": "2 ± 2 mm",
+    "ar": "2 ± 2 مم",
+    "ru": "2 ± 2 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Ride height, front",
+    "ar": "ارتفاع السيارة من الأمام",
+    "ru": "Высота автомобиля спереди"
+   },
+   "value": {
+    "en": "435 ± 20 mm",
+    "ar": "435 ± 20 مم",
+    "ru": "435 ± 20 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018; from the centre of the wheel to the edge of the mudguard.",
+    "ar": "دليل 2018؛ من مركز العجلة إلى حافة الرفرف.",
+    "ru": "Руководство 2018 года; от центра колеса до кромки брызговика."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "tyres-wheels",
+   "group": {
+    "en": "Wheel alignment, unladen car",
+    "ar": "زوايا العجلات، والسيارة بلا حمولة",
+    "ru": "Углы установки колёс, машина без нагрузки"
+   },
+   "item": {
+    "en": "Ride height, rear",
+    "ar": "ارتفاع السيارة من الخلف",
+    "ru": "Высота автомобиля сзади"
+   },
+   "value": {
+    "en": "462 ± 20 mm",
+    "ar": "462 ± 20 مم",
+    "ru": "462 ± 20 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018; from the centre of the wheel to the edge of the mudguard.",
+    "ar": "دليل 2018؛ من مركز العجلة إلى حافة الرفرف.",
+    "ru": "Руководство 2018 года; от центра колеса до кромки брызговика."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  }
+ ]
+}

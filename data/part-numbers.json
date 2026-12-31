@@ -89,9 +89,9 @@
  {
   "part": "1007023A37K23",
   "name": {
-   "en": "Valve lifters — shim-under-bucket adjustment",
-   "ar": "رافعات الصمامات — الضبط بالحشوة تحت الكوب",
-   "ru": "Толкатели клапанов — регулировка шимами"
+   "en": "Valve cups: part number, sizes and ticking noise",
+   "ar": "رقم FAW: ‏",
+   "ru": "Номер FAW"
   },
   "type": "original",
   "brand": "FAW",
@@ -115,9 +115,26 @@
   ]
  },
  {
+  "part": "101201037KP1",
+  "name": {
+   "en": "Filter part numbers and kit pricing",
+   "ar": "الزيت",
+   "ru": "Масляный"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [
+   "SP1296",
+   "LF306"
+  ],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
+  ]
+ },
+ {
   "part": "1026040-37KIT",
   "name": {
-   "en": "Stocked brake disc",
+   "en": "Complete kit for the X80",
    "ar": "توفر لديه قرص فرامل",
    "ru": "Справочник поставщиков и каталогов запчастей (Россия)"
   },
@@ -127,6 +144,20 @@
   "pages": [
    "https://fawx80.car.marashly.com/resources/parts-suppliers-directory/",
    "https://fawx80.car.marashly.com/engine-powertrain/timing-chain-maintenance-schedule/"
+  ]
+ },
+ {
+  "part": "17255-JK000",
+  "name": {
+   "en": "Fuel filler neck rubber seal",
+   "ar": "الحشوة المطاطية لعنق خزان الوقود",
+   "ru": "Резиновый уплотнитель заливной горловины"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/fuel-filler-cap-rubber-seal-replacement/"
   ]
  },
  {
@@ -155,6 +186,21 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/"
+  ]
+ },
+ {
+  "part": "229C92-B",
+  "name": {
+   "en": "Another owner",
+   "ar": "مالك آخر",
+   "ru": "Другой владелец"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/electrical/esp-traction-control-false-warning/",
+   "https://fawx80.car.marashly.com/electrical/brake-pedal-switch/"
   ]
  },
  {
@@ -266,9 +312,9 @@
  {
   "part": "3603040A37K",
   "name": {
-   "en": "Ignition coil options — Korwin, YAOSONG, Bosch",
-   "ar": "خيارات ملفات الإشعال — Korwin وYAOSONG وBosch",
-   "ru": "Катушки зажигания — Korwin, YAOSONG, Bosch"
+   "en": "Ignition coils: numbers, brands and prices",
+   "ar": "كويلات الإشعال: الأرقام والماركات والأسعار",
+   "ru": "Катушки зажигания: номера, бренды, цены"
   },
   "type": "original",
   "brand": "FAW",
@@ -412,6 +458,20 @@
   ]
  },
  {
+  "part": "5CA0-4372YB",
+  "name": {
+   "en": "ABS and EPB — circuits and DTC codes",
+   "ar": "ABS وEPB — الدوائر ورموز الأعطال",
+   "ru": "ABS и EPB — схемы и коды DTC"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/abs-epb-dtc-codes-reference/"
+  ]
+ },
+ {
   "part": "5CA0-51270",
   "name": {
    "en": "Component locations — body-exterior",
@@ -516,9 +576,9 @@
  {
   "part": "5CA02550X",
   "name": {
-   "en": "Parts suppliers and catalogs directory (Russia)",
-   "ar": "دليل موردي وكتالوجات قطع الغيار (روسيا)",
-   "ru": "Справочник поставщиков и каталогов запчастей (Россия)"
+   "en": "Right drive shaft, X80 NEW",
+   "ar": "عمود الدفع الأيمن، ‏ X80 NEW",
+   "ru": "Привод правый, X80 NEW"
   },
   "type": "original",
   "brand": "FAW",
@@ -527,6 +587,7 @@
    "https://fawx80.car.marashly.com/resources/parts-suppliers-directory/",
    "https://fawx80.car.marashly.com/parts/drive-shaft-cv-joints-and-seals/",
    "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-driveshaft-vibration/",
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/engine-powertrain/manual-gearbox-right-driveshaft-inner-cv-joint-and-intermediate-shaft/"
   ]
  },
@@ -702,6 +763,7 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/front-wheel-hub-bearing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -716,6 +778,7 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/front-wheel-hub-bearing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -794,6 +857,7 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/front-strut-dust-boots-sourcing/",
+   "https://fawx80.car.marashly.com/suspension-steering/front-strut-top-mount-parts-and-rotation/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -837,8 +901,8 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/stabilizer-bar-bushings/",
-   "https://fawx80.car.marashly.com/suspension-steering/stabilizer-bar-bushing-replacement/",
-   "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
+   "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/",
+   "https://fawx80.car.marashly.com/suspension-steering/stabilizer-bar-bushing-replacement/"
   ]
  },
  {
@@ -853,6 +917,7 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/upper-control-arm-squeak-replacement/",
+   "https://fawx80.car.marashly.com/suspension-steering/upper-control-arm-numbers-and-ball-joint/",
    "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -870,8 +935,8 @@
    "CQ0253R"
   ],
   "pages": [
-   "https://fawx80.car.marashly.com/suspension-steering/upper-control-arm-squeak-replacement/",
    "https://fawx80.car.marashly.com/suspension-steering/upper-control-arm-numbers-and-ball-joint/",
+   "https://fawx80.car.marashly.com/suspension-steering/upper-control-arm-squeak-replacement/",
    "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -887,6 +952,7 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/front-strut-top-mount-parts-and-rotation/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -901,6 +967,7 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/front-strut-top-mount-parts-and-rotation/",
    "https://fawx80.car.marashly.com/suspension-steering/front-strut-dust-boots-sourcing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -934,6 +1001,7 @@
    "https://fawx80.car.marashly.com/suspension-steering/shock-absorbers-mazda-gg-fork-swap-and-part-numbers/",
    "https://fawx80.car.marashly.com/resources/marketplace-part-listings/",
    "https://fawx80.car.marashly.com/suspension-steering/shock-absorber-replacement/",
+   "https://fawx80.car.marashly.com/suspension-steering/front-strut-top-mount-parts-and-rotation/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -979,6 +1047,7 @@
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/shock-absorbers-mazda-gg-fork-swap-and-part-numbers/",
    "https://fawx80.car.marashly.com/suspension-steering/shock-absorber-replacement/",
+   "https://fawx80.car.marashly.com/suspension-steering/front-strut-top-mount-parts-and-rotation/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -1082,11 +1151,41 @@
   ]
  },
  {
+  "part": "5CA050151",
+  "name": {
+   "en": "Right one of that pair",
+   "ar": "اليمنى من الزوج نفسه",
+   "ru": "Правый из той же пары"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/resources/parts-suppliers-directory/",
+   "https://fawx80.car.marashly.com/body-exterior/front-bumper-part-numbers-and-pricing-restyle/"
+  ]
+ },
+ {
+  "part": "5CA050161",
+  "name": {
+   "en": "Front bumper brackets",
+   "ar": "اليسرى من زوج يقع تحت المصباح الأمامي",
+   "ru": "Левый из пары под фарами"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/front-bumper-part-numbers-and-pricing-restyle/",
+   "https://fawx80.car.marashly.com/resources/parts-suppliers-directory/"
+  ]
+ },
+ {
   "part": "5CA050221AE1",
   "name": {
-   "en": "Rear bumper trim — replacement process and part pricing",
-   "ar": "زينة الصادم الخلفي — عملية الاستبدال وأسعار القطع",
-   "ru": "Отделка заднего бампера — процесс замены и цены на детали"
+   "en": "Rear bumper, upper",
+   "ar": "المصد الخلفي، الجزء العلوي",
+   "ru": "Задний бампер, верхняя часть"
   },
   "type": "original",
   "brand": "FAW",
@@ -1098,9 +1197,9 @@
  {
   "part": "5CA05039116",
   "name": {
-   "en": "Rear bumper trim — replacement process and part pricing",
-   "ar": "زينة الصادم الخلفي — عملية الاستبدال وأسعار القطع",
-   "ru": "Отделка заднего бампера — процесс замены и цены на детали"
+   "en": "Lower decorative trim",
+   "ar": "الشريط الزخرفي السفلي",
+   "ru": "Нижняя декоративная накладка"
   },
   "type": "original",
   "brand": "FAW",
@@ -1184,7 +1283,7 @@
   "part": "5CA050A1102",
   "name": {
    "en": "Front bumper — part numbers and pricing (restyle)",
-   "ar": "الصدام الأمامي — أرقام القطع والأسعار (رستايل)",
+   "ar": "الرقم",
    "ru": "Передний бампер — номера деталей и цены (рестайлинг)"
   },
   "type": "original",
@@ -1225,9 +1324,9 @@
  {
   "part": "5CA05184002",
   "name": {
-   "en": "Front fender liner — material and durability",
-   "ar": "بطانة الرفرف الأمامي — المادة والمتانة",
-   "ru": "Подкрылок переднего крыла — материал и долговечность"
+   "en": "Wheel arch liners — material and durability",
+   "ar": "بطانات أقواس العجلات — المادة والمتانة",
+   "ru": "Подкрылки — материал и долговечность"
   },
   "type": "original",
   "brand": "FAW",
@@ -1267,9 +1366,9 @@
  {
   "part": "5CA052211",
   "name": {
-   "en": "Collision repair parts pricing — front-left",
-   "ar": "أسعار قطع إصلاح الاصطدام — أمامي يساري",
-   "ru": "Цены на детали кузовного ремонта — левая передняя"
+   "en": "Crash repair — parts and labour prices",
+   "ar": "إصلاح الحوادث — أسعار القطع والعمل",
+   "ru": "Ремонт после ДТП — цены запчастей и работ"
   },
   "type": "original",
   "brand": "FAW",
@@ -1282,24 +1381,23 @@
  {
   "part": "5CA052310",
   "name": {
-   "en": "Hood — part number and flutter fix",
-   "ar": "الكبوت — رقم القطعة وإصلاح الاهتزاز",
-   "ru": "Капот — номер детали и устранение вибрации"
+   "en": "FAW X80 OEM article numbers posted in chat",
+   "ar": "أرقام قطع FAW X80 الأصلية المنشورة في الدردشة",
+   "ru": "Оригинальные артикулы FAW X80 из чата"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/body-exterior/hood-part-number-and-flutter-fix/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/"
   ]
  },
  {
   "part": "5CA052310-M1",
   "name": {
-   "en": "Hood — part number and flutter fix",
-   "ar": "الكبوت — رقم القطعة وإصلاح الاهتزاز",
-   "ru": "Капот — номер детали и устранение вибрации"
+   "en": "25,000 RUB, new",
+   "ar": "25,000 روبل، جديد",
+   "ru": "25 000 ₽, новый"
   },
   "type": "original",
   "brand": "FAW",
@@ -1311,9 +1409,9 @@
  {
   "part": "5CA052310M1",
   "name": {
-   "en": "Hood — part number and flutter fix",
-   "ar": "الكبوت — رقم القطعة وإصلاح الاهتزاز",
-   "ru": "Капот — номер детали и устранение вибрации"
+   "en": "Hood — part numbers, prices and flutter",
+   "ar": "غطاء المحرك — أرقام القطع والأسعار والاهتزاز",
+   "ru": "Капот — артикулы, цены и вибрация"
   },
   "type": "original",
   "brand": "FAW",
@@ -1325,9 +1423,9 @@
  {
   "part": "5CA052310M2",
   "name": {
-   "en": "Hood — part number and flutter fix",
-   "ar": "الكبوت — رقم القطعة وإصلاح الاهتزاز",
-   "ru": "Капот — номер детали и устранение вибрации"
+   "en": "Hood — part numbers, prices and flutter",
+   "ar": "غطاء المحرك — أرقام القطع والأسعار والاهتزاز",
+   "ru": "Капот — артикулы, цены и вибрация"
   },
   "type": "original",
   "brand": "FAW",
@@ -1465,6 +1563,20 @@
   ]
  },
  {
+  "part": "5CA056651",
+  "name": {
+   "en": "X80F restyle body sheet-metal part numbers",
+   "ar": "أرقام قطع صفائح هيكل X80F المحدّث",
+   "ru": "Номера кузовной жести X80F рестайлинг"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/"
+  ]
+ },
+ {
   "part": "5CA056681",
   "name": {
    "en": "Insulation panel",
@@ -1517,8 +1629,8 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/electrical/electrical-part-numbers-and-prices/",
-   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/"
+   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/",
+   "https://fawx80.car.marashly.com/electrical/electrical-part-numbers-and-prices/"
   ]
  },
  {
@@ -1536,6 +1648,21 @@
   ]
  },
  {
+  "part": "5CA059020",
+  "name": {
+   "en": "Front left door",
+   "ar": "الباب الأمامي الأيسر",
+   "ru": "Дверь передняя левая"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/door-replacement-cost-and-chinese-fitment/",
+   "https://fawx80.car.marashly.com/body-exterior/collision-repair-parts-pricing-front-left/"
+  ]
+ },
+ {
   "part": "5CA059020M",
   "name": {
    "en": "Marketplace part listings (Ozon/Avito)",
@@ -1547,6 +1674,21 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/resources/marketplace-part-listings/"
+  ]
+ },
+ {
+  "part": "5CA059410",
+  "name": {
+   "en": "Outer handle, front left",
+   "ar": "المقبض الخارجي، أمامي أيسر",
+   "ru": "Ручка наружная передняя левая"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/aftermarket-door-handle-cover-installation/",
+   "https://fawx80.car.marashly.com/body-exterior/collision-repair-parts-pricing-front-left/"
   ]
  },
  {
@@ -1566,15 +1708,30 @@
  {
   "part": "5CA059511",
   "name": {
-   "en": "FAW X80 OEM article numbers posted in chat",
-   "ar": "أرقام قطع FAW X80 الأصلية المنشورة في الدردشة",
-   "ru": "Оригинальные артикулы FAW X80 из чата"
+   "en": "Front left door glass",
+   "ar": "زجاج الباب الأمامي الأيسر",
+   "ru": "Стекло передней левой двери"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/collision-repair-parts-pricing-front-left/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/"
+  ]
+ },
+ {
+  "part": "5CA059760",
+  "name": {
+   "en": "Door seal, front left",
+   "ar": "جوان الباب، أمامي أيسر",
+   "ru": "Уплотнитель передней левой двери"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/collision-repair-parts-pricing-front-left/"
   ]
  },
  {
@@ -1617,8 +1774,8 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/body-exterior/windshield-replacement-and-seal/",
-   "https://fawx80.car.marashly.com/body-exterior/rear-glass-part-number-and-pricing/",
-   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/"
+   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/",
+   "https://fawx80.car.marashly.com/body-exterior/rear-glass-part-number-and-pricing/"
   ]
  },
  {
@@ -1708,9 +1865,23 @@
  {
   "part": "5CA069830",
   "name": {
-   "en": "Sunroof drive mechanism — part number and pricing",
-   "ar": "آلية تحريك السن روف — رقم القطعة والأسعار",
-   "ru": "Механизм привода люка — номер детали и цены"
+   "en": "Sunroof: use, part numbers and prices",
+   "ar": "السن روف: الاستخدام وأرقام القطع والأسعار",
+   "ru": "Люк в крыше: управление, номера деталей и цены"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/interior-comfort/sunroof-mechanism-part-number/"
+  ]
+ },
+ {
+  "part": "5CA069840",
+  "name": {
+   "en": "Sunroof: use, part numbers and prices",
+   "ar": "السن روف: الاستخدام وأرقام القطع والأسعار",
+   "ru": "Люк в крыше: управление, номера деталей и цены"
   },
   "type": "original",
   "brand": "FAW",
@@ -1736,9 +1907,9 @@
  {
   "part": "5CA072020",
   "name": {
-   "en": "Door replacement — cost and fitment issues",
-   "ar": "استبدال الباب — التكلفة ومشاكل التوافق",
-   "ru": "Замена двери — стоимость и проблемы посадки"
+   "en": "Doors and tailgate — prices and fit",
+   "ar": "الأبواب وباب الصندوق — الأسعار والملاءمة",
+   "ru": "Двери и багажник — цены и подгонка"
   },
   "type": "original",
   "brand": "FAW",
@@ -1750,9 +1921,9 @@
  {
   "part": "5CA073020M3",
   "name": {
-   "en": "Rear-left door",
-   "ar": "الباب الخلفي الأيسر",
-   "ru": "Задняя левая дверь"
+   "en": "52,650 RUB",
+   "ar": "52,650 روبل",
+   "ru": "Июль 2024"
   },
   "type": "original",
   "brand": "FAW",
@@ -1778,30 +1949,32 @@
  {
   "part": "5CA12550X",
   "name": {
-   "en": "Drive shaft with damping block",
-   "ar": "عمود الدفع مع كتلة التخميد",
-   "ru": "Привод с демпфирующим грузом"
+   "en": "Right drive shaft",
+   "ar": "عمود الدفع الأيمن",
+   "ru": "Привод правый"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/parts/intermediate-shaft-and-6206-bearing/",
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
  {
   "part": "5CA12560X",
   "name": {
-   "en": "Vibration at 65-80 km/h — CV joint wear",
-   "ar": "اهتزاز 65-80 كم/سا — تآكل المفصل المتجانس",
-   "ru": "Вибрация на 65-80 км/ч — износ ШРУС"
+   "en": "Left drive shaft",
+   "ar": "عمود الدفع الأيسر",
+   "ru": "Привод левый"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-driveshaft-vibration/",
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -1887,9 +2060,9 @@
  {
   "part": "5CA15003202",
   "name": {
-   "en": "Front bumper splitter",
-   "ar": "موزّع الصدام الأمامي",
-   "ru": "Сплиттер переднего бампера"
+   "en": "Spoiler",
+   "ar": "السبويلر",
+   "ru": "Спойлер"
   },
   "type": "original",
   "brand": "FAW",
@@ -1915,9 +2088,9 @@
  {
   "part": "5CA15004602",
   "name": {
-   "en": "Front wing/fender arch molding, right",
-   "ar": "زينة قوس الرفرف الأمامي، يمين",
-   "ru": "Молдинг арки переднего крыла, правый"
+   "en": "Wheel arch moulding, front right",
+   "ar": "شريط قوس العجلة، أمامي أيمن",
+   "ru": "Молдинг арки, передний правый"
   },
   "type": "original",
   "brand": "FAW",
@@ -1942,11 +2115,25 @@
   ]
  },
  {
+  "part": "5CA150221E1",
+  "name": {
+   "en": "Rear bumper for a 2020 car",
+   "ar": "المصد الخلفي لسيارة 2020",
+   "ru": "Задний бампер на машину 2020 г"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/rear-bumper-trim-replacement-and-pricing/"
+  ]
+ },
+ {
   "part": "5CA150231A02",
   "name": {
-   "en": "Rear bumper trim — replacement process and part pricing",
-   "ar": "زينة الصادم الخلفي — عملية الاستبدال وأسعار القطع",
-   "ru": "Отделка заднего бампера — процесс замены и цены на детали"
+   "en": "Rear bumper, lower",
+   "ar": "المصد الخلفي، الجزء السفلي",
+   "ru": "Задний бампер, нижняя часть"
   },
   "type": "original",
   "brand": "FAW",
@@ -1958,9 +2145,9 @@
  {
   "part": "5CA150A1102",
   "name": {
-   "en": "Front bumper cap",
-   "ar": "غطاء الصدام الأمامي",
-   "ru": "Заглушка переднего бампера"
+   "en": "Cover of the towing eye",
+   "ar": "غطاء حلقة القطر",
+   "ru": "Заглушка буксировочного крюка"
   },
   "type": "original",
   "brand": "FAW",
@@ -1972,9 +2159,9 @@
  {
   "part": "5CA150E11",
   "name": {
-   "en": "Front bumper bracket, right",
-   "ar": "حامل الصدام الأمامي، يمين",
-   "ru": "Кронштейн переднего бампера, правый"
+   "en": "Bumper bracket, right",
+   "ar": "حامل المصد، أيمن",
+   "ru": "Кронштейн бампера, правый"
   },
   "type": "original",
   "brand": "FAW",
@@ -2028,16 +2215,16 @@
  {
   "part": "5CA151580",
   "name": {
-   "en": "Small parts & accessories — quick reference",
-   "ar": "قطع وإكسسوارات صغيرة — مرجع سريع",
-   "ru": "Мелкие детали и аксессуары — справочник"
+   "en": "Lamp housings — part numbers and prices",
+   "ar": "أغطية المصابيح — أرقام القطع والأسعار",
+   "ru": "Фонари и фары — номера деталей и цены"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/parts/parts-part-numbers-and-prices/",
-   "https://fawx80.car.marashly.com/body-exterior/lamp-housing-part-numbers-and-prices/"
+   "https://fawx80.car.marashly.com/body-exterior/lamp-housing-part-numbers-and-prices/",
+   "https://fawx80.car.marashly.com/parts/parts-part-numbers-and-prices/"
   ]
  },
  {
@@ -2057,25 +2244,39 @@
  {
   "part": "5CA152310",
   "name": {
-   "en": "Hood — part number and flutter fix",
-   "ar": "الكبوت — رقم القطعة وإصلاح الاهتزاز",
-   "ru": "Капот — номер детали и устранение вибрации"
+   "en": "Parts suppliers and catalogs directory (Russia)",
+   "ar": "دليل موردي وكتالوجات قطع الغيار (روسيا)",
+   "ru": "Справочник поставщиков и каталогов запчастей (Россия)"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/body-exterior/hood-part-number-and-flutter-fix/",
    "https://fawx80.car.marashly.com/resources/parts-suppliers-directory/",
+   "https://fawx80.car.marashly.com/body-exterior/hood-part-number-and-flutter-fix/",
    "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/"
+  ]
+ },
+ {
+  "part": "5CA15431XM1-M3",
+  "name": {
+   "en": "Front side member — crash repair and number",
+   "ar": "العارضة الأمامية — إصلاح بعد الحادث ورقم القطعة",
+   "ru": "Передний лонжерон — ремонт после ДТП и артикул"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/front-fender-longeron-collision-repair/"
   ]
  },
  {
   "part": "5CA159410",
   "name": {
-   "en": "KitZap",
-   "ar": "KitZap",
-   "ru": "KitZap — номер детали"
+   "en": "Door handles and lock covers",
+   "ar": "مقابض الأبواب وأغطية الأقفال",
+   "ru": "Ручки дверей и накладки на замок"
   },
   "type": "original",
   "brand": "FAW",
@@ -2087,9 +2288,9 @@
  {
   "part": "5CA162020M1",
   "name": {
-   "en": "Door replacement — cost and fitment issues",
-   "ar": "استبدال الباب — التكلفة ومشاكل التوافق",
-   "ru": "Замена двери — стоимость и проблемы посадки"
+   "en": "Doors and tailgate — prices and fit",
+   "ar": "الأرقام",
+   "ru": "Двери и багажник — цены и подгонка"
   },
   "type": "original",
   "brand": "FAW",
@@ -2101,9 +2302,9 @@
  {
   "part": "5CA162020M2",
   "name": {
-   "en": "Rear door",
-   "ar": "الباب الخلفي",
-   "ru": "Задняя дверь"
+   "en": "52,010 RUB",
+   "ar": "52,010 روبل",
+   "ru": "Август 2024"
   },
   "type": "original",
   "brand": "FAW",
@@ -2129,9 +2330,9 @@
  {
   "part": "5CA16912Z",
   "name": {
-   "en": "Side mirror assembly — folding motor failure",
-   "ar": "مجموعة المرآة الجانبية — عطل محرك الطي",
-   "ru": "Узел бокового зеркала — поломка мотора складывания"
+   "en": "Whole mirror for a pre-restyle car",
+   "ar": "مرآة كاملة لسيارة قبل التحديث",
+   "ru": "Зеркало целиком на дорестайл"
   },
   "type": "original",
   "brand": "FAW",
@@ -2157,23 +2358,24 @@
  {
   "part": "5CA16918Z",
   "name": {
-   "en": "FAW X80 OEM article numbers posted in chat",
-   "ar": "أرقام قطع FAW X80 الأصلية المنشورة في الدردشة",
-   "ru": "Оригинальные артикулы FAW X80 из чата"
+   "en": "Left mirror",
+   "ar": "المرآة اليسرى",
+   "ru": "Зеркало левое"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/body-exterior/collision-repair-parts-pricing-front-left/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/"
   ]
  },
  {
   "part": "5CA169810",
   "name": {
-   "en": "Sunroof drive mechanism — part number and pricing",
-   "ar": "آلية تحريك السن روف — رقم القطعة والأسعار",
-   "ru": "Механизм привода люка — номер детали и цены"
+   "en": "Sunroof: use, part numbers and prices",
+   "ar": "السن روف: الاستخدام وأرقام القطع والأسعار",
+   "ru": "Люк в крыше: управление, номера деталей и цены"
   },
   "type": "original",
   "brand": "FAW",
@@ -2201,7 +2403,7 @@
   "name": {
    "en": "Parking sensor (parktronic) system",
    "ar": "نظام حساسات الركن (البارکترونيك)",
-   "ru": "Система парктроника — архитектура"
+   "ru": "Дорестайлинг, говорит владелец об объявлении на Avito"
   },
   "type": "original",
   "brand": "FAW",
@@ -2257,9 +2459,9 @@
  {
   "part": "5CA250031",
   "name": {
-   "en": "Front bumper overlay/cover",
-   "ar": "كسوة/غطاء الصدام الأمامي",
-   "ru": "Накладка переднего бампера"
+   "en": "Bumper cover",
+   "ar": "غطاء المصد",
+   "ru": "Накладка бампера"
   },
   "type": "original",
   "brand": "FAW",
@@ -2272,7 +2474,7 @@
   "part": "5CA250031E1",
   "name": {
    "en": "Front bumper — part numbers and pricing (restyle)",
-   "ar": "الصدام الأمامي — أرقام القطع والأسعار (رستايل)",
+   "ar": "الرقم",
    "ru": "Передний бампер — номера деталей и цены (рестайлинг)"
   },
   "type": "original",
@@ -2369,9 +2571,9 @@
  {
   "part": "5CA350C1102",
   "name": {
-   "en": "Front bumper grille, right",
-   "ar": "شبك الصدام الأمامي، يمين",
-   "ru": "Решётка переднего бампера, правая"
+   "en": "Bumper grille, right",
+   "ar": "شبك المصد، أيمن",
+   "ru": "Решётка бампера, правая"
   },
   "type": "original",
   "brand": "FAW",
@@ -2385,7 +2587,7 @@
   "name": {
    "en": "Side mirror assembly — folding motor failure",
    "ar": "مجموعة المرآة الجانبية — عطل محرك الطي",
-   "ru": "Узел бокового зеркала — поломка мотора складывания"
+   "ru": "Левое зеркало для X80 2018 г"
   },
   "type": "original",
   "brand": "FAW",
@@ -2435,8 +2637,8 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/drive-belt-oem-vs-mazda-part-number/",
-   "https://fawx80.car.marashly.com/engine-powertrain/alternator-belt-removal-procedure/",
    "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
+   "https://fawx80.car.marashly.com/engine-powertrain/alternator-belt-removal-procedure/",
    "https://fawx80.car.marashly.com/engine-powertrain/drive-belt-kits-and-roller-listings/"
   ]
  },
@@ -2514,9 +2716,9 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/brakes/front-brake-discs/",
+   "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
    "https://fawx80.car.marashly.com/resources/parts-suppliers-directory/",
-   "https://fawx80.car.marashly.com/parts/brake-pads-discs-calipers/",
-   "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/"
+   "https://fawx80.car.marashly.com/parts/brake-pads-discs-calipers/"
   ]
  },
  {
@@ -2537,7 +2739,7 @@
   "part": "5DA050EJO",
   "name": {
    "en": "Towing hitch (farkop) — installation",
-   "ar": "خطاف الجر (فاركوب) — التركيب والتوفر",
+   "ar": "رقم القطعة: تعرضها صفحة متجر لسيارة X80 بالرقم",
    "ru": "Фаркоп — установка и наличие"
   },
   "type": "original",
@@ -2550,37 +2752,38 @@
  {
   "part": "5DA061450C",
   "name": {
-   "en": "FAW X80 OEM article numbers posted in chat",
-   "ar": "أرقام قطع FAW X80 الأصلية المنشورة في الدردشة",
-   "ru": "Оригинальные артикулы FAW X80 из чата"
+   "en": "Air conditioning — refrigerant system and diagnosis",
+   "ar": "تكييف الهواء — نظام غاز التبريد والتشخيص",
+   "ru": "Кондиционер — система хладагента и диагностика"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/cooling-ac/ac-refrigerant-system-operation-and-diagnosis/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/"
   ]
  },
  {
   "part": "5DA061450CP1",
   "name": {
-   "en": "Lamp housings — part numbers and prices",
-   "ar": "أغطية المصابيح — أرقام القطع والأسعار",
-   "ru": "Фонари и фары — номера деталей и цены"
+   "en": "Air conditioning — refrigerant system and diagnosis",
+   "ar": "تكييف الهواء — نظام غاز التبريد والتشخيص",
+   "ru": "Кондиционер — система хладагента и диагностика"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/body-exterior/lamp-housing-part-numbers-and-prices/"
+   "https://fawx80.car.marashly.com/cooling-ac/ac-refrigerant-system-operation-and-diagnosis/"
   ]
  },
  {
   "part": "5DA061P11",
   "name": {
-   "en": "Filter part numbers and kit pricing",
-   "ar": "أرقام قطع الفلاتر وأسعار المجموعات",
-   "ru": "Артикулы фильтров и цены комплектов"
+   "en": "Cabin",
+   "ar": "المقصورة",
+   "ru": "Салонный"
   },
   "type": "original",
   "brand": "FAW",
@@ -2626,12 +2829,28 @@
   },
   "type": "original",
   "brand": "FAW",
-  "equivalents": [],
+  "equivalents": [
+   "PN8009"
+  ],
   "pages": [
    "https://fawx80.car.marashly.com/brakes/front-brake-discs/",
    "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
    "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-wear-and-aftermarket-experience/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
+  ]
+ },
+ {
+  "part": "5DA161450",
+  "name": {
+   "en": "Air conditioning — refrigerant system and diagnosis",
+   "ar": "تكييف الهواء — نظام غاز التبريد والتشخيص",
+   "ru": "Кондиционер — система хладагента и диагностика"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/cooling-ac/ac-refrigerant-system-operation-and-diagnosis/"
   ]
  },
  {
@@ -2740,9 +2959,9 @@
  {
   "part": "5GA0568DX",
   "name": {
-   "en": "Aftermarket door handle covers — fitting and gluing",
-   "ar": "أغطية مقابض الأبواب البديلة — التركيب واللصق",
-   "ru": "Неоригинальные накладки на ручки дверей — подгонка и приклейка"
+   "en": "Door handle listed on Ozon",
+   "ar": "مقبض باب معروض على Ozon",
+   "ru": "Ручка двери на Ozon"
   },
   "type": "original",
   "brand": "FAW",
@@ -2825,28 +3044,28 @@
  {
   "part": "5GA179120",
   "name": {
-   "en": "Park-assist (PDC) sensor replacement",
-   "ar": "استبدال حساس الرکن (PDC)",
-   "ru": "Замена датчика парктроника (PDC)"
+   "en": "For the restyled car",
+   "ar": "للموديل المحدّث",
+   "ru": "Для рестайлинга"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/electrical/park-assist-sensor-replacement/",
    "https://fawx80.car.marashly.com/electrical/parking-sensor-system/",
+   "https://fawx80.car.marashly.com/electrical/park-assist-sensor-replacement/",
    "https://fawx80.car.marashly.com/electrical/rear-parking-sensor-removal-and-diagnostics/"
   ]
  },
  {
   "part": "5K0823359C",
   "name": {
-   "en": "Hood gas struts — Volkswagen Golf VI alternative",
-   "ar": "دعامات غاز غطاء المحرك — بديل فولكس فاجن جولف 6",
-   "ru": "Газовые упоры капота — аналог от Volkswagen Golf VI"
+   "en": "Hood gas struts",
+   "ar": "دعامات غاز غطاء المحرك",
+   "ru": "Газовые упоры капота"
   },
-  "type": "not stated",
-  "brand": "",
+  "type": "equivalent",
+  "brand": "Volkswagen",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/body-exterior/hood-strut-replacement/"
@@ -2990,8 +3209,8 @@
    "ar": "رقم قطعة سير المحرك — الأصلي مقابل مازدا",
    "ru": "Номер приводного ремня — оригинал/Mazda"
   },
-  "type": "mazda",
-  "brand": "Mazda",
+  "type": "not stated",
+  "brand": "",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/drive-belt-oem-vs-mazda-part-number/",
@@ -3068,6 +3287,34 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/brakes/brake-caliper-repair-kits/"
+  ]
+ },
+ {
+  "part": "85CA03328Z",
+  "name": {
+   "en": "FAW numbers in its cross-reference list",
+   "ar": "أرقام FAW في قائمة المقابلات",
+   "ru": "Номера FAW в списке соответствий"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
+  ]
+ },
+ {
+  "part": "85DA03328Z",
+  "name": {
+   "en": "FAW numbers in its cross-reference list",
+   "ar": "أرقام FAW في قائمة المقابلات",
+   "ru": "Номера FAW в списке соответствий"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
   ]
  },
  {
@@ -3188,6 +3435,20 @@
   ]
  },
  {
+  "part": "AC402E",
+  "name": {
+   "en": "Filter part numbers and kit pricing",
+   "ar": "أرقام قطع الفلاتر وأسعار المجموعات",
+   "ru": "Артикулы фильтров и цены комплектов"
+  },
+  "type": "equivalent",
+  "brand": "Just Drive",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
+  ]
+ },
+ {
   "part": "AD9827C",
   "name": {
    "en": "Fuel filter & pump — part numbers",
@@ -3216,19 +3477,33 @@
   ]
  },
  {
+  "part": "AG188CF",
+  "name": {
+   "en": "Cabin",
+   "ar": "المقصورة",
+   "ru": "Салонный"
+  },
+  "type": "equivalent",
+  "brand": "Goodwill",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
+  ]
+ },
+ {
   "part": "ALSP067",
   "name": {
-   "en": "Spark plugs — Torch, Miles and Ford cross-refs — Torch",
-   "ar": "البواجي — Torch وMiles والمراجع المتقاطعة لفورد — Torch",
-   "ru": "Свечи — Torch, Miles и кросс-номера Ford — Torch"
+   "en": "His substitutes: Miles",
+   "ar": "بدائله: Miles",
+   "ru": "Его замены: Miles"
   },
   "type": "equivalent",
   "brand": "Miles",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/parts/spark-plug-specifications/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-ngk-denso-and-budget-options/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-options-prices-and-reliability/"
@@ -3351,14 +3626,15 @@
  {
   "part": "B5CA022520",
   "name": {
-   "en": "Vibration at 65-80 km/h — CV joint wear",
-   "ar": "اهتزاز 65-80 كم/سا — تآكل المفصل المتجانس",
-   "ru": "Вибрация на 65-80 км/ч — износ ШРУС"
+   "en": "Inner CV joint, right",
+   "ar": "مفصل CV الداخلي الأيمن",
+   "ru": "ШРУС внутренний правый"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-driveshaft-vibration/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -3366,29 +3642,31 @@
  {
   "part": "B5CA022540",
   "name": {
-   "en": "CV joint boot kits: inner AT",
-   "ar": "أطقم أغطية مفصل CV: داخلي AT",
-   "ru": "Ремкомплекты пыльников ШРУС: внутренний АКПП"
+   "en": "Inner CV joint boot",
+   "ar": "غطاء مفصل CV الداخلي",
+   "ru": "Пыльник внутреннего ШРУСа"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-rear-bushing-numbers-and-fit/",
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
  {
   "part": "B5CA022620",
   "name": {
-   "en": "X80F catalog: chassis part codes",
-   "ar": "كتالوج X80F: رموز قطع الهيكل",
-   "ru": "Каталог X80F: коды деталей шасси"
+   "en": "Inner CV joint, left",
+   "ar": "مفصل CV الداخلي الأيسر",
+   "ru": "ШРУС внутренний левый"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -3438,6 +3716,20 @@
   ]
  },
  {
+  "part": "B5CA03328Z",
+  "name": {
+   "en": "FAW numbers in its cross-reference list",
+   "ar": "أرقام FAW في قائمة المقابلات",
+   "ru": "Номера FAW в списке соответствий"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
+  ]
+ },
+ {
   "part": "B5CA03328ZA",
   "name": {
    "en": "Ozon listings referenced in this thread",
@@ -3452,6 +3744,7 @@
   "pages": [
    "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/",
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/",
    "https://fawx80.car.marashly.com/brakes/brake-pad-noise-quality/",
    "https://fawx80.car.marashly.com/parts/brake-pads-discs-calipers/"
   ]
@@ -3479,7 +3772,9 @@
   },
   "type": "original",
   "brand": "FAW",
-  "equivalents": [],
+  "equivalents": [
+   "PN8009"
+  ],
   "pages": [
    "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
    "https://fawx80.car.marashly.com/parts/brake-pads-discs-calipers/",
@@ -3559,16 +3854,16 @@
  {
   "part": "B5DA022520",
   "name": {
-   "en": "MT right drive shaft — inner CV joint alternatives",
-   "ar": "عمود الدفع الأيمن لليدوي — بدائل مفصل CV الداخلي",
-   "ru": "Правый привод МКПП — аналоги внутреннего ШРУСа"
+   "en": "CV joint and drive shaft part numbers",
+   "ar": "أرقام قطع مفاصل CV (الكبلن) وأعمدة الدفع",
+   "ru": "Номера ШРУСов, пыльников и приводов"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/manual-gearbox-right-driveshaft-inner-cv-joint-and-intermediate-shaft/",
-   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/"
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
+   "https://fawx80.car.marashly.com/engine-powertrain/manual-gearbox-right-driveshaft-inner-cv-joint-and-intermediate-shaft/"
   ]
  },
  {
@@ -3599,6 +3894,7 @@
    "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-driveshaft-vibration/",
    "https://fawx80.car.marashly.com/brakes/brake-caliper-repair-kits/",
    "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-rear-bushing-numbers-and-fit/",
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -3774,15 +4070,16 @@
  {
   "part": "BM1122510",
   "name": {
-   "en": "Outer turbo",
-   "ar": "خارجي توربو",
-   "ru": "Наружный турбо"
+   "en": "Outer CV joint",
+   "ar": "مفصل CV الخارجي",
+   "ru": "ШРУС наружный"
   },
   "type": "not stated",
   "brand": "",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-driveshaft-vibration/",
+   "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-and-boot-listings-inko-motus/",
    "https://fawx80.car.marashly.com/engine-powertrain/cv-joint-driveshaft-vibration/",
    "https://fawx80.car.marashly.com/parts/drive-shaft-cv-joints-and-seals/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
@@ -4000,6 +4297,20 @@
   ]
  },
  {
+  "part": "C130B00",
+  "name": {
+   "en": "ABS/ESC warnings from wheel/tire mismatch",
+   "ar": "تحذيرات ABS/ESC من عدم تطابق العجلات/الإطارات",
+   "ru": "Предупреждения ABS/ESC из-за колёс/шин"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/electrical/abs-esc-warnings-wheel-tire-related/"
+  ]
+ },
+ {
   "part": "C23025155",
   "name": {
    "en": "Ball bearing",
@@ -4158,6 +4469,40 @@
   ]
  },
  {
+  "part": "CA4GC8T",
+  "name": {
+   "en": "Engine oil change — filter, plug, and DIY tools",
+   "ar": "4.8 لتر",
+   "ru": "Замена масла в двигателе: фильтр, пробка, инструмент"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/engine-oil-change-parts-and-tools/",
+   "https://fawx80.car.marashly.com/maintenance/engine-oil-viscosity-debate-and-owner-change-interval/"
+  ]
+ },
+ {
+  "part": "CA4GD3",
+  "name": {
+   "en": "114 kW at 6500 rpm",
+   "ar": "114 كيلوواط عند 6500 دورة",
+   "ru": "114 кВт при 6500 об/мин"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/engine-powertrain/engine-type-duratec-he-spec/",
+   "https://fawx80.car.marashly.com/engine-powertrain/engine-and-gearbox-variants-over-the-years/",
+   "https://fawx80.car.marashly.com/maintenance/engine-oil-change-parts-and-tools/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
+   "https://fawx80.car.marashly.com/maintenance/engine-oil-viscosity-debate-and-owner-change-interval/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
+  ]
+ },
+ {
   "part": "CAT-21642H",
   "name": {
    "en": "Rear springs — other donors, rod sizes, ride height",
@@ -4271,6 +4616,20 @@
   ]
  },
  {
+  "part": "CFC12",
+  "name": {
+   "en": "Air conditioning — refrigerant system and diagnosis",
+   "ar": "تكييف الهواء — نظام غاز التبريد والتشخيص",
+   "ru": "Кондиционер — система хладагента и диагностика"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/cooling-ac/ac-refrigerant-system-operation-and-diagnosis/"
+  ]
+ },
+ {
   "part": "CLMZ019",
   "name": {
    "en": "Air conditioning — refrigerant system and diagnosis",
@@ -4305,24 +4664,24 @@
  {
   "part": "CR1620",
   "name": {
-   "en": "Key fob programming and battery",
-   "ar": "برمجة مفتاح الريموت والبطارية",
-   "ru": "Программирование брелока и батарейка"
+   "en": "Owner's manual",
+   "ar": "دليل المالك",
+   "ru": "Ключ машины без START/STOP, рестайлинг, рынок РФ"
   },
-  "type": "equivalent",
-  "brand": "Maxell",
+  "type": "not stated",
+  "brand": "",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/electrical/key-fob-programming-and-battery/",
-   "https://fawx80.car.marashly.com/electrical/key-fob-battery-replacement/"
+   "https://fawx80.car.marashly.com/electrical/key-fob-battery-replacement/",
+   "https://fawx80.car.marashly.com/electrical/key-fob-programming-and-battery/"
   ]
  },
  {
   "part": "CR2032",
   "name": {
-   "en": "Replace",
-   "ar": "استبدل بطارية",
-   "ru": "Замените батарейку"
+   "en": "Owner's manual",
+   "ar": "دليل المالك",
+   "ru": "Ключ машины со START/STOP, рестайлинг, рынок РФ"
   },
   "type": "not stated",
   "brand": "",
@@ -4422,6 +4781,20 @@
   ]
  },
  {
+  "part": "CS1590",
+  "name": {
+   "en": "Parking sensor (parktronic) system",
+   "ar": "نظام حساسات الركن (البارکترونيك)",
+   "ru": "Система парктроника — архитектура"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/electrical/parking-sensor-system/"
+  ]
+ },
+ {
   "part": "CW700",
   "name": {
    "en": "FCAR",
@@ -4434,6 +4807,62 @@
   "pages": [
    "https://fawx80.car.marashly.com/electrical/diagnostic-software-diagzone-pro/",
    "https://fawx80.car.marashly.com/resources/obd-diagnostics-and-tpms-tools/"
+  ]
+ },
+ {
+  "part": "D1161",
+  "name": {
+   "en": "FMSI",
+   "ar": "FMSI",
+   "ru": "FMSI"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
+  ]
+ },
+ {
+  "part": "D1164",
+  "name": {
+   "en": "FMSI",
+   "ar": "FMSI",
+   "ru": "FMSI"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
+  ]
+ },
+ {
+  "part": "D1192",
+  "name": {
+   "en": "FMSI",
+   "ar": "FMSI",
+   "ru": "FMSI"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
+  ]
+ },
+ {
+  "part": "D3122MH",
+  "name": {
+   "en": "Front brake pads",
+   "ar": "وسادات الفرامل الأمامية",
+   "ru": "Передние тормозные колодки"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/front-brake-pads/"
   ]
  },
  {
@@ -4480,6 +4909,20 @@
   ],
   "pages": [
    "https://fawx80.car.marashly.com/brakes/front-brake-discs/"
+  ]
+ },
+ {
+  "part": "DFC2043",
+  "name": {
+   "en": "Cabin air filter — replacement procedure and interval",
+   "ar": "فلتر هواء المقصورة — إجراء الاستبدال والفترة الزمنية",
+   "ru": "Салонный фильтр — процедура замены и периодичность"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/cabin-air-filter-replacement/"
   ]
  },
  {
@@ -4569,9 +5012,9 @@
  {
   "part": "F01R00A042",
   "name": {
-   "en": "Ignition coil options — Korwin, YAOSONG, Bosch",
-   "ar": "خيارات ملفات الإشعال — Korwin وYAOSONG وBosch",
-   "ru": "Катушки зажигания — Korwin, YAOSONG, Bosch"
+   "en": "Ignition coils: numbers, brands and prices",
+   "ar": "كويلات الإشعال: الأرقام والماركات والأسعار",
+   "ru": "Катушки зажигания: номера, бренды, цены"
   },
   "type": "not stated",
   "brand": "",
@@ -4712,6 +5155,20 @@
   ]
  },
  {
+  "part": "FA0166490B",
+  "name": {
+   "en": "One owner",
+   "ar": "أحد المالكين",
+   "ru": "Его собственная, куплена в сентябре 2019"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/electrical/brake-pedal-switch/"
+  ]
+ },
+ {
   "part": "FA016649Y",
   "name": {
    "en": "X80F catalog: clutch part codes",
@@ -4768,11 +5225,25 @@
   ]
  },
  {
+  "part": "FAT16",
+  "name": {
+   "en": "File system",
+   "ar": "نظام الملفات",
+   "ru": "Файловая система"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/infotainment-audio/usb-stick-formats-factory-head-unit/"
+  ]
+ },
+ {
   "part": "FAW1315011",
   "name": {
-   "en": "Window deflector installation",
-   "ar": "تركيب دفلاكتور (كاسر هواء) النوافذ",
-   "ru": "Установка дефлекторов окон"
+   "en": "Fit of",
+   "ar": "ملاءمة",
+   "ru": "Как сел"
   },
   "type": "not stated",
   "brand": "",
@@ -4907,9 +5378,9 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/rear-wheel-hub-bearing/",
+   "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
    "https://fawx80.car.marashly.com/parts/wheel-hub-bearings/",
    "https://fawx80.car.marashly.com/resources/marketplace-part-listings/",
-   "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
@@ -5042,8 +5513,8 @@
  {
   "part": "FC0134300",
   "name": {
-   "en": "Lower control arm — wear and aftermarket parts",
-   "ar": "الذراع السفلي — التآكل والقطع البديلة",
+   "en": "Straight front lower arm, a copy of",
+   "ar": "الذراع السفلية الأمامية المستقيمة، بديل عن",
    "ru": "Нижние рычаги передней подвески: передний рычаг в сборе"
   },
   "type": "original",
@@ -5051,15 +5522,17 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-wear-and-aftermarket-experience/",
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-front-bushing-numbers-and-sizes/",
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-brands-and-prices/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
  },
  {
   "part": "FC0134300-1",
   "name": {
-   "en": "Front lower arm bushings — numbers and sizes",
-   "ar": "بوشات الذراع السفلي الأمامي — الأرقام والمقاسات",
-   "ru": "Передний нижний рычаг — номера и размеры"
+   "en": "Outer bushing of the front lower arm",
+   "ar": "الجلبة الخارجية للذراع السفلية الأمامية",
+   "ru": "Сайлентблок переднего нижнего рычага наружный"
   },
   "type": "original",
   "brand": "FAW",
@@ -5071,9 +5544,9 @@
  {
   "part": "FC0134300-2",
   "name": {
-   "en": "Front lower arm bushings — numbers and sizes",
-   "ar": "بوشات الذراع السفلي الأمامي — الأرقام والمقاسات",
-   "ru": "Передний нижний рычаг — номера и размеры"
+   "en": "Inner bushing of the front lower arm",
+   "ar": "الجلبة الداخلية للذراع السفلية الأمامية",
+   "ru": "Сайлентблок переднего нижнего рычага внутренний"
   },
   "type": "original",
   "brand": "FAW",
@@ -5109,6 +5582,7 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-front-bushing-numbers-and-sizes/",
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-brands-and-prices/",
    "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-bushings-sourcing/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -5124,7 +5598,22 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-front-bushing-numbers-and-sizes/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
+  ]
+ },
+ {
+  "part": "FC0134J50-1",
+  "name": {
+   "en": "Bushing of the front lower arm",
+   "ar": "جلبة الذراع السفلية الأمامية",
+   "ru": "Сайлентблок переднего нижнего рычага"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-front-bushing-numbers-and-sizes/"
   ]
  },
  {
@@ -5201,14 +5690,15 @@
  {
   "part": "FC0150EJ0",
   "name": {
-   "en": "FAW X80 OEM article numbers posted in chat",
-   "ar": "أرقام قطع FAW X80 الأصلية المنشورة في الدردشة",
-   "ru": "Оригинальные артикулы FAW X80 из чата"
+   "en": "Towing hitch (farkop) — installation",
+   "ar": "رقم القطعة: تعرضها صفحة متجر لسيارة X80 بالرقم",
+   "ru": "Фаркоп — установка и наличие"
   },
   "type": "original",
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/parts/towing-hitch-farkop/",
    "https://fawx80.car.marashly.com/parts/faw-x80-oem-article-numbers-from-chat/"
   ]
  },
@@ -5227,7 +5717,35 @@
   ]
  },
  {
+  "part": "FC0152410M1",
+  "name": {
+   "en": "X80F restyle body sheet-metal part numbers",
+   "ar": "أرقام قطع صفائح هيكل X80F المحدّث",
+   "ru": "Номера кузовной жести X80F рестайлинг"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/"
+  ]
+ },
+ {
   "part": "FC0152420",
+  "name": {
+   "en": "Autocraft-kzn.ru",
+   "ar": "Autocraft-kzn.ru",
+   "ru": "Autocraft-kzn.ru"
+  },
+  "type": "original",
+  "brand": "FAW",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/parts/x80f-restyle-body-sheet-metal-part-numbers/"
+  ]
+ },
+ {
+  "part": "FC0152420M1",
   "name": {
    "en": "X80F restyle body sheet-metal part numbers",
    "ar": "أرقام قطع صفائح هيكل X80F المحدّث",
@@ -5318,8 +5836,8 @@
  {
   "part": "FC2115200",
   "name": {
-   "en": "Radiator — Mazda cross-compatibility and parts",
-   "ar": "الرادياتير — التوافق مع مازدا وأرقام القطع",
+   "en": "Listed for the X80 and X80F",
+   "ar": "يذكر أحد المالكين أن",
    "ru": "Радиатор — совместимость с Mazda и номера деталей"
   },
   "type": "original",
@@ -5540,6 +6058,35 @@
   ]
  },
  {
+  "part": "FDB4061-S",
+  "name": {
+   "en": "Rear brake pads",
+   "ar": "وسادات الفرامل الخلفية",
+   "ru": "Задние тормозные колодки"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
+  ]
+ },
+ {
+  "part": "FDB4740-S",
+  "name": {
+   "en": "Front brake pads",
+   "ar": "وسادات الفرامل الأمامية",
+   "ru": "247 юаней с установкой по акции; обычная цена 300 юаней"
+  },
+  "type": "equivalent",
+  "brand": "Ferodo",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
+  ]
+ },
+ {
   "part": "FEM0053",
   "name": {
    "en": "Engine mount replacement — tools and procedure",
@@ -5551,6 +6098,35 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/engine-mount-replacement-procedure-and-tools/"
+  ]
+ },
+ {
+  "part": "FER5403",
+  "name": {
+   "en": "Front brake pads",
+   "ar": "وسادات الفرامل الأمامية",
+   "ru": "247 юаней с установкой по акции; обычная цена 300 юаней"
+  },
+  "type": "equivalent",
+  "brand": "Ferodo",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
+  ]
+ },
+ {
+  "part": "FER5409",
+  "name": {
+   "en": "Rear brake pads",
+   "ar": "وسادات الفرامل الخلفية",
+   "ru": "Задние тормозные колодки"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
   ]
  },
  {
@@ -5568,7 +6144,7 @@
   ]
  },
  {
-  "part": "FORT-4128B",
+  "part": "FORT-112EG",
   "name": {
    "en": "GLONASS emergency alert (ЭРА-ГЛОНАСС) module",
    "ar": "وحدة نداء الطوارئ GLONASS (ЭРА-ГЛОНАСС)",
@@ -6071,6 +6647,7 @@
   "brand": "FAW",
   "equivalents": [],
   "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/front-wheel-hub-bearing/",
    "https://fawx80.car.marashly.com/suspension-steering/wheel-bolt-pattern-hub-specs/",
    "https://fawx80.car.marashly.com/parts/x80f-catalog-chassis-part-codes/"
   ]
@@ -6178,7 +6755,7 @@
  {
   "part": "FS43X0L5",
   "name": {
-   "en": "Second wheel set",
+   "en": "TPMS sensors — which number, cloning, prices",
    "ar": "حساسات ضغط الإطارات — الرقم والنسخ والأسعار",
    "ru": "Датчики давления в шинах — номер, клоны, цены"
   },
@@ -6192,15 +6769,16 @@
    "https://fawx80.car.marashly.com/electrical/tpms-sensor-replacement-reports-and-ids/",
    "https://fawx80.car.marashly.com/electrical/tpms-programming-cloning-and-tools/",
    "https://fawx80.car.marashly.com/electrical/tpms-part-numbers-and-universal-sensors/",
-   "https://fawx80.car.marashly.com/maintenance/tpms-sensor-battery-replacement/"
+   "https://fawx80.car.marashly.com/maintenance/tpms-sensor-battery-replacement/",
+   "https://fawx80.car.marashly.com/electrical/horn-acoustic-component-part-number/"
   ]
  },
  {
-  "part": "FS43X0L5-180C05-0503AAC7",
+  "part": "FS43X0L5-180605-0503AAC7",
   "name": {
-   "en": "Horn/acoustic sensor part number",
-   "ar": "رقم قطعة البوق/الحساس الصوتي",
-   "ru": "Номер детали гудка/акустического датчика"
+   "en": "Horn does not sound; FS43X0L5 is not the horn",
+   "ar": "الزمور لا يصدر صوتاً؛ وFS43X0L5 ليس الزمور",
+   "ru": "Клаксон не звучит; FS43X0L5 — не клаксон"
   },
   "type": "not stated",
   "brand": "",
@@ -6309,18 +6887,33 @@
   ]
  },
  {
-  "part": "G30-91",
+  "part": "G2YD3328ZH",
   "name": {
-   "en": "Coolant system — capacity and air-bleeding",
-   "ar": "نظام سائل التبريد — السعة وتنفيس الهواء",
-   "ru": "Система охлаждения — объём и стравливание воздуха"
+   "en": "Front brake pads",
+   "ar": "وسادات الفرامل الأمامية",
+   "ru": "Передние тормозные колодки"
   },
   "type": "not stated",
   "brand": "",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/cooling-ac/coolant-capacity-air-bleeding-and-circulation-issues/",
-   "https://fawx80.car.marashly.com/cooling-ac/coolant-type-specification/"
+   "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
+  ]
+ },
+ {
+  "part": "G30-91",
+  "name": {
+   "en": "Coolant specification — G12/G12+/G13/G30",
+   "ar": "مواصفة سائل التبريد — G12/G12+/G13/G30",
+   "ru": "Спецификация ОЖ — G12/G12+/G13/G30"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/cooling-ac/coolant-type-specification/",
+   "https://fawx80.car.marashly.com/cooling-ac/coolant-capacity-air-bleeding-and-circulation-issues/"
   ]
  },
  {
@@ -6676,7 +7269,7 @@
   "name": {
    "en": "Automatic air recirculation — disabling",
    "ar": "إعادة تدوير الهواء التلقائية — التعطيل",
-   "ru": "Автоматическая рециркуляция воздуха — отключение"
+   "ru": "Владелец спросил, правильный ли"
   },
   "type": "mazda",
   "brand": "Mazda",
@@ -6833,18 +7426,18 @@
  {
   "part": "ILTR5A-13G",
   "name": {
-   "en": "Spark plugs — TORCH iridium",
-   "ar": "البواجي — المواصفة الأصلية وخلافات الفجوة",
-   "ru": "Свечи зажигания — TORCH иридиевые"
+   "en": "2,600 RUB or 2,124 RUB a set, October 2025",
+   "ar": "2,600 روبل أو 2,124 روبل للطقم، تشرين الأول 2025",
+   "ru": "2 600 ₽ или 2 124 ₽ за комплект, октябрь 2025"
   },
   "type": "equivalent",
-  "brand": "NGK",
+  "brand": "Torch",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/",
    "https://fawx80.car.marashly.com/resources/marketplace-part-listings/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-lifespan-and-wear-symptoms/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-ngk-denso-and-budget-options/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
@@ -6862,22 +7455,22 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/"
   ]
  },
  {
   "part": "ILTR6A13G",
   "name": {
-   "en": "Torch spark plugs — codes, listings, gap rules",
-   "ar": "شمعات Torch — الرموز والإعلانات وقواعد الفجوة",
-   "ru": "Свечи Torch — коды, объявления, зазор"
+   "en": "Torch matches it to",
+   "ar": "ما يقابله بحسب Torch",
+   "ru": "Соответствие по данным Torch"
   },
   "type": "equivalent",
   "brand": "NGK",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/"
+   "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
   ]
  },
  {
@@ -6925,17 +7518,18 @@
  {
   "part": "ILTR6J8",
   "name": {
-   "en": "Spark plugs — factory spec and gap disputes",
-   "ar": "البواجي — المواصفة الأصلية وخلافات الفجوة",
-   "ru": "Свечи — заводская спецификация и споры о зазоре"
+   "en": "2018, restyled car",
+   "ar": "2018، الموديل المحدّث",
+   "ru": "Зазор свечей: руководство, Torch и владельцы"
   },
-  "type": "not stated",
-  "brand": "",
+  "type": "equivalent",
+  "brand": "Torch",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/parts/spark-plug-specifications/",
-   "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/"
+   "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
   ]
  },
  {
@@ -6956,17 +7550,17 @@
  {
   "part": "ITV20",
   "name": {
-   "en": "Spark plugs — factory spec and gap disputes",
-   "ar": "البواجي — المواصفة الأصلية وخلافات الفجوة",
-   "ru": "Свечи — заводская спецификация и споры о зазоре"
+   "en": "Torch matches it to",
+   "ar": "ما يقابله بحسب Torch",
+   "ru": "Соответствие по данным Torch"
   },
   "type": "equivalent",
   "brand": "Denso",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/"
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
   ]
  },
  {
@@ -7040,6 +7634,20 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/drive-belt-kits-and-roller-listings/"
+  ]
+ },
+ {
+  "part": "K1161",
+  "name": {
+   "en": "Filter part numbers and kit pricing",
+   "ar": "أرقام قطع الفلاتر وأسعار المجموعات",
+   "ru": "Артикулы фильтров и цены комплектов"
+  },
+  "type": "equivalent",
+  "brand": "Filtron",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
   ]
  },
  {
@@ -7215,9 +7823,9 @@
  {
   "part": "KWNC0079",
   "name": {
-   "en": "Ignition coil options — Korwin, YAOSONG, Bosch",
-   "ar": "خيارات ملفات الإشعال — Korwin وYAOSONG وBosch",
-   "ru": "Катушки зажигания — Korwin, YAOSONG, Bosch"
+   "en": "Ignition coils: numbers, brands and prices",
+   "ar": "كويلات الإشعال: الأرقام والماركات والأسعار",
+   "ru": "Катушки зажигания: номера, бренды, цены"
   },
   "type": "equivalent",
   "brand": "Korwin",
@@ -7300,20 +7908,6 @@
   ],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/"
-  ]
- },
- {
-  "part": "LC-1602",
-  "name": {
-   "en": "Filter part numbers and kit pricing",
-   "ar": "أرقام قطع الفلاتر وأسعار المجموعات",
-   "ru": "Артикулы фильтров и цены комплектов"
-  },
-  "type": "equivalent",
-  "brand": "Lynx",
-  "equivalents": [],
-  "pages": [
-   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
   ]
  },
  {
@@ -7402,6 +7996,22 @@
   ]
  },
  {
+  "part": "LF306",
+  "name": {
+   "en": "Filter part numbers and kit pricing",
+   "ar": "الزيت",
+   "ru": "Масляный"
+  },
+  "type": "equivalent",
+  "brand": "FINWHALE",
+  "equivalents": [
+   "101201037KP1"
+  ],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
+  ]
+ },
+ {
   "part": "LFH25LF",
   "name": {
    "en": "HVAC blower motor — failure and repair",
@@ -7444,11 +8054,40 @@
   ]
  },
  {
+  "part": "LP1766",
+  "name": {
+   "en": "X80 at 60,000 km",
+   "ar": "سيارة X80 عند 60,000 كم",
+   "ru": "X80 с пробегом 60 000 км"
+  },
+  "type": "equivalent",
+  "brand": "Delphi",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
+  ]
+ },
+ {
+  "part": "LP1916",
+  "name": {
+   "en": "X80 at 60,000 km",
+   "ar": "سيارة X80 عند 60,000 كم",
+   "ru": "X80 с пробегом 60 000 км"
+  },
+  "type": "equivalent",
+  "brand": "Delphi",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/",
+   "https://fawx80.car.marashly.com/brakes/front-brake-pads/"
+  ]
+ },
+ {
   "part": "LQH5RIU13",
   "name": {
-   "en": "Spark plugs — factory spec and gap disputes",
-   "ar": "البواجي — المواصفة الأصلية وخلافات الفجوة",
-   "ru": "Свечи — заводская спецификация и споры о зазоре"
+   "en": "His substitutes: Miles",
+   "ar": "بدائله: Miles",
+   "ru": "Его замены: Miles"
   },
   "type": "not stated",
   "brand": "",
@@ -7701,9 +8340,9 @@
  {
   "part": "MGR-4001",
   "name": {
-   "en": "Timing chain — service schedule debate",
-   "ar": "سلسلة التوقيت — جدل جدول الصيانة",
-   "ru": "Цепь ГРМ — спор о регламенте замены"
+   "en": "Timing chain: when to change it, kit and prices",
+   "ar": "سلسلة التوقيت: متى تُبدَّل، الطقم والأسعار",
+   "ru": "Цепь ГРМ: когда менять, комплект и цены"
   },
   "type": "equivalent",
   "brand": "Masuma",
@@ -7883,8 +8522,8 @@
   ],
   "pages": [
    "https://fawx80.car.marashly.com/maintenance/dealer-service-pricing/",
-   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-front-bushing-numbers-and-sizes/",
-   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-wear-and-aftermarket-experience/"
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-wear-and-aftermarket-experience/",
+   "https://fawx80.car.marashly.com/suspension-steering/lower-control-arm-front-bushing-numbers-and-sizes/"
   ]
  },
  {
@@ -7983,8 +8622,8 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/stabilizer-bar-bushings/",
-   "https://fawx80.car.marashly.com/suspension-steering/shock-absorbers-prices-and-costs/",
-   "https://fawx80.car.marashly.com/suspension-steering/front-stabilizer-links-knocking/"
+   "https://fawx80.car.marashly.com/suspension-steering/front-stabilizer-links-knocking/",
+   "https://fawx80.car.marashly.com/suspension-steering/shock-absorbers-prices-and-costs/"
   ]
  },
  {
@@ -8017,9 +8656,23 @@
   ]
  },
  {
+  "part": "OBD-2",
+  "name": {
+   "en": "Fuel consumption factors and dashboard display",
+   "ar": "عوامل استهلاك الوقود وعرض لوحة العدادات",
+   "ru": "Факторы расхода топлива и панель приборов"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/engine-powertrain/fuel-consumption-factors-and-dashboard-display/"
+  ]
+ },
+ {
   "part": "OC-1405",
   "name": {
-   "en": "AKPP — ATF temperature management",
+   "en": "Automatic gearbox: how long it lasts, added cooler",
    "ar": "اختار المشرف Hayden",
    "ru": "Администратор выбрал Hayden"
   },
@@ -8027,8 +8680,8 @@
   "brand": "",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/cooling-ac/akpp-atf-temperature-management/",
    "https://fawx80.car.marashly.com/engine-powertrain/akpp-longevity-philosophy-and-auxiliary-cooler/",
+   "https://fawx80.car.marashly.com/cooling-ac/akpp-atf-temperature-management/",
    "https://fawx80.car.marashly.com/parts/akpp-transmission-replacement-and-cooling-upgrade-costs/"
   ]
  },
@@ -8067,9 +8720,9 @@
  {
   "part": "OSB-3",
   "name": {
-   "en": "Trunk cargo floor — plywood replacement",
-   "ar": "أرضية الصندوق الخلفي — استبدال بالخشب الرقائقي",
-   "ru": "Пол багажника — замена фанерой"
+   "en": "Trunk cargo floor: stiffening and replacement",
+   "ar": "أرضية الصندوق الخلفي: التقوية والاستبدال",
+   "ru": "Пол багажника: усиление и замена"
   },
   "type": "not stated",
   "brand": "",
@@ -8167,16 +8820,17 @@
  {
   "part": "PLTR6A10G",
   "name": {
-   "en": "Torch spark plugs — codes, listings, gap rules",
-   "ar": "شمعات Torch — الرموز والإعلانات وقواعد الفجوة",
-   "ru": "Свечи Torch — коды, объявления, зазор"
+   "en": "Torch matches it to",
+   "ar": "ما يقابله بحسب Torch",
+   "ru": "Соответствие по данным Torch"
   },
   "type": "equivalent",
   "brand": "NGK",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/"
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
   ]
  },
  {
@@ -8199,14 +8853,15 @@
   "part": "PN5803",
   "name": {
    "en": "Rear brake pads",
-   "ar": "وسادات الفرامل الخلفية",
+   "ar": "في السطر نفسه لهذه السيارة: القرص الأمامي",
    "ru": "Задние тормозные колодки"
   },
   "type": "equivalent",
   "brand": "Nibk",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/"
+   "https://fawx80.car.marashly.com/brakes/rear-brake-pads/",
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
   ]
  },
  {
@@ -8218,10 +8873,14 @@
   },
   "type": "equivalent",
   "brand": "NiBK",
-  "equivalents": [],
+  "equivalents": [
+   "B5CA03328ZAP1",
+   "5DA133251"
+  ],
   "pages": [
    "https://fawx80.car.marashly.com/brakes/front-brake-pads/",
    "https://fawx80.car.marashly.com/brakes/front-brake-discs/",
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/",
    "https://fawx80.car.marashly.com/brakes/drilled-perforated-brake-discs/"
   ]
  },
@@ -8313,21 +8972,22 @@
  {
   "part": "QH5RIU-13",
   "name": {
-   "en": "Spark plugs — Torch, Miles and Ford cross-refs — Torch",
-   "ar": "البواجي — Torch وMiles والمراجع المتقاطعة لفورد — Torch",
-   "ru": "Свечи — Torch, Miles и кросс-номера Ford — Torch"
+   "en": "2,600 RUB or 2,124 RUB a set, October 2025",
+   "ar": "2,600 روبل أو 2,124 روبل للطقم، تشرين الأول 2025",
+   "ru": "2 600 ₽ или 2 124 ₽ за комплект, октябрь 2025"
   },
   "type": "equivalent",
-  "brand": "TORCH",
+  "brand": "Torch",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/",
    "https://fawx80.car.marashly.com/parts/spark-plug-specifications/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-lifespan-and-wear-symptoms/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-options-prices-and-reliability/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/",
    "https://fawx80.car.marashly.com/resources/marketplace-part-listings/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-lifespan-and-wear-symptoms/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-ngk-denso-and-budget-options/"
   ]
  },
@@ -8362,27 +9022,26 @@
  {
   "part": "QH5RIU13",
   "name": {
-   "en": "Spark plugs — factory spec and gap disputes",
-   "ar": "البواجي — المواصفة الأصلية وخلافات الفجوة",
-   "ru": "Свечи — заводская спецификация и споры о зазоре"
+   "en": "Torch spark plugs — codes, listings, gap rules",
+   "ar": "شمعات Torch — الرموز والإعلانات وقواعد الفجوة",
+   "ru": "Свечи Torch — коды, объявления, зазор"
   },
   "type": "not stated",
   "brand": "",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/"
   ]
  },
  {
   "part": "QH5RTIP",
   "name": {
-   "en": "OEM spark plug specifications",
-   "ar": "مواصفات شمعات الإشعال الأصلية",
-   "ru": "Характеристики штатных свечей зажигания"
+   "en": "Factory spark plug: number, sizes, equivalents",
+   "ar": "البوجيه الأصلي: الرقم والمقاسات والبدائل",
+   "ru": "Штатная свеча: номер, размеры, аналоги"
   },
-  "type": "equivalent",
-  "brand": "Torch",
+  "type": "not stated",
+  "brand": "",
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
@@ -8420,9 +9079,9 @@
  {
   "part": "QH6RIU-11",
   "name": {
-   "en": "Spark plugs — Torch, Miles and Ford cross-refs — Torch",
-   "ar": "البواجي — Torch وMiles والمراجع المتقاطعة لفورد — Torch",
-   "ru": "Свечи — Torch, Miles и кросс-номера Ford — Torch"
+   "en": "One member",
+   "ar": "أحد الأعضاء",
+   "ru": "Один участник"
   },
   "type": "equivalent",
   "brand": "Torch",
@@ -8434,26 +9093,26 @@
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/",
    "https://fawx80.car.marashly.com/parts/spark-plug-specifications/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-ngk-denso-and-budget-options/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-options-prices-and-reliability/",
    "https://fawx80.car.marashly.com/parts/spark-plugs-torch-pricing/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-denso-itv20tt-and-torch-iridium/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-lifespan-and-wear-symptoms/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-denso-itv20tt-and-torch-iridium/"
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
   ]
  },
  {
   "part": "QH6RIU11",
   "name": {
-   "en": "Spark plugs — factory spec and gap disputes",
-   "ar": "البواجي — المواصفة الأصلية وخلافات الفجوة",
-   "ru": "Свечи — заводская спецификация и споры о зазоре"
+   "en": "Spark plugs — counterfeits and authenticity",
+   "ar": "البواجي — التقليد والتحقق من الأصالة",
+   "ru": "Свечи — подделки и проверка подлинности"
   },
   "type": "equivalent",
   "brand": "TORCH",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/"
   ]
  },
@@ -8474,29 +9133,29 @@
  {
   "part": "QH6RTIP",
   "name": {
-   "en": "Spark plugs — factory spec and gap disputes",
-   "ar": "وكانت Torch خياره الاحتياطي حين نفدت",
-   "ru": "Свечи — заводская спецификация и споры о зазоре"
+   "en": "Torch catalogue of 2023-2024 lists",
+   "ar": "كتالوج Torch لعامي 2023-2024 يذكر",
+   "ru": "В каталоге Torch 2023-2024"
   },
   "type": "equivalent",
   "brand": "Torch",
   "equivalents": [],
   "pages": [
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
    "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/",
    "https://fawx80.car.marashly.com/parts/spark-plug-specifications/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-denso-itv20tt-and-torch-iridium/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-ngk-denso-and-budget-options/",
-   "https://fawx80.car.marashly.com/engine-powertrain/spark-plug-specifications/"
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-ngk-denso-and-budget-options/"
   ]
  },
  {
   "part": "QH6RTIP-13",
   "name": {
-   "en": "Spark plugs — options, prices, reliability",
+   "en": "Digit after QH: the heat number, 6",
    "ar": "خيارات إيريديوم مُبلَّغ توافقها: TORCH",
-   "ru": "Иридиевые варианты, заявленные как совместимые: TORCH"
+   "ru": "Цифра после QH: калильное число, у"
   },
   "type": "equivalent",
   "brand": "Torch",
@@ -8504,9 +9163,24 @@
   "pages": [
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-options-prices-and-reliability/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-torch-miles-and-ford-cross-refs/",
-   "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/",
+   "https://fawx80.car.marashly.com/engine-powertrain/torch-spark-plug-codes-listings-and-gap-rules/",
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-lifespan-and-wear-symptoms/",
    "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-counterfeits-and-authenticity/"
+  ]
+ },
+ {
+  "part": "QH6RTIP-9",
+  "name": {
+   "en": "Digit after QH: the heat number, 6",
+   "ar": "الرقم بعد QH: الرقم الحراري، وهو 6 في",
+   "ru": "Цифра после QH: калильное число, у"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/engine-powertrain/spark-plugs-factory-spec-and-gap-disputes/"
   ]
  },
  {
@@ -8549,6 +9223,20 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/suspension-steering/coil-springs-aftermarket-numbers-and-sag/"
+  ]
+ },
+ {
+  "part": "RB2333",
+  "name": {
+   "en": "Shop listing",
+   "ar": "إعلان متجر",
+   "ru": "Объявление магазина"
+  },
+  "type": "equivalent",
+  "brand": "LYNXauto",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/cooling-ac/radiator-cross-compatibility-and-part-numbers/"
   ]
  },
  {
@@ -8651,10 +9339,24 @@
   ]
  },
  {
+  "part": "RN1208",
+  "name": {
+   "en": "Brake pads and discs: Brembo and NiBK numbers",
+   "ar": "في السطر نفسه لهذه السيارة: القرص الأمامي",
+   "ru": "Колодки и диски: номера Brembo и NiBK"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/brakes/brake-pads-and-discs-part-numbers/"
+  ]
+ },
+ {
   "part": "RN1208DSET",
   "name": {
    "en": "Rear brake discs — type, thickness, Mazda cross-compat",
-   "ar": "أقراص الفرامل الخلفية — النوع، السماكة، التوافق مع مازدا",
+   "ar": "أقراص الفرامل الخلفية — النوع والسماكة وتوافق مازدا",
    "ru": "Задние тормозные диски — тип, толщина, аналоги Mazda"
   },
   "type": "equivalent",
@@ -8920,6 +9622,20 @@
   ]
  },
  {
+  "part": "SF2142",
+  "name": {
+   "en": "One owner",
+   "ar": "لا تجلس في الأسفل، ولفاتها أقل من الأصلي",
+   "ru": "Снизу не садятся, витков меньше, чем на оригинале"
+  },
+  "type": "equivalent",
+  "brand": "Zekkert",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/suspension-steering/front-springs-mazda-6-compatibility/"
+  ]
+ },
+ {
   "part": "SF2598",
   "name": {
    "en": "Rear springs — failure and pneumatic fixes",
@@ -9082,6 +9798,22 @@
   ]
  },
  {
+  "part": "SP1296",
+  "name": {
+   "en": "Filter part numbers and kit pricing",
+   "ar": "الزيت",
+   "ru": "Масляный"
+  },
+  "type": "equivalent",
+  "brand": "MANN-FILTER",
+  "equivalents": [
+   "101201037KP1"
+  ],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/filter-part-numbers-and-kits/"
+  ]
+ },
+ {
   "part": "SP1476",
   "name": {
    "en": "Rear brake pads",
@@ -9098,9 +9830,9 @@
  {
   "part": "SP216",
   "name": {
-   "en": "1,800 RUB, November 2025",
-   "ar": "1,800 روبل، تشرين الثاني 2025",
-   "ru": "Зазоры ровные, всё встало и заработало, двигатель шепчет"
+   "en": "1,800 RUB, October 2025",
+   "ar": "اشتُريت بعرض تخفيض",
+   "ru": "Куплены по акции"
   },
   "type": "equivalent",
   "brand": "LYNXauto",
@@ -9368,9 +10100,9 @@
  {
   "part": "TAD-17",
   "name": {
-   "en": "FWD transmission/differential fluid — GL4, not GL5",
-   "ar": "زيت ناقل الحركة/التفاضلي للدفع الأمامي — GL4 وليس GL5",
-   "ru": "Жидкость трансмиссии/дифференциала переднего привода — GL4, не GL5"
+   "en": "Manual gearbox oil: GL-4 or GL-5",
+   "ar": "ويذكر ردّ عليه 12 سنة على زيت",
+   "ru": "Масло в МКПП: GL-4 или GL-5"
   },
   "type": "not stated",
   "brand": "",
@@ -9436,6 +10168,20 @@
   ]
  },
  {
+  "part": "TF-62",
+  "name": {
+   "en": "Engine identity — Duratec HE lineage",
+   "ar": "هوية المحرك — أصل Duratec HE",
+   "ru": "Идентификация двигателя — Duratec HE"
+  },
+  "type": "equivalent",
+  "brand": "Aisin",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/engine-powertrain/engine-type-duratec-he-spec/"
+  ]
+ },
+ {
   "part": "TM-4-18",
   "name": {
    "en": "Manual transmission oil — capacity and spec",
@@ -9496,7 +10242,7 @@
   "name": {
    "en": "Battery — self-discharge, health monitoring, capacity",
    "ar": "البطارية — التفريغ الذاتي، مراقبة الحالة، السعة",
-   "ru": "Аккумулятор — саморазряд, диагностика состояния, ёмкость"
+   "ru": "АКБ: саморазряд, контроль состояния, ёмкость"
   },
   "type": "not stated",
   "brand": "",
@@ -9552,6 +10298,20 @@
   "equivalents": [],
   "pages": [
    "https://fawx80.car.marashly.com/cooling-ac/gbo-lpg-installation-cooling-issues/"
+  ]
+ },
+ {
+  "part": "VIC-111",
+  "name": {
+   "en": "Engine oil change — filter, plug, and DIY tools",
+   "ar": "تغيير زيت المحرك — الفلتر والسدادة وأدوات العمل",
+   "ru": "Замена масла в двигателе: фильтр, пробка, инструмент"
+  },
+  "type": "not stated",
+  "brand": "",
+  "equivalents": [],
+  "pages": [
+   "https://fawx80.car.marashly.com/maintenance/engine-oil-change-parts-and-tools/"
   ]
  },
  {

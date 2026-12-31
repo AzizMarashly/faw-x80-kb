@@ -1,0 +1,5606 @@
+{
+ "id": "model-guide",
+ "title": {
+  "en": "Model guide",
+  "ar": "دليل الموديلات",
+  "ru": "Какой это X80"
+ },
+ "updated": "2026-12-31",
+ "page": "https://fawx80.car.marashly.com/reference/model-guide/",
+ "rows": [
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Model code on the maker's plate",
+    "ar": "رمز الموديل على لوحة الصانع",
+    "ru": "Код модели на табличке изготовителя"
+   },
+   "value": {
+    "en": "CA6462MTE5A",
+    "ar": "CA6462MTE5A",
+    "ru": "CA6462MTE5A"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Model code on the maker's plate",
+    "ar": "رمز الموديل على لوحة الصانع",
+    "ru": "Код модели на табличке изготовителя"
+   },
+   "value": {
+    "en": "CA6462ATE5A",
+    "ar": "CA6462ATE5A",
+    "ru": "CA6462ATE5A"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    },
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Model code on the maker's plate",
+    "ar": "رمز الموديل على لوحة الصانع",
+    "ru": "Код модели на табличке изготовителя"
+   },
+   "value": {
+    "en": "CA6462ATE4B",
+    "ar": "CA6462ATE4B",
+    "ru": "CA6462ATE4B"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Model code on the maker's plate",
+    "ar": "رمز الموديل على لوحة الصانع",
+    "ru": "Код модели на табличке изготовителя"
+   },
+   "value": {
+    "en": "CA6462MTE5AG1",
+    "ar": "CA6462MTE5AG1",
+    "ru": "CA6462MTE5AG1"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Model code on the maker's plate",
+    "ar": "رمز الموديل على لوحة الصانع",
+    "ru": "Код модели на табличке изготовителя"
+   },
+   "value": {
+    "en": "CA6462ATE5AG1",
+    "ar": "CA6462ATE5AG1",
+    "ru": "CA6462ATE5AG1"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Model code on the maker's plate",
+    "ar": "رمز الموديل على لوحة الصانع",
+    "ru": "Код модели на табличке изготовителя"
+   },
+   "value": {
+    "en": "CA6462ATE5TKG1",
+    "ar": "CA6462ATE5TKG1",
+    "ru": "CA6462ATE5TKG1"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Engine code",
+    "ar": "رمز المحرك",
+    "ru": "Код двигателя"
+   },
+   "value": {
+    "en": "CA4GD1",
+    "ar": "CA4GD1",
+    "ru": "CA4GD1"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Engine code",
+    "ar": "رمز المحرك",
+    "ru": "Код двигателя"
+   },
+   "value": {
+    "en": "CA4GD3",
+    "ar": "CA4GD3",
+    "ru": "CA4GD3"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Engine code",
+    "ar": "رمز المحرك",
+    "ru": "Код двигателя"
+   },
+   "value": {
+    "en": "CA4GD1",
+    "ar": "CA4GD1",
+    "ru": "CA4GD1"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Engine code",
+    "ar": "رمز المحرك",
+    "ru": "Код двигателя"
+   },
+   "value": {
+    "en": "CA4GC18T",
+    "ar": "CA4GC18T",
+    "ru": "CA4GC18T"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018; printed as CA4GC8T in places.",
+    "ar": "دليل 2018؛ ومكتوب CA4GC8T في مواضع.",
+    "ru": "Руководство 2018 года; местами напечатано CA4GC8T."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    },
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=226"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Displacement",
+    "ar": "سعة المحرك",
+    "ru": "Рабочий объём"
+   },
+   "value": {
+    "en": "1.999 L",
+    "ar": "1.999 لتر",
+    "ru": "1,999 л"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Displacement",
+    "ar": "سعة المحرك",
+    "ru": "Рабочий объём"
+   },
+   "value": {
+    "en": "2.259 L",
+    "ar": "2.259 لتر",
+    "ru": "2,259 л"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Displacement",
+    "ar": "سعة المحرك",
+    "ru": "Рабочий объём"
+   },
+   "value": {
+    "en": "1.999 L",
+    "ar": "1.999 لتر",
+    "ru": "1,999 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Displacement",
+    "ar": "سعة المحرك",
+    "ru": "Рабочий объём"
+   },
+   "value": {
+    "en": "1.796 L",
+    "ar": "1.796 لتر",
+    "ru": "1,796 л"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Bore and stroke",
+    "ar": "قطر الأسطوانة وشوط المكبس",
+    "ru": "Диаметр цилиндра и ход поршня"
+   },
+   "value": {
+    "en": "87.5 × 83.1 mm",
+    "ar": "87.5 × 83.1 مم",
+    "ru": "87,5 × 83,1 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Bore and stroke",
+    "ar": "قطر الأسطوانة وشوط المكبس",
+    "ru": "Диаметр цилиндра и ход поршня"
+   },
+   "value": {
+    "en": "87.5 × 94 mm",
+    "ar": "87.5 × 94 مم",
+    "ru": "87,5 × 94 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Bore and stroke",
+    "ar": "قطر الأسطوانة وشوط المكبس",
+    "ru": "Диаметр цилиндра и ход поршня"
+   },
+   "value": {
+    "en": "87.5 × 83.1 mm",
+    "ar": "87.5 × 83.1 مم",
+    "ru": "87,5 × 83,1 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Bore and stroke",
+    "ar": "قطر الأسطوانة وشوط المكبس",
+    "ru": "Диаметр цилиндра и ход поршня"
+   },
+   "value": {
+    "en": "84 × 81 mm",
+    "ar": "84 × 81 مم",
+    "ru": "84 × 81 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Automatic gearbox",
+    "ar": "ناقل الحركة الأوتوماتيك",
+    "ru": "АКПП"
+   },
+   "value": {
+    "en": "6 gears",
+    "ar": "6 سرعات",
+    "ru": "6 передач"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=81"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Automatic gearbox",
+    "ar": "ناقل الحركة الأوتوماتيك",
+    "ru": "АКПП"
+   },
+   "value": {
+    "en": "6 gears",
+    "ar": "6 سرعات",
+    "ru": "6 передач"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    },
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Manual gearbox",
+    "ar": "ناقل الحركة العادي (اليدوي)",
+    "ru": "МКПП"
+   },
+   "value": {
+    "en": "6 gears",
+    "ar": "6 سرعات",
+    "ru": "6 передач"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=86"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Manual gearbox",
+    "ar": "ناقل الحركة العادي (اليدوي)",
+    "ru": "МКПП"
+   },
+   "value": {
+    "en": "6 gears",
+    "ar": "6 سرعات",
+    "ru": "6 передач"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "",
+    "ar": "",
+    "ru": ""
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    },
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    },
+    {
+     "author": "Зиновьев Сергей",
+     "date": "2024-11-19",
+     "in": "Za Rulem (zr.ru): buying a used X80",
+     "url": "https://www.zr.ru/content/articles/962417-faw-besturn-x80-2017-2020-neispravnosti/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Emission standard",
+    "ar": "معيار الانبعاثات",
+    "ru": "Экологический класс"
+   },
+   "value": {
+    "en": "Euro 5",
+    "ar": "يورو 5",
+    "ru": "Евро-5"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Emission standard",
+    "ar": "معيار الانبعاثات",
+    "ru": "Экологический класс"
+   },
+   "value": {
+    "en": "China V, GB18352.5-2013",
+    "ar": "China V, GB18352.5-2013",
+    "ru": "China V, GB18352.5-2013"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Emission standard",
+    "ar": "معيار الانبعاثات",
+    "ru": "Экологический класс"
+   },
+   "value": {
+    "en": "Euro 4",
+    "ar": "يورو 4",
+    "ru": "Евро-4"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Model codes, engines, gearboxes",
+    "ar": "رموز الموديل والمحركات ونواقل الحركة",
+    "ru": "Коды модели, двигатели, коробки"
+   },
+   "item": {
+    "en": "Emission standard",
+    "ar": "معيار الانبعاثات",
+    "ru": "Экологический класс"
+   },
+   "value": {
+    "en": "Euro 5",
+    "ar": "يورو 5",
+    "ru": "Евро-5"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.0",
+    "ar": "قدرة محرك 2.0",
+    "ru": "Мощность двигателя 2.0"
+   },
+   "value": {
+    "en": "104 kW maximum, 108 kW rated at 6500 rpm",
+    "ar": "104 كيلوواط قصوى، 108 كيلوواط اسمية عند 6500 د/د",
+    "ru": "104 кВт максимальная, 108 кВт номинальная при 6500 об/мин"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.0",
+    "ar": "قدرة محرك 2.0",
+    "ru": "Мощность двигателя 2.0"
+   },
+   "value": {
+    "en": "104 kW maximum, 108 kW rated at 6500 rpm",
+    "ar": "104 كيلوواط قصوى، 108 كيلوواط اسمية عند 6500 د/د",
+    "ru": "104 кВт максимальная, 108 кВт номинальная при 6500 об/мин"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.0",
+    "ar": "قدرة محرك 2.0",
+    "ru": "Мощность двигателя 2.0"
+   },
+   "value": {
+    "en": "142 hp",
+    "ar": "142 حصانًا",
+    "ru": "142 л. с."
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Za Rulem, used cars of 2017 to 2020.",
+    "ar": "Za Rulem، سيارات مستعملة من 2017 حتى 2020.",
+    "ru": "«За рулём», подержанные машины 2017–2020 годов."
+   },
+   "people": 0,
+   "first": "2024-11",
+   "last": "2024-11",
+   "sources": [
+    {
+     "author": "Зиновьев Сергей",
+     "date": "2024-11-19",
+     "in": "Za Rulem (zr.ru): buying a used X80",
+     "url": "https://www.zr.ru/content/articles/962417-faw-besturn-x80-2017-2020-neispravnosti/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.0",
+    "ar": "قدرة محرك 2.0",
+    "ru": "Мощность двигателя 2.0"
+   },
+   "value": {
+    "en": "145 hp at 6500 rpm",
+    "ar": "145 حصانًا عند 6500 د/د",
+    "ru": "145 л. с. при 6500 об/мин"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.0",
+    "ar": "قدرة محرك 2.0",
+    "ru": "Мощность двигателя 2.0"
+   },
+   "value": {
+    "en": "145 hp at 6500 rpm",
+    "ar": "145 حصانًا عند 6500 د/د",
+    "ru": "145 л. с. при 6500 об/мин"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.0",
+    "ar": "قدرة محرك 2.0",
+    "ru": "Мощность двигателя 2.0"
+   },
+   "value": {
+    "en": "146 hp",
+    "ar": "146 حصانًا",
+    "ru": "146 л. с."
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.3",
+    "ar": "قدرة محرك 2.3",
+    "ru": "Мощность двигателя 2.3"
+   },
+   "value": {
+    "en": "114 kW maximum, 118 kW rated at 6500 rpm",
+    "ar": "114 كيلوواط قصوى، 118 كيلوواط اسمية عند 6500 د/د",
+    "ru": "114 кВт максимальная, 118 кВт номинальная при 6500 об/мин"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.3",
+    "ar": "قدرة محرك 2.3",
+    "ru": "Мощность двигателя 2.3"
+   },
+   "value": {
+    "en": "158 hp",
+    "ar": "158 حصانًا",
+    "ru": "158 л. с."
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 2.3",
+    "ar": "قدرة محرك 2.3",
+    "ru": "Мощность двигателя 2.3"
+   },
+   "value": {
+    "en": "154 hp",
+    "ar": "154 حصانًا",
+    "ru": "154 л. с."
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 1.8 turbo",
+    "ar": "قدرة محرك 1.8 تيربو",
+    "ru": "Мощность двигателя 1.8 турбо"
+   },
+   "value": {
+    "en": "132 kW maximum, 137 kW rated at 5500–6000 rpm",
+    "ar": "132 كيلوواط قصوى، 137 كيلوواط اسمية عند 5500–6000 د/د",
+    "ru": "132 кВт максимальная, 137 кВт номинальная при 5500–6000 об/мин"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018; the line of the maximum prints \"5500 - 600\"; 6000 is inferred there.",
+    "ar": "دليل 2018؛ في سطر القدرة القصوى مطبوع «5500 - 600»؛ والرقم 6000 فيه استنتاج.",
+    "ru": "Руководство 2018 года; в строке максимальной напечатано «5500 - 600»; 6000 там — вывод."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 1.8 turbo",
+    "ar": "قدرة محرك 1.8 تيربو",
+    "ru": "Мощность двигателя 1.8 турбо"
+   },
+   "value": {
+    "en": "177 hp",
+    "ar": "177 حصانًا",
+    "ru": "177 л. с."
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Power of the 1.8 turbo",
+    "ar": "قدرة محرك 1.8 تيربو",
+    "ru": "Мощность двигателя 1.8 турбо"
+   },
+   "value": {
+    "en": "186 hp",
+    "ar": "186 حصانًا",
+    "ru": "186 л. с."
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 2.0",
+    "ar": "عزم محرك 2.0",
+    "ru": "Крутящий момент двигателя 2.0"
+   },
+   "value": {
+    "en": "184 N·m at 4000 rpm",
+    "ar": "184 نيوتن متر عند 4000 د/د",
+    "ru": "184 Н·м при 4000 об/мин"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 2.0",
+    "ar": "عزم محرك 2.0",
+    "ru": "Крутящий момент двигателя 2.0"
+   },
+   "value": {
+    "en": "184 N·m at 4000 rpm",
+    "ar": "184 نيوتن متر عند 4000 د/د",
+    "ru": "184 Н·м при 4000 об/мин"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 2.0",
+    "ar": "عزم محرك 2.0",
+    "ru": "Крутящий момент двигателя 2.0"
+   },
+   "value": {
+    "en": "184 N·m at 4000 rpm",
+    "ar": "184 نيوتن متر عند 4000 د/د",
+    "ru": "184 Н·м при 4000 об/мин"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 2.0",
+    "ar": "عزم محرك 2.0",
+    "ru": "Крутящий момент двигателя 2.0"
+   },
+   "value": {
+    "en": "184 N·m at 4000 rpm",
+    "ar": "184 نيوتن متر عند 4000 د/د",
+    "ru": "184 Н·м при 4000 об/мин"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 2.3",
+    "ar": "عزم محرك 2.3",
+    "ru": "Крутящий момент двигателя 2.3"
+   },
+   "value": {
+    "en": "207 N·m at 4000 rpm",
+    "ar": "207 نيوتن متر عند 4000 د/د",
+    "ru": "207 Н·м при 4000 об/мин"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 1.8 turbo",
+    "ar": "عزم محرك 1.8 تيربو",
+    "ru": "Крутящий момент двигателя 1.8 турбо"
+   },
+   "value": {
+    "en": "235 N·m at 2000–4500 rpm",
+    "ar": "235 نيوتن متر عند 2000–4500 د/د",
+    "ru": "235 Н·м при 2000–4500 об/мин"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Engine output",
+    "ar": "قدرة المحرك وعزمه",
+    "ru": "Мощность и момент"
+   },
+   "item": {
+    "en": "Torque of the 1.8 turbo",
+    "ar": "عزم محرك 1.8 تيربو",
+    "ru": "Крутящий момент двигателя 1.8 турбо"
+   },
+   "value": {
+    "en": "235 N·m at 2000–4500 rpm",
+    "ar": "235 نيوتن متر عند 2000–4500 د/د",
+    "ru": "235 Н·м при 2000–4500 об/мин"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "at least 185 km/h",
+    "ar": "185 كم/سا على الأقل",
+    "ru": "не менее 185 км/ч"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5A",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "at least 180 km/h",
+    "ar": "180 كم/سا على الأقل",
+    "ru": "не менее 180 км/ч"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5A",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "at least 190 km/h",
+    "ar": "190 كم/سا على الأقل",
+    "ru": "не менее 190 км/ч"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE4B",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "185 km/h",
+    "ar": "185 كم/سا",
+    "ru": "185 км/ч"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "180 km/h",
+    "ar": "180 كم/سا",
+    "ru": "180 км/ч"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5AG1",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "198 km/h",
+    "ar": "198 كم/سا",
+    "ru": "198 км/ч"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5TKG1",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "185 km/h",
+    "ar": "185 كم/سا",
+    "ru": "185 км/ч"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "185 km/h",
+    "ar": "185 كم/سا",
+    "ru": "185 км/ч"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Top speed",
+    "ar": "السرعة القصوى",
+    "ru": "Максимальная скорость"
+   },
+   "value": {
+    "en": "200 km/h",
+    "ar": "200 كم/سا",
+    "ru": "200 км/ч"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "8.2 L/100 km",
+    "ar": "8.2 لتر/100 كم",
+    "ru": "8,2 л/100 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5A",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "8.6 L/100 km",
+    "ar": "8.6 لتر/100 كم",
+    "ru": "8,6 л/100 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5A",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "9.1 L/100 km",
+    "ar": "9.1 لتر/100 كم",
+    "ru": "9,1 л/100 км"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE4B",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "7.6 L/100 km",
+    "ar": "7.6 لتر/100 كم",
+    "ru": "7,6 л/100 км"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5AG1",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "8.1 L/100 km",
+    "ar": "8.1 لتر/100 كم",
+    "ru": "8,1 л/100 км"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5AG1",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "8.1 L/100 km",
+    "ar": "8.1 لتر/100 كم",
+    "ru": "8,1 л/100 км"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5TKG1",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "8.2 L/100 km",
+    "ar": "8.2 لتر/100 كم",
+    "ru": "8,2 л/100 км"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "8.5 L/100 km",
+    "ar": "8.5 لتر/100 كم",
+    "ru": "8,5 л/100 км"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Speed and consumption",
+    "ar": "السرعة والاستهلاك",
+    "ru": "Скорость и расход"
+   },
+   "item": {
+    "en": "Fuel consumption, combined",
+    "ar": "استهلاك الوقود المختلط",
+    "ru": "Расход топлива, смешанный цикл"
+   },
+   "value": {
+    "en": "9.2 L/100 km",
+    "ar": "9.2 لتر/100 كم",
+    "ru": "9,2 л/100 км"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017; 9 in the text, 9.2 in the table.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017؛ 9 في النص و9.2 في الجدول.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года; в тексте 9, в таблице 9,2."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Length",
+    "ar": "الطول",
+    "ru": "Длина"
+   },
+   "value": {
+    "en": "4586 mm",
+    "ar": "4586 مم",
+    "ru": "4586 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Length",
+    "ar": "الطول",
+    "ru": "Длина"
+   },
+   "value": {
+    "en": "4620 mm",
+    "ar": "4620 مم",
+    "ru": "4620 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Length",
+    "ar": "الطول",
+    "ru": "Длина"
+   },
+   "value": {
+    "en": "4586 mm",
+    "ar": "4586 مم",
+    "ru": "4586 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Length",
+    "ar": "الطول",
+    "ru": "Длина"
+   },
+   "value": {
+    "en": "4586 mm",
+    "ar": "4586 مم",
+    "ru": "4586 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Length",
+    "ar": "الطول",
+    "ru": "Длина"
+   },
+   "value": {
+    "en": "4586 mm for 2013 to 2016, otherwise 4620 mm",
+    "ar": "4586 مم من 2013 حتى 2016، وإلا 4620 مم",
+    "ru": "4586 мм для 2013–2016 годов, иначе 4620 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Width",
+    "ar": "العرض",
+    "ru": "Ширина"
+   },
+   "value": {
+    "en": "1820 mm",
+    "ar": "1820 مم",
+    "ru": "1820 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Width",
+    "ar": "العرض",
+    "ru": "Ширина"
+   },
+   "value": {
+    "en": "1820 mm",
+    "ar": "1820 مم",
+    "ru": "1820 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Height",
+    "ar": "الارتفاع",
+    "ru": "Высота"
+   },
+   "value": {
+    "en": "1662 mm",
+    "ar": "1662 مم",
+    "ru": "1662 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Height",
+    "ar": "الارتفاع",
+    "ru": "Высота"
+   },
+   "value": {
+    "en": "1695 mm",
+    "ar": "1695 مم",
+    "ru": "1695 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Height",
+    "ar": "الارتفاع",
+    "ru": "Высота"
+   },
+   "value": {
+    "en": "1695 mm",
+    "ar": "1695 مم",
+    "ru": "1695 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Height",
+    "ar": "الارتفاع",
+    "ru": "Высота"
+   },
+   "value": {
+    "en": "1695 mm",
+    "ar": "1695 مم",
+    "ru": "1695 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Height",
+    "ar": "الارتفاع",
+    "ru": "Высота"
+   },
+   "value": {
+    "en": "1695 mm",
+    "ar": "1695 مم",
+    "ru": "1695 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Wheelbase",
+    "ar": "قاعدة العجلات",
+    "ru": "Колёсная база"
+   },
+   "value": {
+    "en": "2675 mm",
+    "ar": "2675 مم",
+    "ru": "2675 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Wheelbase",
+    "ar": "قاعدة العجلات",
+    "ru": "Колёсная база"
+   },
+   "value": {
+    "en": "2675 mm",
+    "ar": "2675 مم",
+    "ru": "2675 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": true,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Wheelbase",
+    "ar": "قاعدة العجلات",
+    "ru": "Колёсная база"
+   },
+   "value": {
+    "en": "2675 mm",
+    "ar": "2675 مم",
+    "ru": "2675 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Wheelbase",
+    "ar": "قاعدة العجلات",
+    "ru": "Колёсная база"
+   },
+   "value": {
+    "en": "2675 mm",
+    "ar": "2675 مم",
+    "ru": "2675 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Wheelbase",
+    "ar": "قاعدة العجلات",
+    "ru": "Колёсная база"
+   },
+   "value": {
+    "en": "2685 mm",
+    "ar": "2685 مم",
+    "ru": "2685 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": true,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Front overhang",
+    "ar": "البروز الأمامي",
+    "ru": "Передний свес"
+   },
+   "value": {
+    "en": "930 mm",
+    "ar": "930 مم",
+    "ru": "930 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Front overhang",
+    "ar": "البروز الأمامي",
+    "ru": "Передний свес"
+   },
+   "value": {
+    "en": "950 mm",
+    "ar": "950 مم",
+    "ru": "950 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Rear overhang",
+    "ar": "البروز الخلفي",
+    "ru": "Задний свес"
+   },
+   "value": {
+    "en": "981 mm",
+    "ar": "981 مم",
+    "ru": "981 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Rear overhang",
+    "ar": "البروز الخلفي",
+    "ru": "Задний свес"
+   },
+   "value": {
+    "en": "995 mm",
+    "ar": "995 مم",
+    "ru": "995 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018; the line is printed as a second \"front overhang\"; \"rear\" is inferred.",
+    "ar": "دليل 2018؛ السطر مطبوع «البروز الأمامي» مرة ثانية؛ وكلمة «الخلفي» استنتاج.",
+    "ru": "Руководство 2018 года; строка напечатана как второй «передний свес»; «задний» — вывод."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Track, front and rear",
+    "ar": "عرض المسار أمامًا وخلفًا",
+    "ru": "Колея, передняя и задняя"
+   },
+   "value": {
+    "en": "1580 mm",
+    "ar": "1580 مم",
+    "ru": "1580 мм"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Track, front and rear",
+    "ar": "عرض المسار أمامًا وخلفًا",
+    "ru": "Колея, передняя и задняя"
+   },
+   "value": {
+    "en": "1580 mm",
+    "ar": "1580 مم",
+    "ru": "1580 мм"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Approach angle, unladen",
+    "ar": "زاوية الاقتراب بلا حمولة",
+    "ru": "Угол въезда, без нагрузки"
+   },
+   "value": {
+    "en": "26°",
+    "ar": "26°",
+    "ru": "26°"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Approach angle, unladen",
+    "ar": "زاوية الاقتراب بلا حمولة",
+    "ru": "Угол въезда, без нагрузки"
+   },
+   "value": {
+    "en": "26°",
+    "ar": "26°",
+    "ru": "26°"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Approach angle, unladen",
+    "ar": "زاوية الاقتراب بلا حمولة",
+    "ru": "Угол въезда, без нагрузки"
+   },
+   "value": {
+    "en": "26°",
+    "ar": "26°",
+    "ru": "26°"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Departure angle, unladen",
+    "ar": "زاوية المغادرة بلا حمولة",
+    "ru": "Угол съезда, без нагрузки"
+   },
+   "value": {
+    "en": "27°",
+    "ar": "27°",
+    "ru": "27°"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0",
+    "2.3"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Departure angle, unladen",
+    "ar": "زاوية المغادرة بلا حمولة",
+    "ru": "Угол съезда, без нагрузки"
+   },
+   "value": {
+    "en": "24°",
+    "ar": "24°",
+    "ru": "24°"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0",
+    "1.8T"
+   ],
+   "gearbox": [
+    "all"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Departure angle, unladen",
+    "ar": "زاوية المغادرة بلا حمولة",
+    "ru": "Угол съезда, без нагрузки"
+   },
+   "value": {
+    "en": "27°",
+    "ar": "27°",
+    "ru": "27°"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Ground clearance",
+    "ar": "الارتفاع عن الأرض",
+    "ru": "Дорожный просвет"
+   },
+   "value": {
+    "en": "190 mm",
+    "ar": "190 مم",
+    "ru": "190 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Ground clearance",
+    "ar": "الارتفاع عن الأرض",
+    "ru": "Дорожный просвет"
+   },
+   "value": {
+    "en": "190 mm",
+    "ar": "190 مم",
+    "ru": "190 мм"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Za Rulem, used cars of 2017 to 2020.",
+    "ar": "Za Rulem، سيارات مستعملة من 2017 حتى 2020.",
+    "ru": "«За рулём», подержанные машины 2017–2020 годов."
+   },
+   "people": 0,
+   "first": "2024-11",
+   "last": "2024-11",
+   "sources": [
+    {
+     "author": "Зиновьев Сергей",
+     "date": "2024-11-19",
+     "in": "Za Rulem (zr.ru): buying a used X80",
+     "url": "https://www.zr.ru/content/articles/962417-faw-besturn-x80-2017-2020-neispravnosti/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Luggage space",
+    "ar": "سعة الصندوق",
+    "ru": "Объём багажника"
+   },
+   "value": {
+    "en": "398 L",
+    "ar": "398 لتر",
+    "ru": "398 л"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "UY"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Autoblog Uruguay, June 2014.",
+    "ar": "Autoblog Uruguay، حزيران 2014.",
+    "ru": "Autoblog Uruguay, июнь 2014 года."
+   },
+   "people": 0,
+   "first": "2014-06",
+   "last": "2014-06",
+   "sources": [
+    {
+     "author": "Rodrigo Barcia (Autoblog Uruguay)",
+     "date": "2014-06-20",
+     "in": "Autoblog Uruguay: X80 launch (2014)",
+     "url": "https://www.autoblog.com.uy/2014/06/lanzamiento-faw-x80.html"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Luggage space",
+    "ar": "سعة الصندوق",
+    "ru": "Объём багажника"
+   },
+   "value": {
+    "en": "398 L",
+    "ar": "398 لتر",
+    "ru": "398 л"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Za Rulem, used cars of 2017 to 2020.",
+    "ar": "Za Rulem، سيارات مستعملة من 2017 حتى 2020.",
+    "ru": "«За рулём», подержанные машины 2017–2020 годов."
+   },
+   "people": 0,
+   "first": "2024-11",
+   "last": "2024-11",
+   "sources": [
+    {
+     "author": "Зиновьев Сергей",
+     "date": "2024-11-19",
+     "in": "Za Rulem (zr.ru): buying a used X80",
+     "url": "https://www.zr.ru/content/articles/962417-faw-besturn-x80-2017-2020-neispravnosti/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Dimensions",
+    "ar": "الأبعاد",
+    "ru": "Размеры"
+   },
+   "item": {
+    "en": "Luggage space",
+    "ar": "سعة الصندوق",
+    "ru": "Объём багажника"
+   },
+   "value": {
+    "en": "398 L",
+    "ar": "398 لتر",
+    "ru": "398 л"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "unknown"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "The Iranian site Zoomit, October 2017.",
+    "ar": "الموقع الإيراني Zoomit، تشرين الأول 2017.",
+    "ru": "Иранский сайт Zoomit, октябрь 2017 года."
+   },
+   "people": 0,
+   "first": "2017-10",
+   "last": "2017-10",
+   "sources": [
+    {
+     "author": "محمدرضا اشتری - دبیر پدال",
+     "date": "2017-10-23",
+     "in": "Zoomit: FAW Besturn X80 review",
+     "url": "https://www.zoomit.ir/car/223767-faw-besturn-x80-review-spec-price-full-review/"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Kerb weight",
+    "ar": "الوزن الفارغ",
+    "ru": "Снаряжённая масса"
+   },
+   "value": {
+    "en": "1500 kg",
+    "ar": "1500 كغ",
+    "ru": "1500 кг"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5A",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Kerb weight",
+    "ar": "الوزن الفارغ",
+    "ru": "Снаряжённая масса"
+   },
+   "value": {
+    "en": "1545 kg",
+    "ar": "1545 كغ",
+    "ru": "1545 кг"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5A",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Kerb weight",
+    "ar": "الوزن الفارغ",
+    "ru": "Снаряжённая масса"
+   },
+   "value": {
+    "en": "1570 kg",
+    "ar": "1570 كغ",
+    "ru": "1570 кг"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE4B",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Kerb weight",
+    "ar": "الوزن الفارغ",
+    "ru": "Снаряжённая масса"
+   },
+   "value": {
+    "en": "1500 kg",
+    "ar": "1500 كغ",
+    "ru": "1500 кг"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Kerb weight",
+    "ar": "الوزن الفارغ",
+    "ru": "Снаряжённая масса"
+   },
+   "value": {
+    "en": "1545 kg",
+    "ar": "1545 كغ",
+    "ru": "1545 кг"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Kerb weight",
+    "ar": "الوزن الفارغ",
+    "ru": "Снаряжённая масса"
+   },
+   "value": {
+    "en": "1610 kg",
+    "ar": "1610 كغ",
+    "ru": "1610 кг"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5TKG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Gross weight",
+    "ar": "الوزن الإجمالي",
+    "ru": "Полная масса"
+   },
+   "value": {
+    "en": "1990 kg",
+    "ar": "1990 كغ",
+    "ru": "1990 кг"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5A",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Gross weight",
+    "ar": "الوزن الإجمالي",
+    "ru": "Полная масса"
+   },
+   "value": {
+    "en": "2035 kg",
+    "ar": "2035 كغ",
+    "ru": "2035 кг"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5A",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=291"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Gross weight",
+    "ar": "الوزن الإجمالي",
+    "ru": "Полная масса"
+   },
+   "value": {
+    "en": "2060 kg",
+    "ar": "2060 كغ",
+    "ru": "2060 кг"
+   },
+   "generation": [
+    "pre-facelift"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE4B",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2017.",
+    "ar": "دليل 2017.",
+    "ru": "Руководство 2017 года."
+   },
+   "people": 0,
+   "first": "2017-11",
+   "last": "2017-11",
+   "sources": [
+    {
+     "author": "China FAW Group Corporation",
+     "date": "~2017-11-30",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/33e31c5194c52cbaed7dcf8447449e45db160db818e6d3a4b84d743021653d19.pdf#page=296"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Gross weight",
+    "ar": "الوزن الإجمالي",
+    "ru": "Полная масса"
+   },
+   "value": {
+    "en": "1990 kg",
+    "ar": "1990 كغ",
+    "ru": "1990 кг"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462MTE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Gross weight",
+    "ar": "الوزن الإجمالي",
+    "ru": "Полная масса"
+   },
+   "value": {
+    "en": "2035 kg",
+    "ar": "2035 كغ",
+    "ru": "2035 кг"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5AG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Weight",
+    "ar": "الوزن",
+    "ru": "Масса"
+   },
+   "item": {
+    "en": "Gross weight",
+    "ar": "الوزن الإجمالي",
+    "ru": "Полная масса"
+   },
+   "value": {
+    "en": "2100 kg",
+    "ar": "2100 كغ",
+    "ru": "2100 кг"
+   },
+   "generation": [
+    "facelift"
+   ],
+   "engine": [
+    "1.8T"
+   ],
+   "gearbox": [
+    "automatic"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "CA6462ATE5TKG1",
+   "basis": "manual",
+   "sources_differ": false,
+   "note": {
+    "en": "Manual of 2018.",
+    "ar": "دليل 2018.",
+    "ru": "Руководство 2018 года."
+   },
+   "people": 0,
+   "first": "2018-06",
+   "last": "2018-06",
+   "sources": [
+    {
+     "author": "FAW Car Co., Ltd.",
+     "date": "~2018-06-19",
+     "in": "FAW X80 owner's manuals and a service bulletin (carmanualsclub.com)",
+     "url": "https://carmanualsclub.com/files/6fc243fe3ed6671487bd886ade0620fa39a9fb1362e860695cbe94a1ff696e2b.pdf#page=221"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Years",
+    "ar": "السنوات",
+    "ru": "Годы"
+   },
+   "item": {
+    "en": "Years of production",
+    "ar": "سنوات الإنتاج",
+    "ru": "Годы выпуска"
+   },
+   "value": {
+    "en": "2013 to 2020",
+    "ar": "من 2013 حتى 2020",
+    "ru": "2013–2020"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Wikipedia; built in Changchun.",
+    "ar": "ويكيبيديا؛ صُنعت في تشانغتشون.",
+    "ru": "Википедия; сборка в Чанчуне."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Years",
+    "ar": "السنوات",
+    "ru": "Годы"
+   },
+   "item": {
+    "en": "Facelift",
+    "ar": "التحديث (الفيسليفت)",
+    "ru": "Рестайлинг"
+   },
+   "value": {
+    "en": "2016, as the 2017 model",
+    "ar": "2016، كموديل 2017",
+    "ru": "2016 год, как модель 2017 года"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "unknown"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Wikipedia.",
+    "ar": "ويكيبيديا.",
+    "ru": "Википедия."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Years",
+    "ar": "السنوات",
+    "ru": "Годы"
+   },
+   "item": {
+    "en": "End of the 2.3",
+    "ar": "نهاية محرك 2.3",
+    "ru": "Конец двигателя 2.3"
+   },
+   "value": {
+    "en": "dropped for the 2015 model year",
+    "ar": "أُلغي مع موديل 2015",
+    "ru": "снят с 2015 модельного года"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.3"
+   ],
+   "gearbox": [
+    "unknown"
+   ],
+   "market": [
+    "CN"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Wikipedia; the Russian manual of 2017 still lists it.",
+    "ar": "ويكيبيديا؛ لكن الدليل الروسي 2017 ما زال يذكره.",
+    "ru": "Википедия; в русском руководстве 2017 года он ещё есть."
+   },
+   "people": 0,
+   "first": "2026-09",
+   "last": "2026-09",
+   "sources": [
+    {
+     "author": "Wikipedia contributors",
+     "date": "2026-09-14",
+     "in": "Wikipedia: Bestune X80",
+     "url": "https://en.wikipedia.org/wiki/Bestune_X80"
+    }
+   ]
+  },
+  {
+   "table": "model-guide",
+   "group": {
+    "en": "Years",
+    "ar": "السنوات",
+    "ru": "Годы"
+   },
+   "item": {
+    "en": "Start of the manual gearbox",
+    "ar": "بداية ناقل الحركة العادي (اليدوي)",
+    "ru": "Появление МКПП"
+   },
+   "value": {
+    "en": "2018",
+    "ar": "2018",
+    "ru": "2018"
+   },
+   "generation": [
+    "unknown"
+   ],
+   "engine": [
+    "2.0"
+   ],
+   "gearbox": [
+    "manual"
+   ],
+   "market": [
+    "RU"
+   ],
+   "model_code": "",
+   "basis": "stated",
+   "sources_differ": false,
+   "note": {
+    "en": "Za Rulem about the Russian market.",
+    "ar": "Za Rulem عن السوق الروسية.",
+    "ru": "«За рулём» о российском рынке."
+   },
+   "people": 0,
+   "first": "2024-11",
+   "last": "2024-11",
+   "sources": [
+    {
+     "author": "Зиновьев Сергей",
+     "date": "2024-11-19",
+     "in": "Za Rulem (zr.ru): buying a used X80",
+     "url": "https://www.zr.ru/content/articles/962417-faw-besturn-x80-2017-2020-neispravnosti/"
+    }
+   ]
+  }
+ ]
+}
